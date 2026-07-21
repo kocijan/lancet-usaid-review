@@ -1,0 +1,26 @@
+Loading required package: viridisLite
+Completed 50 simulations
+Completed 100 simulations
+Completed 150 simulations
+Completed 200 simulations
+Completed 250 simulations
+Completed 300 simulations
+Completed 350 simulations
+Completed 400 simulations
+Completed 450 simulations
+Completed 500 simulations
+Completed 550 simulations
+Completed 600 simulations
+Completed 650 simulations
+Completed 700 simulations
+Completed 750 simulations
+Completed 800 simulations
+Completed 850 simulations
+Completed 900 simulations
+Completed 950 simulations
+Completed 1000 simulations
+
+--- SUMMARY OF SIMULATIONS ---
+Poisson significant (p < 0.05): 100.0%
+NB significant (p < 0.05): 6.3%
+LR test significant (p < 0.05): 100.0%

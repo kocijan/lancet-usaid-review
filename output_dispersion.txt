@@ -1,0 +1,137 @@
+[1] "--- TASK 1: REPRODUCE BASELINE REGRESSIONS ---"
+
+--- Model: continuous (Poisson) ---
+GLM estimation, family = poisson, Dep. Var.: all_cause_deaths
+Observations: 2,393
+Offset: log(population)
+Fixed-effects: location_name: 129
+Standard-errors: IID
+                 Estimate Std. Error  z value  Pr(>|z|)
+per_capita_spend -0.00456      1e-05 -455.773 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Log-Likelihood: -5,553,128.5   Adj. Pseudo R2: 0.993703
+           BIC: 11,107,268.4     Squared Cor.: 0.994744
+Log-Likelihood: -5553128.479074
+
+--- Model: continuous (Negative Binomial) ---
+ML estimation, family = Negative Binomial, Dep. Var.: all_cause_deaths
+Observations: 2,393
+Offset: log(population)
+Fixed-effects: location_name: 129
+Standard-errors: IID
+                  Estimate Std. Error  z value Pr(>|z|)
+per_capita_spend -0.000394   0.000336 -1.17147  0.24141
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Over-dispersion parameter: theta = 43.6349
+Log-Likelihood: -25,572.2   Adj. Pseudo R2: 0.189673
+           BIC:  52,155.8     Squared Cor.: 0.994474
+Log-Likelihood: -25572.157382
+
+--- Model: binned_year (Poisson) ---
+GLM estimation, family = poisson, Dep. Var.: all_cause_deaths
+Observations: 2,393
+Offset: log(population)
+Fixed-effects: location_name: 129
+Standard-errors: IID
+                   Estimate Std. Error  z value  Pr(>|z|)
+is_q2_by_yeartrue -0.019768   0.000170 -116.199 < 2.2e-16 ***
+is_q3_by_yeartrue -0.070492   0.000224 -315.313 < 2.2e-16 ***
+is_q4_by_yeartrue -0.062096   0.000309 -200.706 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Log-Likelihood: -5,606,919.6   Adj. Pseudo R2: 0.993642
+           BIC: 11,214,866.2     Squared Cor.: 0.994695
+Log-Likelihood: -5606919.582350
+
+--- Model: binned_year (Negative Binomial) ---
+ML estimation, family = Negative Binomial, Dep. Var.: all_cause_deaths
+Observations: 2,393
+Offset: log(population)
+Fixed-effects: location_name: 129
+Standard-errors: IID
+                   Estimate Std. Error   z value Pr(>|z|)
+is_q2_by_yeartrue  0.004437   0.012129  0.365788  0.71452
+is_q3_by_yeartrue  0.015536   0.014025  1.107730  0.26798
+is_q4_by_yeartrue -0.008411   0.016369 -0.513856  0.60735
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Over-dispersion parameter: theta = 43.67501
+Log-Likelihood: -25,571.0   Adj. Pseudo R2: 0.189645
+           BIC:  52,169.1     Squared Cor.: 0.994429
+Log-Likelihood: -25571.036785
+
+--- Model: binned_overall (Poisson) ---
+GLM estimation, family = poisson, Dep. Var.: all_cause_deaths
+Observations: 2,393
+Offset: log(population)
+Fixed-effects: location_name: 129
+Standard-errors: IID
+                   Estimate Std. Error  z value  Pr(>|z|)
+is_q2_overalltrue -0.034951   0.000178 -196.803 < 2.2e-16 ***
+is_q3_overalltrue -0.109977   0.000211 -520.289 < 2.2e-16 ***
+is_q4_overalltrue -0.145172   0.000298 -486.750 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Log-Likelihood: -5,464,362.6   Adj. Pseudo R2: 0.993803
+           BIC: 10,929,752.1     Squared Cor.: 0.994984
+Log-Likelihood: -5464362.566624
+
+--- Model: binned_overall (Negative Binomial) ---
+ML estimation, family = Negative Binomial, Dep. Var.: all_cause_deaths
+Observations: 2,393
+Offset: log(population)
+Fixed-effects: location_name: 129
+Standard-errors: IID
+                   Estimate Std. Error   z value   Pr(>|z|)
+is_q2_overalltrue -0.019435   0.011992 -1.620618 0.10509965
+is_q3_overalltrue  0.004617   0.013654  0.338156 0.73524590
+is_q4_overalltrue -0.054367   0.015957 -3.407086 0.00065661 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+Over-dispersion parameter: theta = 44.07691
+Log-Likelihood: -25,560.2   Adj. Pseudo R2: 0.189986
+           BIC:  52,147.4     Squared Cor.: 0.994372
+Log-Likelihood: -25560.219479
+[1] "--- TASK 2 & 3: DISPERSION TESTS ---"
+            Model       Specification                  Metric         Value
+1      continuous      Poisson vs NB2     LR Test Statistic T 11055112.6434
+2      continuous      Poisson vs NB2         LR Test p-value     < 2.2e-16
+3      continuous             Poisson                Deviance 11075176.1473
+4      continuous             Poisson             Deviance/df     4894.0239
+5      continuous             Poisson Goodness-of-fit p-value     < 2.2e-16
+6      continuous             Poisson          Pearson Chi-sq  11823854.909
+7      continuous             Poisson          Dispersion phi     5224.8586
+8      continuous NB1 (Quasi-Poisson)                Deviance 11075176.1473
+9      continuous NB1 (Quasi-Poisson)             Deviance/df     4894.0239
+10     continuous NB1 (Quasi-Poisson)        Dispersion (phi)     5224.8571
+11     continuous                 NB2                Deviance     2396.3984
+12     continuous                 NB2             Deviance/df        1.0589
+13     continuous                 NB2         Theta (1/alpha)       43.6349
+14    binned_year      Poisson vs NB2     LR Test Statistic T 11162697.0911
+15    binned_year      Poisson vs NB2         LR Test p-value     < 2.2e-16
+16    binned_year             Poisson                Deviance 11182758.3538
+17    binned_year             Poisson             Deviance/df     4945.9347
+18    binned_year             Poisson Goodness-of-fit p-value     < 2.2e-16
+19    binned_year             Poisson          Pearson Chi-sq 11901284.0557
+20    binned_year             Poisson          Dispersion phi     5263.7258
+21    binned_year NB1 (Quasi-Poisson)                Deviance 11182758.3538
+22    binned_year NB1 (Quasi-Poisson)             Deviance/df     4945.9347
+23    binned_year NB1 (Quasi-Poisson)        Dispersion (phi)     5263.7248
+24    binned_year                 NB2                Deviance     2396.3541
+25    binned_year                 NB2             Deviance/df        1.0599
+26    binned_year                 NB2         Theta (1/alpha)        43.675
+27 binned_overall      Poisson vs NB2     LR Test Statistic T 10877604.6943
+28 binned_overall      Poisson vs NB2         LR Test p-value     < 2.2e-16
+29 binned_overall             Poisson                Deviance 10897644.3224
+30 binned_overall             Poisson             Deviance/df     4819.8338
+31 binned_overall             Poisson Goodness-of-fit p-value     < 2.2e-16
+32 binned_overall             Poisson          Pearson Chi-sq 11610804.7686
+33 binned_overall             Poisson          Dispersion phi      5135.252
+34 binned_overall NB1 (Quasi-Poisson)                Deviance 10897644.3224
+35 binned_overall NB1 (Quasi-Poisson)             Deviance/df     4819.8338
+36 binned_overall NB1 (Quasi-Poisson)        Dispersion (phi)      5135.251
+37 binned_overall                 NB2                Deviance     2396.6259
+38 binned_overall                 NB2             Deviance/df          1.06
+39 binned_overall                 NB2         Theta (1/alpha)       44.0769
