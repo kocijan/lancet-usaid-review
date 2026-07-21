@@ -1,0 +1,3363 @@
+location_name,year,tuberculosis_deaths,income_group
+Afghanistan,2001,11000,Low income
+Afghanistan,2002,13000,Low income
+Afghanistan,2003,15000,Low income
+Afghanistan,2004,16000,Low income
+Afghanistan,2005,16000,Low income
+Afghanistan,2006,16000,Low income
+Afghanistan,2007,15000,Low income
+Afghanistan,2008,15000,Low income
+Afghanistan,2009,17000,Low income
+Afghanistan,2010,15000,Low income
+Afghanistan,2011,14000,Low income
+Afghanistan,2012,14000,Low income
+Afghanistan,2013,14000,Low income
+Afghanistan,2014,15000,Low income
+Afghanistan,2015,15000,Low income
+Afghanistan,2016,14000,Low income
+Afghanistan,2017,13000,Low income
+Afghanistan,2018,14000,Low income
+Afghanistan,2019,14000,Low income
+Afghanistan,2020,14000,Low income
+Afghanistan,2021,14000,Low income
+Angola,2001,13000,Lower middle income
+Angola,2002,14000,Lower middle income
+Angola,2003,16000,Lower middle income
+Angola,2004,19000,Lower middle income
+Angola,2005,21000,Lower middle income
+Angola,2006,18000,Lower middle income
+Angola,2007,26000,Lower middle income
+Angola,2008,22000,Lower middle income
+Angola,2009,28000,Lower middle income
+Angola,2010,23000,Lower middle income
+Angola,2011,26000,Lower middle income
+Angola,2012,22000,Lower middle income
+Angola,2013,21000,Lower middle income
+Angola,2014,24000,Lower middle income
+Angola,2015,24000,Lower middle income
+Angola,2016,24000,Lower middle income
+Angola,2017,26000,Lower middle income
+Angola,2018,25000,Lower middle income
+Angola,2019,23000,Lower middle income
+Angola,2020,21000,Lower middle income
+Angola,2021,21000,Lower middle income
+Albania,2001,21,Upper middle income
+Albania,2002,20,Upper middle income
+Albania,2003,19,Upper middle income
+Albania,2004,26,Upper middle income
+Albania,2005,12,Upper middle income
+Albania,2006,11,Upper middle income
+Albania,2007,16,Upper middle income
+Albania,2008,16,Upper middle income
+Albania,2009,5,Upper middle income
+Albania,2010,9,Upper middle income
+Albania,2011,9,Upper middle income
+Albania,2012,9,Upper middle income
+Albania,2013,9,Upper middle income
+Albania,2014,8,Upper middle income
+Albania,2015,8,Upper middle income
+Albania,2016,8,Upper middle income
+Albania,2017,8,Upper middle income
+Albania,2018,8,Upper middle income
+Albania,2019,8,Upper middle income
+Albania,2020,9,Upper middle income
+Albania,2021,10,Upper middle income
+United Arab Emirates,2001,27,High income
+United Arab Emirates,2002,28,High income
+United Arab Emirates,2003,29,High income
+United Arab Emirates,2004,29,High income
+United Arab Emirates,2005,31,High income
+United Arab Emirates,2006,55,High income
+United Arab Emirates,2007,41,High income
+United Arab Emirates,2008,52,High income
+United Arab Emirates,2009,50,High income
+United Arab Emirates,2010,47,High income
+United Arab Emirates,2011,48,High income
+United Arab Emirates,2012,50,High income
+United Arab Emirates,2013,53,High income
+United Arab Emirates,2014,55,High income
+United Arab Emirates,2015,58,High income
+United Arab Emirates,2016,61,High income
+United Arab Emirates,2017,62,High income
+United Arab Emirates,2018,63,High income
+United Arab Emirates,2019,63,High income
+United Arab Emirates,2020,64,High income
+United Arab Emirates,2021,66,High income
+Argentina,2001,860,Upper middle income
+Argentina,2002,890,Upper middle income
+Argentina,2003,820,Upper middle income
+Argentina,2004,760,Upper middle income
+Argentina,2005,770,Upper middle income
+Argentina,2006,740,Upper middle income
+Argentina,2007,740,Upper middle income
+Argentina,2008,650,Upper middle income
+Argentina,2009,670,Upper middle income
+Argentina,2010,580,Upper middle income
+Argentina,2011,680,Upper middle income
+Argentina,2012,630,Upper middle income
+Argentina,2013,670,Upper middle income
+Argentina,2014,630,Upper middle income
+Argentina,2015,660,Upper middle income
+Argentina,2016,690,Upper middle income
+Argentina,2017,630,Upper middle income
+Argentina,2018,670,Upper middle income
+Argentina,2019,630,Upper middle income
+Argentina,2020,580,Upper middle income
+Argentina,2021,680,Upper middle income
+Armenia,2001,180,Upper middle income
+Armenia,2002,210,Upper middle income
+Armenia,2003,200,Upper middle income
+Armenia,2004,210,Upper middle income
+Armenia,2005,240,Upper middle income
+Armenia,2006,230,Upper middle income
+Armenia,2007,230,Upper middle income
+Armenia,2008,210,Upper middle income
+Armenia,2009,180,Upper middle income
+Armenia,2010,160,Upper middle income
+Armenia,2011,120,Upper middle income
+Armenia,2012,140,Upper middle income
+Armenia,2013,110,Upper middle income
+Armenia,2014,81,Upper middle income
+Armenia,2015,68,Upper middle income
+Armenia,2016,56,Upper middle income
+Armenia,2017,45,Upper middle income
+Armenia,2018,30,Upper middle income
+Armenia,2019,36,Upper middle income
+Armenia,2020,47,Upper middle income
+Armenia,2021,15,Upper middle income
+Austria,2001,56,High income
+Austria,2002,66,High income
+Austria,2003,45,High income
+Austria,2004,45,High income
+Austria,2005,54,High income
+Austria,2006,57,High income
+Austria,2007,47,High income
+Austria,2008,49,High income
+Austria,2009,48,High income
+Austria,2010,39,High income
+Austria,2011,55,High income
+Austria,2012,42,High income
+Austria,2013,68,High income
+Austria,2014,71,High income
+Austria,2015,64,High income
+Austria,2016,38,High income
+Austria,2017,35,High income
+Austria,2018,48,High income
+Austria,2019,40,High income
+Austria,2020,41,High income
+Austria,2021,31,High income
+Azerbaijan,2001,1500,Upper middle income
+Azerbaijan,2002,1300,Upper middle income
+Azerbaijan,2003,1200,Upper middle income
+Azerbaijan,2004,1000,Upper middle income
+Azerbaijan,2005,800,Upper middle income
+Azerbaijan,2006,580,Upper middle income
+Azerbaijan,2007,370,Upper middle income
+Azerbaijan,2008,510,Upper middle income
+Azerbaijan,2009,660,Upper middle income
+Azerbaijan,2010,810,Upper middle income
+Azerbaijan,2011,670,Upper middle income
+Azerbaijan,2012,430,Upper middle income
+Azerbaijan,2013,440,Upper middle income
+Azerbaijan,2014,430,Upper middle income
+Azerbaijan,2015,580,Upper middle income
+Azerbaijan,2016,580,Upper middle income
+Azerbaijan,2017,590,Upper middle income
+Azerbaijan,2018,590,Upper middle income
+Azerbaijan,2019,600,Upper middle income
+Azerbaijan,2020,610,Upper middle income
+Azerbaijan,2021,630,Upper middle income
+Burundi,2001,2000,Low income
+Burundi,2002,2200,Low income
+Burundi,2003,2200,Low income
+Burundi,2004,2300,Low income
+Burundi,2005,2500,Low income
+Burundi,2006,2600,Low income
+Burundi,2007,2600,Low income
+Burundi,2008,2500,Low income
+Burundi,2009,2400,Low income
+Burundi,2010,2400,Low income
+Burundi,2011,2700,Low income
+Burundi,2012,2800,Low income
+Burundi,2013,2700,Low income
+Burundi,2014,2700,Low income
+Burundi,2015,2700,Low income
+Burundi,2016,2300,Low income
+Burundi,2017,2100,Low income
+Burundi,2018,2300,Low income
+Burundi,2019,2400,Low income
+Burundi,2020,2200,Low income
+Burundi,2021,2300,Low income
+Belgium,2001,100,High income
+Belgium,2002,84,High income
+Belgium,2003,95,High income
+Belgium,2004,74,High income
+Belgium,2005,91,High income
+Belgium,2006,62,High income
+Belgium,2007,86,High income
+Belgium,2008,78,High income
+Belgium,2009,60,High income
+Belgium,2010,61,High income
+Belgium,2011,53,High income
+Belgium,2012,60,High income
+Belgium,2013,56,High income
+Belgium,2014,41,High income
+Belgium,2015,61,High income
+Belgium,2016,32,High income
+Belgium,2017,43,High income
+Belgium,2018,42,High income
+Belgium,2019,61,High income
+Belgium,2020,41,High income
+Belgium,2021,22,High income
+Benin,2001,1000,Lower middle income
+Benin,2002,1100,Lower middle income
+Benin,2003,1200,Lower middle income
+Benin,2004,1300,Lower middle income
+Benin,2005,1400,Lower middle income
+Benin,2006,1400,Lower middle income
+Benin,2007,1500,Lower middle income
+Benin,2008,1400,Lower middle income
+Benin,2009,1500,Lower middle income
+Benin,2010,1500,Lower middle income
+Benin,2011,1300,Lower middle income
+Benin,2012,1400,Lower middle income
+Benin,2013,1400,Lower middle income
+Benin,2014,1300,Lower middle income
+Benin,2015,1200,Lower middle income
+Benin,2016,1200,Lower middle income
+Benin,2017,1300,Lower middle income
+Benin,2018,1100,Lower middle income
+Benin,2019,890,Lower middle income
+Benin,2020,980,Lower middle income
+Benin,2021,1000,Lower middle income
+Burkina Faso,2001,2600,Low income
+Burkina Faso,2002,2800,Low income
+Burkina Faso,2003,2900,Low income
+Burkina Faso,2004,3000,Low income
+Burkina Faso,2005,2800,Low income
+Burkina Faso,2006,2500,Low income
+Burkina Faso,2007,2500,Low income
+Burkina Faso,2008,2700,Low income
+Burkina Faso,2009,2700,Low income
+Burkina Faso,2010,2800,Low income
+Burkina Faso,2011,2700,Low income
+Burkina Faso,2012,2800,Low income
+Burkina Faso,2013,2900,Low income
+Burkina Faso,2014,2900,Low income
+Burkina Faso,2015,3000,Low income
+Burkina Faso,2016,3000,Low income
+Burkina Faso,2017,3100,Low income
+Burkina Faso,2018,2900,Low income
+Burkina Faso,2019,3400,Low income
+Burkina Faso,2020,3200,Low income
+Burkina Faso,2021,2800,Low income
+Bangladesh,2001,98000,Lower middle income
+Bangladesh,2002,97000,Lower middle income
+Bangladesh,2003,97000,Lower middle income
+Bangladesh,2004,95000,Lower middle income
+Bangladesh,2005,86000,Lower middle income
+Bangladesh,2006,79000,Lower middle income
+Bangladesh,2007,80000,Lower middle income
+Bangladesh,2008,79000,Lower middle income
+Bangladesh,2009,77000,Lower middle income
+Bangladesh,2010,81000,Lower middle income
+Bangladesh,2011,82000,Lower middle income
+Bangladesh,2012,78000,Lower middle income
+Bangladesh,2013,73000,Lower middle income
+Bangladesh,2014,72000,Lower middle income
+Bangladesh,2015,67000,Lower middle income
+Bangladesh,2016,62000,Lower middle income
+Bangladesh,2017,56000,Lower middle income
+Bangladesh,2018,47000,Lower middle income
+Bangladesh,2019,39000,Lower middle income
+Bangladesh,2020,44000,Lower middle income
+Bangladesh,2021,45000,Lower middle income
+Bulgaria,2001,340,High income
+Bulgaria,2002,330,High income
+Bulgaria,2003,310,High income
+Bulgaria,2004,300,High income
+Bulgaria,2005,300,High income
+Bulgaria,2006,300,High income
+Bulgaria,2007,300,High income
+Bulgaria,2008,250,High income
+Bulgaria,2009,220,High income
+Bulgaria,2010,220,High income
+Bulgaria,2011,180,High income
+Bulgaria,2012,180,High income
+Bulgaria,2013,160,High income
+Bulgaria,2014,140,High income
+Bulgaria,2015,120,High income
+Bulgaria,2016,120,High income
+Bulgaria,2017,100,High income
+Bulgaria,2018,100,High income
+Bulgaria,2019,110,High income
+Bulgaria,2020,81,High income
+Bulgaria,2021,59,High income
+Bahrain,2001,11,High income
+Bahrain,2002,12,High income
+Bahrain,2003,2,High income
+Bahrain,2004,10,High income
+Bahrain,2005,10,High income
+Bahrain,2006,5,High income
+Bahrain,2007,10,High income
+Bahrain,2008,8,High income
+Bahrain,2009,8,High income
+Bahrain,2010,10,High income
+Bahrain,2011,2,High income
+Bahrain,2012,5,High income
+Bahrain,2013,6,High income
+Bahrain,2014,7,High income
+Bahrain,2015,7,High income
+Bahrain,2016,7,High income
+Bahrain,2017,8,High income
+Bahrain,2018,8,High income
+Bahrain,2019,8,High income
+Bahrain,2020,18,High income
+Bahrain,2021,18,High income
+Bahamas,2001,6,High income
+Bahamas,2002,5,High income
+Bahamas,2003,4,High income
+Bahamas,2004,6,High income
+Bahamas,2005,3,High income
+Bahamas,2006,2,High income
+Bahamas,2007,4,High income
+Bahamas,2008,5,High income
+Bahamas,2009,2,High income
+Bahamas,2010,2,High income
+Bahamas,2011,6,High income
+Bahamas,2012,1,High income
+Bahamas,2013,2,High income
+Bahamas,2014,2,High income
+Bahamas,2015,2,High income
+Bahamas,2016,6,High income
+Bahamas,2017,2,High income
+Bahamas,2018,2,High income
+Bahamas,2019,2,High income
+Bahamas,2020,2,High income
+Bahamas,2021,2,High income
+Bosnia and Herzegovina,2001,210,Upper middle income
+Bosnia and Herzegovina,2002,210,Upper middle income
+Bosnia and Herzegovina,2003,210,Upper middle income
+Bosnia and Herzegovina,2004,210,Upper middle income
+Bosnia and Herzegovina,2005,210,Upper middle income
+Bosnia and Herzegovina,2006,210,Upper middle income
+Bosnia and Herzegovina,2007,210,Upper middle income
+Bosnia and Herzegovina,2008,210,Upper middle income
+Bosnia and Herzegovina,2009,200,Upper middle income
+Bosnia and Herzegovina,2010,190,Upper middle income
+Bosnia and Herzegovina,2011,170,Upper middle income
+Bosnia and Herzegovina,2012,170,Upper middle income
+Bosnia and Herzegovina,2013,150,Upper middle income
+Bosnia and Herzegovina,2014,120,Upper middle income
+Bosnia and Herzegovina,2015,130,Upper middle income
+Bosnia and Herzegovina,2016,110,Upper middle income
+Bosnia and Herzegovina,2017,74,Upper middle income
+Bosnia and Herzegovina,2018,78,Upper middle income
+Bosnia and Herzegovina,2019,70,Upper middle income
+Bosnia and Herzegovina,2020,67,Upper middle income
+Bosnia and Herzegovina,2021,50,Upper middle income
+Belarus,2001,940,Upper middle income
+Belarus,2002,1100,Upper middle income
+Belarus,2003,1200,Upper middle income
+Belarus,2004,1100,Upper middle income
+Belarus,2005,1100,Upper middle income
+Belarus,2006,1000,Upper middle income
+Belarus,2007,1100,Upper middle income
+Belarus,2008,990,Upper middle income
+Belarus,2009,900,Upper middle income
+Belarus,2010,920,Upper middle income
+Belarus,2011,890,Upper middle income
+Belarus,2012,750,Upper middle income
+Belarus,2013,680,Upper middle income
+Belarus,2014,530,Upper middle income
+Belarus,2015,450,Upper middle income
+Belarus,2016,390,Upper middle income
+Belarus,2017,330,Upper middle income
+Belarus,2018,280,Upper middle income
+Belarus,2019,230,Upper middle income
+Belarus,2020,260,Upper middle income
+Belarus,2021,200,Upper middle income
+Belize,2001,20,Upper middle income
+Belize,2002,16,Upper middle income
+Belize,2003,15,Upper middle income
+Belize,2004,8,Upper middle income
+Belize,2005,6,Upper middle income
+Belize,2006,15,Upper middle income
+Belize,2007,8,Upper middle income
+Belize,2008,15,Upper middle income
+Belize,2009,12,Upper middle income
+Belize,2010,12,Upper middle income
+Belize,2011,11,Upper middle income
+Belize,2012,7,Upper middle income
+Belize,2013,14,Upper middle income
+Belize,2014,4,Upper middle income
+Belize,2015,7,Upper middle income
+Belize,2016,6,Upper middle income
+Belize,2017,13,Upper middle income
+Belize,2018,4,Upper middle income
+Belize,2019,6,Upper middle income
+Belize,2020,3,Upper middle income
+Belize,2021,2,Upper middle income
+Bolivia (Plurinational State of),2001,2400,Lower middle income
+Bolivia (Plurinational State of),2002,2200,Lower middle income
+Bolivia (Plurinational State of),2003,2100,Lower middle income
+Bolivia (Plurinational State of),2004,2000,Lower middle income
+Bolivia (Plurinational State of),2005,1900,Lower middle income
+Bolivia (Plurinational State of),2006,1800,Lower middle income
+Bolivia (Plurinational State of),2007,1700,Lower middle income
+Bolivia (Plurinational State of),2008,1700,Lower middle income
+Bolivia (Plurinational State of),2009,1600,Lower middle income
+Bolivia (Plurinational State of),2010,1500,Lower middle income
+Bolivia (Plurinational State of),2011,1400,Lower middle income
+Bolivia (Plurinational State of),2012,1400,Lower middle income
+Bolivia (Plurinational State of),2013,1400,Lower middle income
+Bolivia (Plurinational State of),2014,1300,Lower middle income
+Bolivia (Plurinational State of),2015,1300,Lower middle income
+Bolivia (Plurinational State of),2016,1300,Lower middle income
+Bolivia (Plurinational State of),2017,1300,Lower middle income
+Bolivia (Plurinational State of),2018,1200,Lower middle income
+Bolivia (Plurinational State of),2019,1200,Lower middle income
+Bolivia (Plurinational State of),2020,1300,Lower middle income
+Bolivia (Plurinational State of),2021,1300,Lower middle income
+Brazil,2001,7100,Upper middle income
+Brazil,2002,6600,Upper middle income
+Brazil,2003,6400,Upper middle income
+Brazil,2004,6400,Upper middle income
+Brazil,2005,5900,Upper middle income
+Brazil,2006,5800,Upper middle income
+Brazil,2007,5600,Upper middle income
+Brazil,2008,5700,Upper middle income
+Brazil,2009,5600,Upper middle income
+Brazil,2010,5400,Upper middle income
+Brazil,2011,5300,Upper middle income
+Brazil,2012,5100,Upper middle income
+Brazil,2013,5300,Upper middle income
+Brazil,2014,5100,Upper middle income
+Brazil,2015,5200,Upper middle income
+Brazil,2016,5100,Upper middle income
+Brazil,2017,5200,Upper middle income
+Brazil,2018,5100,Upper middle income
+Brazil,2019,5100,Upper middle income
+Brazil,2020,5100,Upper middle income
+Brazil,2021,5600,Upper middle income
+Brunei Darussalam,2001,14,High income
+Brunei Darussalam,2002,10,High income
+Brunei Darussalam,2003,10,High income
+Brunei Darussalam,2004,13,High income
+Brunei Darussalam,2005,12,High income
+Brunei Darussalam,2006,11,High income
+Brunei Darussalam,2007,9,High income
+Brunei Darussalam,2008,9,High income
+Brunei Darussalam,2009,13,High income
+Brunei Darussalam,2010,13,High income
+Brunei Darussalam,2011,8,High income
+Brunei Darussalam,2012,17,High income
+Brunei Darussalam,2013,19,High income
+Brunei Darussalam,2014,18,High income
+Brunei Darussalam,2015,16,High income
+Brunei Darussalam,2016,16,High income
+Brunei Darussalam,2017,18,High income
+Brunei Darussalam,2018,14,High income
+Brunei Darussalam,2019,18,High income
+Brunei Darussalam,2020,24,High income
+Brunei Darussalam,2021,24,High income
+Bhutan,2001,1100,Lower middle income
+Bhutan,2002,1200,Lower middle income
+Bhutan,2003,1100,Lower middle income
+Bhutan,2004,1100,Lower middle income
+Bhutan,2005,1100,Lower middle income
+Bhutan,2006,890,Lower middle income
+Bhutan,2007,900,Lower middle income
+Bhutan,2008,790,Lower middle income
+Bhutan,2009,860,Lower middle income
+Bhutan,2010,930,Lower middle income
+Bhutan,2011,810,Lower middle income
+Bhutan,2012,680,Lower middle income
+Bhutan,2013,600,Lower middle income
+Bhutan,2014,540,Lower middle income
+Bhutan,2015,450,Lower middle income
+Bhutan,2016,500,Lower middle income
+Bhutan,2017,350,Lower middle income
+Bhutan,2018,340,Lower middle income
+Bhutan,2019,340,Lower middle income
+Bhutan,2020,300,Lower middle income
+Bhutan,2021,270,Lower middle income
+Botswana,2001,640,Upper middle income
+Botswana,2002,560,Upper middle income
+Botswana,2003,560,Upper middle income
+Botswana,2004,500,Upper middle income
+Botswana,2005,470,Upper middle income
+Botswana,2006,550,Upper middle income
+Botswana,2007,870,Upper middle income
+Botswana,2008,690,Upper middle income
+Botswana,2009,740,Upper middle income
+Botswana,2010,850,Upper middle income
+Botswana,2011,900,Upper middle income
+Botswana,2012,860,Upper middle income
+Botswana,2013,750,Upper middle income
+Botswana,2014,800,Upper middle income
+Botswana,2015,870,Upper middle income
+Botswana,2016,680,Upper middle income
+Botswana,2017,790,Upper middle income
+Botswana,2018,690,Upper middle income
+Botswana,2019,940,Upper middle income
+Botswana,2020,920,Upper middle income
+Botswana,2021,810,Upper middle income
+Central African Republic,2001,4200,Low income
+Central African Republic,2002,4300,Low income
+Central African Republic,2003,4800,Low income
+Central African Republic,2004,5000,Low income
+Central African Republic,2005,5100,Low income
+Central African Republic,2006,4500,Low income
+Central African Republic,2007,4500,Low income
+Central African Republic,2008,4400,Low income
+Central African Republic,2009,4000,Low income
+Central African Republic,2010,4400,Low income
+Central African Republic,2011,4700,Low income
+Central African Republic,2012,4200,Low income
+Central African Republic,2013,4200,Low income
+Central African Republic,2014,3800,Low income
+Central African Republic,2015,3800,Low income
+Central African Republic,2016,4100,Low income
+Central African Republic,2017,4400,Low income
+Central African Republic,2018,4100,Low income
+Central African Republic,2019,3800,Low income
+Central African Republic,2020,3300,Low income
+Central African Republic,2021,3300,Low income
+Canada,2001,150,High income
+Canada,2002,140,High income
+Canada,2003,130,High income
+Canada,2004,100,High income
+Canada,2005,130,High income
+Canada,2006,130,High income
+Canada,2007,130,High income
+Canada,2008,130,High income
+Canada,2009,85,High income
+Canada,2010,91,High income
+Canada,2011,99,High income
+Canada,2012,95,High income
+Canada,2013,110,High income
+Canada,2014,110,High income
+Canada,2015,120,High income
+Canada,2016,100,High income
+Canada,2017,100,High income
+Canada,2018,100,High income
+Canada,2019,78,High income
+Canada,2020,110,High income
+Canada,2021,120,High income
+Chile,2001,630,High income
+Chile,2002,620,High income
+Chile,2003,630,High income
+Chile,2004,670,High income
+Chile,2005,620,High income
+Chile,2006,610,High income
+Chile,2007,550,High income
+Chile,2008,450,High income
+Chile,2009,490,High income
+Chile,2010,550,High income
+Chile,2011,470,High income
+Chile,2012,490,High income
+Chile,2013,480,High income
+Chile,2014,390,High income
+Chile,2015,450,High income
+Chile,2016,410,High income
+Chile,2017,410,High income
+Chile,2018,350,High income
+Chile,2019,300,High income
+Chile,2020,280,High income
+Chile,2021,330,High income
+Côte d'Ivoire,2001,3000,Lower middle income
+Côte d'Ivoire,2002,4100,Lower middle income
+Côte d'Ivoire,2003,4700,Lower middle income
+Côte d'Ivoire,2004,4900,Lower middle income
+Côte d'Ivoire,2005,5600,Lower middle income
+Côte d'Ivoire,2006,5700,Lower middle income
+Côte d'Ivoire,2007,5600,Lower middle income
+Côte d'Ivoire,2008,7500,Lower middle income
+Côte d'Ivoire,2009,7900,Lower middle income
+Côte d'Ivoire,2010,8500,Lower middle income
+Côte d'Ivoire,2011,8000,Lower middle income
+Côte d'Ivoire,2012,7300,Lower middle income
+Côte d'Ivoire,2013,6800,Lower middle income
+Côte d'Ivoire,2014,6800,Lower middle income
+Côte d'Ivoire,2015,6600,Lower middle income
+Côte d'Ivoire,2016,6700,Lower middle income
+Côte d'Ivoire,2017,6400,Lower middle income
+Côte d'Ivoire,2018,5900,Lower middle income
+Côte d'Ivoire,2019,5500,Lower middle income
+Côte d'Ivoire,2020,5800,Lower middle income
+Côte d'Ivoire,2021,5200,Lower middle income
+Cameroon,2001,2100,Lower middle income
+Cameroon,2002,4000,Lower middle income
+Cameroon,2003,4400,Lower middle income
+Cameroon,2004,5600,Lower middle income
+Cameroon,2005,5800,Lower middle income
+Cameroon,2006,6200,Lower middle income
+Cameroon,2007,6600,Lower middle income
+Cameroon,2008,7400,Lower middle income
+Cameroon,2009,7700,Lower middle income
+Cameroon,2010,8600,Lower middle income
+Cameroon,2011,7900,Lower middle income
+Cameroon,2012,7700,Lower middle income
+Cameroon,2013,7200,Lower middle income
+Cameroon,2014,6900,Lower middle income
+Cameroon,2015,6800,Lower middle income
+Cameroon,2016,6700,Lower middle income
+Cameroon,2017,6800,Lower middle income
+Cameroon,2018,6800,Lower middle income
+Cameroon,2019,6300,Lower middle income
+Cameroon,2020,6800,Lower middle income
+Cameroon,2021,6700,Lower middle income
+Democratic Republic of the Congo,2001,1900,Low income
+Democratic Republic of the Congo,2002,2000,Low income
+Democratic Republic of the Congo,2003,2600,Low income
+Democratic Republic of the Congo,2004,2200,Low income
+Democratic Republic of the Congo,2005,2200,Low income
+Democratic Republic of the Congo,2006,2500,Low income
+Democratic Republic of the Congo,2007,2400,Low income
+Democratic Republic of the Congo,2008,2500,Low income
+Democratic Republic of the Congo,2009,2400,Low income
+Democratic Republic of the Congo,2010,2400,Low income
+Democratic Republic of the Congo,2011,2300,Low income
+Democratic Republic of the Congo,2012,2200,Low income
+Democratic Republic of the Congo,2013,2300,Low income
+Democratic Republic of the Congo,2014,2400,Low income
+Democratic Republic of the Congo,2015,2400,Low income
+Democratic Republic of the Congo,2016,2200,Low income
+Democratic Republic of the Congo,2017,2300,Low income
+Democratic Republic of the Congo,2018,2100,Low income
+Democratic Republic of the Congo,2019,1800,Low income
+Democratic Republic of the Congo,2020,2000,Low income
+Democratic Republic of the Congo,2021,1900,Low income
+Colombia,2001,1400,Upper middle income
+Colombia,2002,1400,Upper middle income
+Colombia,2003,1400,Upper middle income
+Colombia,2004,1300,Upper middle income
+Colombia,2005,1200,Upper middle income
+Colombia,2006,1100,Upper middle income
+Colombia,2007,1200,Upper middle income
+Colombia,2008,1200,Upper middle income
+Colombia,2009,1100,Upper middle income
+Colombia,2010,1000,Upper middle income
+Colombia,2011,950,Upper middle income
+Colombia,2012,1000,Upper middle income
+Colombia,2013,1000,Upper middle income
+Colombia,2014,1100,Upper middle income
+Colombia,2015,1100,Upper middle income
+Colombia,2016,1100,Upper middle income
+Colombia,2017,1000,Upper middle income
+Colombia,2018,1200,Upper middle income
+Colombia,2019,1200,Upper middle income
+Colombia,2020,1000,Upper middle income
+Colombia,2021,1200,Upper middle income
+Comoros,2001,59,Lower middle income
+Comoros,2002,67,Lower middle income
+Comoros,2003,81,Lower middle income
+Comoros,2004,74,Lower middle income
+Comoros,2005,65,Lower middle income
+Comoros,2006,66,Lower middle income
+Comoros,2007,67,Lower middle income
+Comoros,2008,65,Lower middle income
+Comoros,2009,71,Lower middle income
+Comoros,2010,74,Lower middle income
+Comoros,2011,77,Lower middle income
+Comoros,2012,74,Lower middle income
+Comoros,2013,78,Lower middle income
+Comoros,2014,69,Lower middle income
+Comoros,2015,73,Lower middle income
+Comoros,2016,65,Lower middle income
+Comoros,2017,80,Lower middle income
+Comoros,2018,80,Lower middle income
+Comoros,2019,49,Lower middle income
+Comoros,2020,58,Lower middle income
+Comoros,2021,58,Lower middle income
+Cabo Verde,2001,29,Lower middle income
+Cabo Verde,2002,30,Lower middle income
+Cabo Verde,2003,30,Lower middle income
+Cabo Verde,2004,30,Lower middle income
+Cabo Verde,2005,31,Lower middle income
+Cabo Verde,2006,31,Lower middle income
+Cabo Verde,2007,31,Lower middle income
+Cabo Verde,2008,32,Lower middle income
+Cabo Verde,2009,32,Lower middle income
+Cabo Verde,2010,32,Lower middle income
+Cabo Verde,2011,32,Lower middle income
+Cabo Verde,2012,22,Lower middle income
+Cabo Verde,2013,22,Lower middle income
+Cabo Verde,2014,22,Lower middle income
+Cabo Verde,2015,22,Lower middle income
+Cabo Verde,2016,22,Lower middle income
+Cabo Verde,2017,22,Lower middle income
+Cabo Verde,2018,22,Lower middle income
+Cabo Verde,2019,22,Lower middle income
+Cabo Verde,2020,25,Lower middle income
+Cabo Verde,2021,23,Lower middle income
+Costa Rica,2001,80,Upper middle income
+Costa Rica,2002,82,Upper middle income
+Costa Rica,2003,79,Upper middle income
+Costa Rica,2004,75,Upper middle income
+Costa Rica,2005,66,Upper middle income
+Costa Rica,2006,63,Upper middle income
+Costa Rica,2007,41,Upper middle income
+Costa Rica,2008,58,Upper middle income
+Costa Rica,2009,42,Upper middle income
+Costa Rica,2010,47,Upper middle income
+Costa Rica,2011,61,Upper middle income
+Costa Rica,2012,50,Upper middle income
+Costa Rica,2013,40,Upper middle income
+Costa Rica,2014,45,Upper middle income
+Costa Rica,2015,33,Upper middle income
+Costa Rica,2016,33,Upper middle income
+Costa Rica,2017,37,Upper middle income
+Costa Rica,2018,38,Upper middle income
+Costa Rica,2019,38,Upper middle income
+Costa Rica,2020,36,Upper middle income
+Costa Rica,2021,38,Upper middle income
+Cuba,2001,38,Upper middle income
+Cuba,2002,37,Upper middle income
+Cuba,2003,52,Upper middle income
+Cuba,2004,43,Upper middle income
+Cuba,2005,43,Upper middle income
+Cuba,2006,47,Upper middle income
+Cuba,2007,39,Upper middle income
+Cuba,2008,47,Upper middle income
+Cuba,2009,38,Upper middle income
+Cuba,2010,45,Upper middle income
+Cuba,2011,41,Upper middle income
+Cuba,2012,41,Upper middle income
+Cuba,2013,46,Upper middle income
+Cuba,2014,38,Upper middle income
+Cuba,2015,49,Upper middle income
+Cuba,2016,42,Upper middle income
+Cuba,2017,39,Upper middle income
+Cuba,2018,29,Upper middle income
+Cuba,2019,34,Upper middle income
+Cuba,2020,35,Upper middle income
+Cuba,2021,55,Upper middle income
+Cyprus,2001,1,High income
+Cyprus,2002,2,High income
+Cyprus,2003,3,High income
+Cyprus,2004,4,High income
+Cyprus,2005,5,High income
+Cyprus,2006,3,High income
+Cyprus,2007,1,High income
+Cyprus,2008,2,High income
+Cyprus,2009,1,High income
+Cyprus,2010,1,High income
+Cyprus,2011,4,High income
+Cyprus,2012,5,High income
+Cyprus,2013,1,High income
+Cyprus,2014,5,High income
+Cyprus,2015,2,High income
+Cyprus,2016,3,High income
+Cyprus,2017,4,High income
+Cyprus,2018,5,High income
+Cyprus,2019,2,High income
+Cyprus,2020,2,High income
+Cyprus,2021,2,High income
+Czechia,2001,96,High income
+Czechia,2002,85,High income
+Czechia,2003,83,High income
+Czechia,2004,69,High income
+Czechia,2005,70,High income
+Czechia,2006,62,High income
+Czechia,2007,71,High income
+Czechia,2008,54,High income
+Czechia,2009,52,High income
+Czechia,2010,40,High income
+Czechia,2011,56,High income
+Czechia,2012,30,High income
+Czechia,2013,67,High income
+Czechia,2014,39,High income
+Czechia,2015,57,High income
+Czechia,2016,43,High income
+Czechia,2017,37,High income
+Czechia,2018,38,High income
+Czechia,2019,22,High income
+Czechia,2020,24,High income
+Czechia,2021,37,High income
+Djibouti,2001,8700,Lower middle income
+Djibouti,2002,5700,Lower middle income
+Djibouti,2003,5400,Lower middle income
+Djibouti,2004,4400,Lower middle income
+Djibouti,2005,4400,Lower middle income
+Djibouti,2006,3700,Lower middle income
+Djibouti,2007,3200,Lower middle income
+Djibouti,2008,3400,Lower middle income
+Djibouti,2009,3200,Lower middle income
+Djibouti,2010,3600,Lower middle income
+Djibouti,2011,2800,Lower middle income
+Djibouti,2012,2500,Lower middle income
+Djibouti,2013,1900,Lower middle income
+Djibouti,2014,1700,Lower middle income
+Djibouti,2015,1800,Lower middle income
+Djibouti,2016,1600,Lower middle income
+Djibouti,2017,1200,Lower middle income
+Djibouti,2018,1200,Lower middle income
+Djibouti,2019,1100,Lower middle income
+Djibouti,2020,1000,Lower middle income
+Djibouti,2021,1100,Lower middle income
+Dominican Republic,2001,830,Upper middle income
+Dominican Republic,2002,860,Upper middle income
+Dominican Republic,2003,930,Upper middle income
+Dominican Republic,2004,880,Upper middle income
+Dominican Republic,2005,700,Upper middle income
+Dominican Republic,2006,810,Upper middle income
+Dominican Republic,2007,740,Upper middle income
+Dominican Republic,2008,700,Upper middle income
+Dominican Republic,2009,590,Upper middle income
+Dominican Republic,2010,690,Upper middle income
+Dominican Republic,2011,590,Upper middle income
+Dominican Republic,2012,550,Upper middle income
+Dominican Republic,2013,470,Upper middle income
+Dominican Republic,2014,450,Upper middle income
+Dominican Republic,2015,400,Upper middle income
+Dominican Republic,2016,350,Upper middle income
+Dominican Republic,2017,300,Upper middle income
+Dominican Republic,2018,250,Upper middle income
+Dominican Republic,2019,190,Upper middle income
+Dominican Republic,2020,220,Upper middle income
+Dominican Republic,2021,280,Upper middle income
+Algeria,2001,7700,Upper middle income
+Algeria,2002,7600,Upper middle income
+Algeria,2003,7600,Upper middle income
+Algeria,2004,7300,Upper middle income
+Algeria,2005,7500,Upper middle income
+Algeria,2006,7000,Upper middle income
+Algeria,2007,6600,Upper middle income
+Algeria,2008,6000,Upper middle income
+Algeria,2009,6000,Upper middle income
+Algeria,2010,5800,Upper middle income
+Algeria,2011,5200,Upper middle income
+Algeria,2012,4900,Upper middle income
+Algeria,2013,4400,Upper middle income
+Algeria,2014,4400,Upper middle income
+Algeria,2015,4300,Upper middle income
+Algeria,2016,4100,Upper middle income
+Algeria,2017,4100,Upper middle income
+Algeria,2018,4200,Upper middle income
+Algeria,2019,3700,Upper middle income
+Algeria,2020,3000,Upper middle income
+Algeria,2021,3300,Upper middle income
+Ecuador,2001,1300,Upper middle income
+Ecuador,2002,1200,Upper middle income
+Ecuador,2003,1100,Upper middle income
+Ecuador,2004,1100,Upper middle income
+Ecuador,2005,1100,Upper middle income
+Ecuador,2006,1100,Upper middle income
+Ecuador,2007,980,Upper middle income
+Ecuador,2008,920,Upper middle income
+Ecuador,2009,780,Upper middle income
+Ecuador,2010,740,Upper middle income
+Ecuador,2011,640,Upper middle income
+Ecuador,2012,570,Upper middle income
+Ecuador,2013,530,Upper middle income
+Ecuador,2014,550,Upper middle income
+Ecuador,2015,560,Upper middle income
+Ecuador,2016,540,Upper middle income
+Ecuador,2017,610,Upper middle income
+Ecuador,2018,540,Upper middle income
+Ecuador,2019,570,Upper middle income
+Ecuador,2020,490,Upper middle income
+Ecuador,2021,640,Upper middle income
+Egypt,2001,1100,Lower middle income
+Egypt,2002,1100,Lower middle income
+Egypt,2003,1200,Lower middle income
+Egypt,2004,960,Lower middle income
+Egypt,2005,1000,Lower middle income
+Egypt,2006,900,Lower middle income
+Egypt,2007,900,Lower middle income
+Egypt,2008,920,Lower middle income
+Egypt,2009,760,Lower middle income
+Egypt,2010,640,Lower middle income
+Egypt,2011,780,Lower middle income
+Egypt,2012,620,Lower middle income
+Egypt,2013,310,Lower middle income
+Egypt,2014,300,Lower middle income
+Egypt,2015,430,Lower middle income
+Egypt,2016,440,Lower middle income
+Egypt,2017,450,Lower middle income
+Egypt,2018,450,Lower middle income
+Egypt,2019,460,Lower middle income
+Egypt,2020,470,Lower middle income
+Egypt,2021,480,Lower middle income
+Eritrea,2001,3300,Low income
+Eritrea,2002,3200,Low income
+Eritrea,2003,5100,Low income
+Eritrea,2004,4300,Low income
+Eritrea,2005,3400,Low income
+Eritrea,2006,2600,Low income
+Eritrea,2007,2900,Low income
+Eritrea,2008,2200,Low income
+Eritrea,2009,2000,Low income
+Eritrea,2010,1800,Low income
+Eritrea,2011,1800,Low income
+Eritrea,2012,1800,Low income
+Eritrea,2013,1800,Low income
+Eritrea,2014,1400,Low income
+Eritrea,2015,1200,Low income
+Eritrea,2016,1200,Low income
+Eritrea,2017,1100,Low income
+Eritrea,2018,1000,Low income
+Eritrea,2019,1000,Low income
+Eritrea,2020,890,Low income
+Eritrea,2021,930,Low income
+Spain,2001,510,High income
+Spain,2002,510,High income
+Spain,2003,490,High income
+Spain,2004,460,High income
+Spain,2005,490,High income
+Spain,2006,410,High income
+Spain,2007,420,High income
+Spain,2008,360,High income
+Spain,2009,410,High income
+Spain,2010,410,High income
+Spain,2011,300,High income
+Spain,2012,330,High income
+Spain,2013,300,High income
+Spain,2014,280,High income
+Spain,2015,250,High income
+Spain,2016,250,High income
+Spain,2017,250,High income
+Spain,2018,260,High income
+Spain,2019,220,High income
+Spain,2020,200,High income
+Spain,2021,180,High income
+Estonia,2001,150,High income
+Estonia,2002,140,High income
+Estonia,2003,140,High income
+Estonia,2004,100,High income
+Estonia,2005,52,High income
+Estonia,2006,70,High income
+Estonia,2007,63,High income
+Estonia,2008,56,High income
+Estonia,2009,50,High income
+Estonia,2010,42,High income
+Estonia,2011,46,High income
+Estonia,2012,36,High income
+Estonia,2013,26,High income
+Estonia,2014,29,High income
+Estonia,2015,22,High income
+Estonia,2016,28,High income
+Estonia,2017,24,High income
+Estonia,2018,13,High income
+Estonia,2019,16,High income
+Estonia,2020,9,High income
+Estonia,2021,13,High income
+Ethiopia,2001,60000,Low income
+Ethiopia,2002,57000,Low income
+Ethiopia,2003,55000,Low income
+Ethiopia,2004,52000,Low income
+Ethiopia,2005,50000,Low income
+Ethiopia,2006,49000,Low income
+Ethiopia,2007,45000,Low income
+Ethiopia,2008,40000,Low income
+Ethiopia,2009,36000,Low income
+Ethiopia,2010,32000,Low income
+Ethiopia,2011,30000,Low income
+Ethiopia,2012,34000,Low income
+Ethiopia,2013,36000,Low income
+Ethiopia,2014,37000,Low income
+Ethiopia,2015,27000,Low income
+Ethiopia,2016,27000,Low income
+Ethiopia,2017,27000,Low income
+Ethiopia,2018,25000,Low income
+Ethiopia,2019,22000,Low income
+Ethiopia,2020,21000,Low income
+Ethiopia,2021,20000,Low income
+Fiji,2001,17,Upper middle income
+Fiji,2002,19,Upper middle income
+Fiji,2003,32,Upper middle income
+Fiji,2004,34,Upper middle income
+Fiji,2005,30,Upper middle income
+Fiji,2006,26,Upper middle income
+Fiji,2007,38,Upper middle income
+Fiji,2008,24,Upper middle income
+Fiji,2009,19,Upper middle income
+Fiji,2010,28,Upper middle income
+Fiji,2011,31,Upper middle income
+Fiji,2012,35,Upper middle income
+Fiji,2013,34,Upper middle income
+Fiji,2014,42,Upper middle income
+Fiji,2015,36,Upper middle income
+Fiji,2016,37,Upper middle income
+Fiji,2017,38,Upper middle income
+Fiji,2018,39,Upper middle income
+Fiji,2019,40,Upper middle income
+Fiji,2020,40,Upper middle income
+Fiji,2021,40,Upper middle income
+Micronesia (Federated States of),2001,110,Lower middle income
+Micronesia (Federated States of),2002,130,Lower middle income
+Micronesia (Federated States of),2003,100,Lower middle income
+Micronesia (Federated States of),2004,110,Lower middle income
+Micronesia (Federated States of),2005,90,Lower middle income
+Micronesia (Federated States of),2006,88,Lower middle income
+Micronesia (Federated States of),2007,110,Lower middle income
+Micronesia (Federated States of),2008,120,Lower middle income
+Micronesia (Federated States of),2009,96,Lower middle income
+Micronesia (Federated States of),2010,98,Lower middle income
+Micronesia (Federated States of),2011,88,Lower middle income
+Micronesia (Federated States of),2012,84,Lower middle income
+Micronesia (Federated States of),2013,86,Lower middle income
+Micronesia (Federated States of),2014,110,Lower middle income
+Micronesia (Federated States of),2015,58,Lower middle income
+Micronesia (Federated States of),2016,78,Lower middle income
+Micronesia (Federated States of),2017,68,Lower middle income
+Micronesia (Federated States of),2018,50,Lower middle income
+Micronesia (Federated States of),2019,49,Lower middle income
+Micronesia (Federated States of),2020,48,Lower middle income
+Micronesia (Federated States of),2021,37,Lower middle income
+Gabon,2001,430,Upper middle income
+Gabon,2002,590,Upper middle income
+Gabon,2003,650,Upper middle income
+Gabon,2004,780,Upper middle income
+Gabon,2005,740,Upper middle income
+Gabon,2006,690,Upper middle income
+Gabon,2007,800,Upper middle income
+Gabon,2008,660,Upper middle income
+Gabon,2009,1000,Upper middle income
+Gabon,2010,1000,Upper middle income
+Gabon,2011,1000,Upper middle income
+Gabon,2012,1100,Upper middle income
+Gabon,2013,1100,Upper middle income
+Gabon,2014,1200,Upper middle income
+Gabon,2015,1300,Upper middle income
+Gabon,2016,1300,Upper middle income
+Gabon,2017,1400,Upper middle income
+Gabon,2018,1300,Upper middle income
+Gabon,2019,1400,Upper middle income
+Gabon,2020,1500,Upper middle income
+Gabon,2021,1500,Upper middle income
+United Kingdom,2001,500,High income
+United Kingdom,2002,510,High income
+United Kingdom,2003,510,High income
+United Kingdom,2004,450,High income
+United Kingdom,2005,460,High income
+United Kingdom,2006,480,High income
+United Kingdom,2007,390,High income
+United Kingdom,2008,440,High income
+United Kingdom,2009,400,High income
+United Kingdom,2010,370,High income
+United Kingdom,2011,330,High income
+United Kingdom,2012,330,High income
+United Kingdom,2013,350,High income
+United Kingdom,2014,360,High income
+United Kingdom,2015,350,High income
+United Kingdom,2016,300,High income
+United Kingdom,2017,260,High income
+United Kingdom,2018,270,High income
+United Kingdom,2019,230,High income
+United Kingdom,2020,230,High income
+United Kingdom,2021,200,High income
+Georgia,2001,300,Upper middle income
+Georgia,2002,310,Upper middle income
+Georgia,2003,270,Upper middle income
+Georgia,2004,280,Upper middle income
+Georgia,2005,230,Upper middle income
+Georgia,2006,230,Upper middle income
+Georgia,2007,240,Upper middle income
+Georgia,2008,220,Upper middle income
+Georgia,2009,230,Upper middle income
+Georgia,2010,230,Upper middle income
+Georgia,2011,250,Upper middle income
+Georgia,2012,250,Upper middle income
+Georgia,2013,210,Upper middle income
+Georgia,2014,190,Upper middle income
+Georgia,2015,160,Upper middle income
+Georgia,2016,170,Upper middle income
+Georgia,2017,160,Upper middle income
+Georgia,2018,150,Upper middle income
+Georgia,2019,140,Upper middle income
+Georgia,2020,83,Upper middle income
+Georgia,2021,64,Upper middle income
+Ghana,2001,9600,Lower middle income
+Ghana,2002,10000,Lower middle income
+Ghana,2003,11000,Lower middle income
+Ghana,2004,11000,Lower middle income
+Ghana,2005,11000,Lower middle income
+Ghana,2006,11000,Lower middle income
+Ghana,2007,10000,Lower middle income
+Ghana,2008,10000,Lower middle income
+Ghana,2009,11000,Lower middle income
+Ghana,2010,10000,Lower middle income
+Ghana,2011,10000,Lower middle income
+Ghana,2012,11000,Lower middle income
+Ghana,2013,10000,Lower middle income
+Ghana,2014,11000,Lower middle income
+Ghana,2015,11000,Lower middle income
+Ghana,2016,11000,Lower middle income
+Ghana,2017,11000,Lower middle income
+Ghana,2018,11000,Lower middle income
+Ghana,2019,10000,Lower middle income
+Ghana,2020,12000,Lower middle income
+Ghana,2021,12000,Lower middle income
+Guinea,2001,2100,Lower middle income
+Guinea,2002,2300,Lower middle income
+Guinea,2003,2500,Lower middle income
+Guinea,2004,2700,Lower middle income
+Guinea,2005,3200,Lower middle income
+Guinea,2006,2900,Lower middle income
+Guinea,2007,3000,Lower middle income
+Guinea,2008,3100,Lower middle income
+Guinea,2009,3800,Lower middle income
+Guinea,2010,3400,Lower middle income
+Guinea,2011,3200,Lower middle income
+Guinea,2012,3100,Lower middle income
+Guinea,2013,3300,Lower middle income
+Guinea,2014,3100,Lower middle income
+Guinea,2015,3100,Lower middle income
+Guinea,2016,3100,Lower middle income
+Guinea,2017,3000,Lower middle income
+Guinea,2018,3000,Lower middle income
+Guinea,2019,2600,Lower middle income
+Guinea,2020,2900,Lower middle income
+Guinea,2021,2400,Lower middle income
+Gambia,2001,370,Low income
+Gambia,2002,350,Low income
+Gambia,2003,360,Low income
+Gambia,2004,320,Low income
+Gambia,2005,370,Low income
+Gambia,2006,460,Low income
+Gambia,2007,440,Low income
+Gambia,2008,380,Low income
+Gambia,2009,450,Low income
+Gambia,2010,460,Low income
+Gambia,2011,390,Low income
+Gambia,2012,470,Low income
+Gambia,2013,520,Low income
+Gambia,2014,430,Low income
+Gambia,2015,470,Low income
+Gambia,2016,490,Low income
+Gambia,2017,500,Low income
+Gambia,2018,530,Low income
+Gambia,2019,470,Low income
+Gambia,2020,580,Low income
+Gambia,2021,650,Low income
+Guinea-Bissau,2001,380,Low income
+Guinea-Bissau,2002,440,Low income
+Guinea-Bissau,2003,510,Low income
+Guinea-Bissau,2004,530,Low income
+Guinea-Bissau,2005,580,Low income
+Guinea-Bissau,2006,520,Low income
+Guinea-Bissau,2007,550,Low income
+Guinea-Bissau,2008,550,Low income
+Guinea-Bissau,2009,540,Low income
+Guinea-Bissau,2010,540,Low income
+Guinea-Bissau,2011,540,Low income
+Guinea-Bissau,2012,570,Low income
+Guinea-Bissau,2013,500,Low income
+Guinea-Bissau,2014,450,Low income
+Guinea-Bissau,2015,560,Low income
+Guinea-Bissau,2016,480,Low income
+Guinea-Bissau,2017,490,Low income
+Guinea-Bissau,2018,510,Low income
+Guinea-Bissau,2019,440,Low income
+Guinea-Bissau,2020,400,Low income
+Guinea-Bissau,2021,440,Low income
+Equatorial Guinea,2001,490,Upper middle income
+Equatorial Guinea,2002,520,Upper middle income
+Equatorial Guinea,2003,550,Upper middle income
+Equatorial Guinea,2004,560,Upper middle income
+Equatorial Guinea,2005,550,Upper middle income
+Equatorial Guinea,2006,530,Upper middle income
+Equatorial Guinea,2007,510,Upper middle income
+Equatorial Guinea,2008,500,Upper middle income
+Equatorial Guinea,2009,510,Upper middle income
+Equatorial Guinea,2010,730,Upper middle income
+Equatorial Guinea,2011,480,Upper middle income
+Equatorial Guinea,2012,470,Upper middle income
+Equatorial Guinea,2013,470,Upper middle income
+Equatorial Guinea,2014,600,Upper middle income
+Equatorial Guinea,2015,490,Upper middle income
+Equatorial Guinea,2016,470,Upper middle income
+Equatorial Guinea,2017,580,Upper middle income
+Equatorial Guinea,2018,660,Upper middle income
+Equatorial Guinea,2019,670,Upper middle income
+Equatorial Guinea,2020,590,Upper middle income
+Equatorial Guinea,2021,530,Upper middle income
+Greece,2001,110,High income
+Greece,2002,93,High income
+Greece,2003,120,High income
+Greece,2004,82,High income
+Greece,2005,98,High income
+Greece,2006,87,High income
+Greece,2007,100,High income
+Greece,2008,86,High income
+Greece,2009,94,High income
+Greece,2010,78,High income
+Greece,2011,75,High income
+Greece,2012,110,High income
+Greece,2013,78,High income
+Greece,2014,55,High income
+Greece,2015,45,High income
+Greece,2016,48,High income
+Greece,2017,58,High income
+Greece,2018,50,High income
+Greece,2019,44,High income
+Greece,2020,38,High income
+Greece,2021,34,High income
+Guatemala,2001,520,Upper middle income
+Guatemala,2002,450,Upper middle income
+Guatemala,2003,420,Upper middle income
+Guatemala,2004,390,Upper middle income
+Guatemala,2005,390,Upper middle income
+Guatemala,2006,370,Upper middle income
+Guatemala,2007,330,Upper middle income
+Guatemala,2008,370,Upper middle income
+Guatemala,2009,390,Upper middle income
+Guatemala,2010,370,Upper middle income
+Guatemala,2011,320,Upper middle income
+Guatemala,2012,270,Upper middle income
+Guatemala,2013,350,Upper middle income
+Guatemala,2014,340,Upper middle income
+Guatemala,2015,340,Upper middle income
+Guatemala,2016,350,Upper middle income
+Guatemala,2017,340,Upper middle income
+Guatemala,2018,320,Upper middle income
+Guatemala,2019,350,Upper middle income
+Guatemala,2020,220,Upper middle income
+Guatemala,2021,250,Upper middle income
+Guyana,2001,74,High income
+Guyana,2002,110,High income
+Guyana,2003,96,High income
+Guyana,2004,130,High income
+Guyana,2005,110,High income
+Guyana,2006,110,High income
+Guyana,2007,130,High income
+Guyana,2008,99,High income
+Guyana,2009,130,High income
+Guyana,2010,170,High income
+Guyana,2011,110,High income
+Guyana,2012,160,High income
+Guyana,2013,120,High income
+Guyana,2014,84,High income
+Guyana,2015,89,High income
+Guyana,2016,97,High income
+Guyana,2017,83,High income
+Guyana,2018,60,High income
+Guyana,2019,92,High income
+Guyana,2020,91,High income
+Guyana,2021,120,High income
+Honduras,2001,420,Lower middle income
+Honduras,2002,420,Lower middle income
+Honduras,2003,420,Lower middle income
+Honduras,2004,410,Lower middle income
+Honduras,2005,400,Lower middle income
+Honduras,2006,390,Lower middle income
+Honduras,2007,380,Lower middle income
+Honduras,2008,380,Lower middle income
+Honduras,2009,370,Lower middle income
+Honduras,2010,370,Lower middle income
+Honduras,2011,370,Lower middle income
+Honduras,2012,330,Lower middle income
+Honduras,2013,340,Lower middle income
+Honduras,2014,340,Lower middle income
+Honduras,2015,340,Lower middle income
+Honduras,2016,390,Lower middle income
+Honduras,2017,410,Lower middle income
+Honduras,2018,430,Lower middle income
+Honduras,2019,460,Lower middle income
+Honduras,2020,530,Lower middle income
+Honduras,2021,520,Lower middle income
+Croatia,2001,150,High income
+Croatia,2002,190,High income
+Croatia,2003,160,High income
+Croatia,2004,160,High income
+Croatia,2005,120,High income
+Croatia,2006,140,High income
+Croatia,2007,100,High income
+Croatia,2008,100,High income
+Croatia,2009,120,High income
+Croatia,2010,83,High income
+Croatia,2011,66,High income
+Croatia,2012,60,High income
+Croatia,2013,54,High income
+Croatia,2014,40,High income
+Croatia,2015,46,High income
+Croatia,2016,58,High income
+Croatia,2017,61,High income
+Croatia,2018,40,High income
+Croatia,2019,36,High income
+Croatia,2020,26,High income
+Croatia,2021,22,High income
+Haiti,2001,4600,Lower middle income
+Haiti,2002,1400,Lower middle income
+Haiti,2003,1300,Lower middle income
+Haiti,2004,1300,Lower middle income
+Haiti,2005,1200,Lower middle income
+Haiti,2006,1100,Lower middle income
+Haiti,2007,1100,Lower middle income
+Haiti,2008,1000,Lower middle income
+Haiti,2009,1000,Lower middle income
+Haiti,2010,980,Lower middle income
+Haiti,2011,1000,Lower middle income
+Haiti,2012,1100,Lower middle income
+Haiti,2013,1100,Lower middle income
+Haiti,2014,1100,Lower middle income
+Haiti,2015,1100,Lower middle income
+Haiti,2016,1000,Lower middle income
+Haiti,2017,1000,Lower middle income
+Haiti,2018,1000,Lower middle income
+Haiti,2019,990,Lower middle income
+Haiti,2020,980,Lower middle income
+Haiti,2021,1500,Lower middle income
+Hungary,2001,370,High income
+Hungary,2002,320,High income
+Hungary,2003,300,High income
+Hungary,2004,300,High income
+Hungary,2005,250,High income
+Hungary,2006,190,High income
+Hungary,2007,220,High income
+Hungary,2008,190,High income
+Hungary,2009,170,High income
+Hungary,2010,150,High income
+Hungary,2011,120,High income
+Hungary,2012,130,High income
+Hungary,2013,98,High income
+Hungary,2014,87,High income
+Hungary,2015,110,High income
+Hungary,2016,66,High income
+Hungary,2017,64,High income
+Hungary,2018,85,High income
+Hungary,2019,63,High income
+Hungary,2020,55,High income
+Hungary,2021,57,High income
+Indonesia,2001,123000,Upper middle income
+Indonesia,2002,121000,Upper middle income
+Indonesia,2003,120000,Upper middle income
+Indonesia,2004,118000,Upper middle income
+Indonesia,2005,118000,Upper middle income
+Indonesia,2006,119000,Upper middle income
+Indonesia,2007,119000,Upper middle income
+Indonesia,2008,119000,Upper middle income
+Indonesia,2009,116000,Upper middle income
+Indonesia,2010,114000,Upper middle income
+Indonesia,2011,112000,Upper middle income
+Indonesia,2012,109000,Upper middle income
+Indonesia,2013,105000,Upper middle income
+Indonesia,2014,102000,Upper middle income
+Indonesia,2015,98000,Upper middle income
+Indonesia,2016,97000,Upper middle income
+Indonesia,2017,95000,Upper middle income
+Indonesia,2018,94000,Upper middle income
+Indonesia,2019,92000,Upper middle income
+Indonesia,2020,101000,Upper middle income
+Indonesia,2021,128000,Upper middle income
+India,2001,757000,Lower middle income
+India,2002,720000,Lower middle income
+India,2003,675000,Lower middle income
+India,2004,624000,Lower middle income
+India,2005,598000,Lower middle income
+India,2006,581000,Lower middle income
+India,2007,560000,Lower middle income
+India,2008,539000,Lower middle income
+India,2009,498000,Lower middle income
+India,2010,469000,Lower middle income
+India,2011,452000,Lower middle income
+India,2012,431000,Lower middle income
+India,2013,415000,Lower middle income
+India,2014,392000,Lower middle income
+India,2015,375000,Lower middle income
+India,2016,359000,Lower middle income
+India,2017,346000,Lower middle income
+India,2018,336000,Lower middle income
+India,2019,322000,Lower middle income
+India,2020,295000,Lower middle income
+India,2021,317000,Lower middle income
+Ireland,2001,35,High income
+Ireland,2002,43,High income
+Ireland,2003,39,High income
+Ireland,2004,40,High income
+Ireland,2005,25,High income
+Ireland,2006,41,High income
+Ireland,2007,53,High income
+Ireland,2008,32,High income
+Ireland,2009,36,High income
+Ireland,2010,35,High income
+Ireland,2011,29,High income
+Ireland,2012,27,High income
+Ireland,2013,23,High income
+Ireland,2014,24,High income
+Ireland,2015,18,High income
+Ireland,2016,17,High income
+Ireland,2017,16,High income
+Ireland,2018,25,High income
+Ireland,2019,7,High income
+Ireland,2020,17,High income
+Ireland,2021,13,High income
+Iran (Islamic Republic of),2001,600,Upper middle income
+Iran (Islamic Republic of),2002,600,Upper middle income
+Iran (Islamic Republic of),2003,610,Upper middle income
+Iran (Islamic Republic of),2004,620,Upper middle income
+Iran (Islamic Republic of),2005,640,Upper middle income
+Iran (Islamic Republic of),2006,650,Upper middle income
+Iran (Islamic Republic of),2007,660,Upper middle income
+Iran (Islamic Republic of),2008,670,Upper middle income
+Iran (Islamic Republic of),2009,680,Upper middle income
+Iran (Islamic Republic of),2010,690,Upper middle income
+Iran (Islamic Republic of),2011,690,Upper middle income
+Iran (Islamic Republic of),2012,700,Upper middle income
+Iran (Islamic Republic of),2013,650,Upper middle income
+Iran (Islamic Republic of),2014,600,Upper middle income
+Iran (Islamic Republic of),2015,840,Upper middle income
+Iran (Islamic Republic of),2016,780,Upper middle income
+Iran (Islamic Republic of),2017,730,Upper middle income
+Iran (Islamic Republic of),2018,870,Upper middle income
+Iran (Islamic Republic of),2019,880,Upper middle income
+Iran (Islamic Republic of),2020,880,Upper middle income
+Iran (Islamic Republic of),2021,890,Upper middle income
+Iraq,2001,1200,Upper middle income
+Iraq,2002,1200,Upper middle income
+Iraq,2003,1500,Upper middle income
+Iraq,2004,1400,Upper middle income
+Iraq,2005,1400,Upper middle income
+Iraq,2006,1400,Upper middle income
+Iraq,2007,1300,Upper middle income
+Iraq,2008,1100,Upper middle income
+Iraq,2009,1100,Upper middle income
+Iraq,2010,1100,Upper middle income
+Iraq,2011,1000,Upper middle income
+Iraq,2012,1000,Upper middle income
+Iraq,2013,1000,Upper middle income
+Iraq,2014,1000,Upper middle income
+Iraq,2015,1000,Upper middle income
+Iraq,2016,970,Upper middle income
+Iraq,2017,940,Upper middle income
+Iraq,2018,900,Upper middle income
+Iraq,2019,860,Upper middle income
+Iraq,2020,820,Upper middle income
+Iraq,2021,790,Upper middle income
+Israel,2001,55,High income
+Israel,2002,60,High income
+Israel,2003,50,High income
+Israel,2004,43,High income
+Israel,2005,50,High income
+Israel,2006,37,High income
+Israel,2007,41,High income
+Israel,2008,29,High income
+Israel,2009,24,High income
+Israel,2010,28,High income
+Israel,2011,22,High income
+Israel,2012,22,High income
+Israel,2013,15,High income
+Israel,2014,15,High income
+Israel,2015,15,High income
+Israel,2016,15,High income
+Israel,2017,12,High income
+Israel,2018,20,High income
+Israel,2019,20,High income
+Israel,2020,8,High income
+Israel,2021,10,High income
+Italy,2001,450,High income
+Italy,2002,460,High income
+Italy,2003,510,High income
+Italy,2004,410,High income
+Italy,2005,400,High income
+Italy,2006,410,High income
+Italy,2007,400,High income
+Italy,2008,390,High income
+Italy,2009,410,High income
+Italy,2010,380,High income
+Italy,2011,390,High income
+Italy,2012,340,High income
+Italy,2013,270,High income
+Italy,2014,290,High income
+Italy,2015,340,High income
+Italy,2016,310,High income
+Italy,2017,300,High income
+Italy,2018,290,High income
+Italy,2019,280,High income
+Italy,2020,230,High income
+Italy,2021,240,High income
+Jamaica,2001,14,Upper middle income
+Jamaica,2002,18,Upper middle income
+Jamaica,2003,33,Upper middle income
+Jamaica,2004,17,Upper middle income
+Jamaica,2005,20,Upper middle income
+Jamaica,2006,7,Upper middle income
+Jamaica,2007,10,Upper middle income
+Jamaica,2008,12,Upper middle income
+Jamaica,2009,13,Upper middle income
+Jamaica,2010,10,Upper middle income
+Jamaica,2011,7,Upper middle income
+Jamaica,2012,8,Upper middle income
+Jamaica,2013,4,Upper middle income
+Jamaica,2014,7,Upper middle income
+Jamaica,2015,7,Upper middle income
+Jamaica,2016,7,Upper middle income
+Jamaica,2017,7,Upper middle income
+Jamaica,2018,7,Upper middle income
+Jamaica,2019,7,Upper middle income
+Jamaica,2020,7,Upper middle income
+Jamaica,2021,8,Upper middle income
+Jordan,2001,31,Upper middle income
+Jordan,2002,31,Upper middle income
+Jordan,2003,32,Upper middle income
+Jordan,2004,33,Upper middle income
+Jordan,2005,34,Upper middle income
+Jordan,2006,36,Upper middle income
+Jordan,2007,38,Upper middle income
+Jordan,2008,37,Upper middle income
+Jordan,2009,25,Upper middle income
+Jordan,2010,27,Upper middle income
+Jordan,2011,25,Upper middle income
+Jordan,2012,15,Upper middle income
+Jordan,2013,13,Upper middle income
+Jordan,2014,11,Upper middle income
+Jordan,2015,7,Upper middle income
+Jordan,2016,12,Upper middle income
+Jordan,2017,10,Upper middle income
+Jordan,2018,9,Upper middle income
+Jordan,2019,9,Upper middle income
+Jordan,2020,9,Upper middle income
+Jordan,2021,10,Upper middle income
+Japan,2001,4800,High income
+Japan,2002,4500,High income
+Japan,2003,4400,High income
+Japan,2004,4300,High income
+Japan,2005,4300,High income
+Japan,2006,4200,High income
+Japan,2007,4100,High income
+Japan,2008,4000,High income
+Japan,2009,3800,High income
+Japan,2010,3800,High income
+Japan,2011,3700,High income
+Japan,2012,3600,High income
+Japan,2013,3400,High income
+Japan,2014,3300,High income
+Japan,2015,3000,High income
+Japan,2016,3000,High income
+Japan,2017,3700,High income
+Japan,2018,3500,High income
+Japan,2019,3300,High income
+Japan,2020,2900,High income
+Japan,2021,2800,High income
+Kazakhstan,2001,3900,Upper middle income
+Kazakhstan,2002,4000,Upper middle income
+Kazakhstan,2003,3700,Upper middle income
+Kazakhstan,2004,3500,Upper middle income
+Kazakhstan,2005,3800,Upper middle income
+Kazakhstan,2006,3300,Upper middle income
+Kazakhstan,2007,3000,Upper middle income
+Kazakhstan,2008,2800,Upper middle income
+Kazakhstan,2009,2200,Upper middle income
+Kazakhstan,2010,2000,Upper middle income
+Kazakhstan,2011,1700,Upper middle income
+Kazakhstan,2012,1600,Upper middle income
+Kazakhstan,2013,1000,Upper middle income
+Kazakhstan,2014,920,Upper middle income
+Kazakhstan,2015,720,Upper middle income
+Kazakhstan,2016,610,Upper middle income
+Kazakhstan,2017,570,Upper middle income
+Kazakhstan,2018,500,Upper middle income
+Kazakhstan,2019,460,Upper middle income
+Kazakhstan,2020,410,Upper middle income
+Kazakhstan,2021,380,Upper middle income
+Kenya,2001,17000,Lower middle income
+Kenya,2002,20000,Lower middle income
+Kenya,2003,25000,Lower middle income
+Kenya,2004,27000,Lower middle income
+Kenya,2005,27000,Lower middle income
+Kenya,2006,29000,Lower middle income
+Kenya,2007,31000,Lower middle income
+Kenya,2008,31000,Lower middle income
+Kenya,2009,32000,Lower middle income
+Kenya,2010,33000,Lower middle income
+Kenya,2011,33000,Lower middle income
+Kenya,2012,32000,Lower middle income
+Kenya,2013,31000,Lower middle income
+Kenya,2014,32000,Lower middle income
+Kenya,2015,30000,Lower middle income
+Kenya,2016,29000,Lower middle income
+Kenya,2017,25000,Lower middle income
+Kenya,2018,19000,Lower middle income
+Kenya,2019,19000,Lower middle income
+Kenya,2020,20000,Lower middle income
+Kenya,2021,21000,Lower middle income
+Kyrgyzstan,2001,1300,Lower middle income
+Kyrgyzstan,2002,1100,Lower middle income
+Kyrgyzstan,2003,970,Lower middle income
+Kyrgyzstan,2004,860,Lower middle income
+Kyrgyzstan,2005,820,Lower middle income
+Kyrgyzstan,2006,830,Lower middle income
+Kyrgyzstan,2007,680,Lower middle income
+Kyrgyzstan,2008,620,Lower middle income
+Kyrgyzstan,2009,580,Lower middle income
+Kyrgyzstan,2010,590,Lower middle income
+Kyrgyzstan,2011,620,Lower middle income
+Kyrgyzstan,2012,590,Lower middle income
+Kyrgyzstan,2013,590,Lower middle income
+Kyrgyzstan,2014,480,Lower middle income
+Kyrgyzstan,2015,430,Lower middle income
+Kyrgyzstan,2016,390,Lower middle income
+Kyrgyzstan,2017,350,Lower middle income
+Kyrgyzstan,2018,340,Lower middle income
+Kyrgyzstan,2019,290,Lower middle income
+Kyrgyzstan,2020,260,Lower middle income
+Kyrgyzstan,2021,310,Lower middle income
+Cambodia,2001,6300,Lower middle income
+Cambodia,2002,5300,Lower middle income
+Cambodia,2003,4500,Lower middle income
+Cambodia,2004,4000,Lower middle income
+Cambodia,2005,3300,Lower middle income
+Cambodia,2006,3100,Lower middle income
+Cambodia,2007,3800,Lower middle income
+Cambodia,2008,3700,Lower middle income
+Cambodia,2009,3700,Lower middle income
+Cambodia,2010,3300,Lower middle income
+Cambodia,2011,3400,Lower middle income
+Cambodia,2012,3400,Lower middle income
+Cambodia,2013,3300,Lower middle income
+Cambodia,2014,3400,Lower middle income
+Cambodia,2015,3300,Lower middle income
+Cambodia,2016,3200,Lower middle income
+Cambodia,2017,3100,Lower middle income
+Cambodia,2018,3000,Lower middle income
+Cambodia,2019,2800,Lower middle income
+Cambodia,2020,2800,Lower middle income
+Cambodia,2021,2900,Lower middle income
+Kiribati,2001,41,Lower middle income
+Kiribati,2002,41,Lower middle income
+Kiribati,2003,41,Lower middle income
+Kiribati,2004,42,Lower middle income
+Kiribati,2005,42,Lower middle income
+Kiribati,2006,43,Lower middle income
+Kiribati,2007,43,Lower middle income
+Kiribati,2008,44,Lower middle income
+Kiribati,2009,44,Lower middle income
+Kiribati,2010,44,Lower middle income
+Kiribati,2011,44,Lower middle income
+Kiribati,2012,45,Lower middle income
+Kiribati,2013,45,Lower middle income
+Kiribati,2014,45,Lower middle income
+Kiribati,2015,45,Lower middle income
+Kiribati,2016,45,Lower middle income
+Kiribati,2017,45,Lower middle income
+Kiribati,2018,45,Lower middle income
+Kiribati,2019,46,Lower middle income
+Kiribati,2020,46,Lower middle income
+Kiribati,2021,47,Lower middle income
+Republic of Korea,2001,3800,High income
+Republic of Korea,2002,3900,High income
+Republic of Korea,2003,3900,High income
+Republic of Korea,2004,3500,High income
+Republic of Korea,2005,3600,High income
+Republic of Korea,2006,3400,High income
+Republic of Korea,2007,3000,High income
+Republic of Korea,2008,2900,High income
+Republic of Korea,2009,2800,High income
+Republic of Korea,2010,3000,High income
+Republic of Korea,2011,2900,High income
+Republic of Korea,2012,3000,High income
+Republic of Korea,2013,2700,High income
+Republic of Korea,2014,2800,High income
+Republic of Korea,2015,2600,High income
+Republic of Korea,2016,2600,High income
+Republic of Korea,2017,2200,High income
+Republic of Korea,2018,2100,High income
+Republic of Korea,2019,1900,High income
+Republic of Korea,2020,1600,High income
+Republic of Korea,2021,1700,High income
+Kuwait,2001,24,High income
+Kuwait,2002,30,High income
+Kuwait,2003,20,High income
+Kuwait,2004,25,High income
+Kuwait,2005,25,High income
+Kuwait,2006,17,High income
+Kuwait,2007,29,High income
+Kuwait,2008,22,High income
+Kuwait,2009,30,High income
+Kuwait,2010,32,High income
+Kuwait,2011,16,High income
+Kuwait,2012,21,High income
+Kuwait,2013,6,High income
+Kuwait,2014,5,High income
+Kuwait,2015,18,High income
+Kuwait,2016,19,High income
+Kuwait,2017,20,High income
+Kuwait,2018,15,High income
+Kuwait,2019,17,High income
+Kuwait,2020,16,High income
+Kuwait,2021,16,High income
+Lao People's Democratic Republic,2001,6600,Lower middle income
+Lao People's Democratic Republic,2002,6300,Lower middle income
+Lao People's Democratic Republic,2003,6000,Lower middle income
+Lao People's Democratic Republic,2004,5700,Lower middle income
+Lao People's Democratic Republic,2005,5200,Lower middle income
+Lao People's Democratic Republic,2006,5000,Lower middle income
+Lao People's Democratic Republic,2007,4800,Lower middle income
+Lao People's Democratic Republic,2008,4600,Lower middle income
+Lao People's Democratic Republic,2009,4600,Lower middle income
+Lao People's Democratic Republic,2010,4300,Lower middle income
+Lao People's Democratic Republic,2011,4100,Lower middle income
+Lao People's Democratic Republic,2012,4000,Lower middle income
+Lao People's Democratic Republic,2013,3800,Lower middle income
+Lao People's Democratic Republic,2014,3600,Lower middle income
+Lao People's Democratic Republic,2015,3500,Lower middle income
+Lao People's Democratic Republic,2016,3100,Lower middle income
+Lao People's Democratic Republic,2017,2600,Lower middle income
+Lao People's Democratic Republic,2018,2200,Lower middle income
+Lao People's Democratic Republic,2019,2000,Lower middle income
+Lao People's Democratic Republic,2020,1400,Lower middle income
+Lao People's Democratic Republic,2021,2000,Lower middle income
+Lebanon,2001,250,Upper middle income
+Lebanon,2002,190,Upper middle income
+Lebanon,2003,150,Upper middle income
+Lebanon,2004,140,Upper middle income
+Lebanon,2005,130,Upper middle income
+Lebanon,2006,120,Upper middle income
+Lebanon,2007,140,Upper middle income
+Lebanon,2008,150,Upper middle income
+Lebanon,2009,140,Upper middle income
+Lebanon,2010,140,Upper middle income
+Lebanon,2011,130,Upper middle income
+Lebanon,2012,150,Upper middle income
+Lebanon,2013,160,Upper middle income
+Lebanon,2014,150,Upper middle income
+Lebanon,2015,140,Upper middle income
+Lebanon,2016,130,Upper middle income
+Lebanon,2017,120,Upper middle income
+Lebanon,2018,130,Upper middle income
+Lebanon,2019,140,Upper middle income
+Lebanon,2020,130,Upper middle income
+Lebanon,2021,91,Upper middle income
+Liberia,2001,820,Low income
+Liberia,2002,760,Low income
+Liberia,2003,1400,Low income
+Liberia,2004,1200,Low income
+Liberia,2005,1800,Low income
+Liberia,2006,1900,Low income
+Liberia,2007,2100,Low income
+Liberia,2008,2400,Low income
+Liberia,2009,2400,Low income
+Liberia,2010,2400,Low income
+Liberia,2011,2200,Low income
+Liberia,2012,2200,Low income
+Liberia,2013,2400,Low income
+Liberia,2014,3200,Low income
+Liberia,2015,3000,Low income
+Liberia,2016,2400,Low income
+Liberia,2017,2100,Low income
+Liberia,2018,1900,Low income
+Liberia,2019,1800,Low income
+Liberia,2020,2300,Low income
+Liberia,2021,2100,Low income
+Libya,2001,790,Upper middle income
+Libya,2002,760,Upper middle income
+Libya,2003,780,Upper middle income
+Libya,2004,920,Upper middle income
+Libya,2005,760,Upper middle income
+Libya,2006,780,Upper middle income
+Libya,2007,720,Upper middle income
+Libya,2008,710,Upper middle income
+Libya,2009,610,Upper middle income
+Libya,2010,600,Upper middle income
+Libya,2011,550,Upper middle income
+Libya,2012,360,Upper middle income
+Libya,2013,400,Upper middle income
+Libya,2014,420,Upper middle income
+Libya,2015,490,Upper middle income
+Libya,2016,460,Upper middle income
+Libya,2017,440,Upper middle income
+Libya,2018,350,Upper middle income
+Libya,2019,290,Upper middle income
+Libya,2020,610,Upper middle income
+Libya,2021,670,Upper middle income
+Sri Lanka,2001,1500,Lower middle income
+Sri Lanka,2002,1400,Lower middle income
+Sri Lanka,2003,1500,Lower middle income
+Sri Lanka,2004,1800,Lower middle income
+Sri Lanka,2005,1000,Lower middle income
+Sri Lanka,2006,1100,Lower middle income
+Sri Lanka,2007,1100,Lower middle income
+Sri Lanka,2008,1100,Lower middle income
+Sri Lanka,2009,1200,Lower middle income
+Sri Lanka,2010,930,Lower middle income
+Sri Lanka,2011,940,Lower middle income
+Sri Lanka,2012,790,Lower middle income
+Sri Lanka,2013,800,Lower middle income
+Sri Lanka,2014,730,Lower middle income
+Sri Lanka,2015,810,Lower middle income
+Sri Lanka,2016,760,Lower middle income
+Sri Lanka,2017,770,Lower middle income
+Sri Lanka,2018,770,Lower middle income
+Sri Lanka,2019,740,Lower middle income
+Sri Lanka,2020,780,Lower middle income
+Sri Lanka,2021,790,Lower middle income
+Lesotho,2001,1700,Lower middle income
+Lesotho,2002,1500,Lower middle income
+Lesotho,2003,1300,Lower middle income
+Lesotho,2004,1600,Lower middle income
+Lesotho,2005,1800,Lower middle income
+Lesotho,2006,1600,Lower middle income
+Lesotho,2007,1500,Lower middle income
+Lesotho,2008,1400,Lower middle income
+Lesotho,2009,1300,Lower middle income
+Lesotho,2010,1300,Lower middle income
+Lesotho,2011,1300,Lower middle income
+Lesotho,2012,1200,Lower middle income
+Lesotho,2013,1200,Lower middle income
+Lesotho,2014,1100,Lower middle income
+Lesotho,2015,1100,Lower middle income
+Lesotho,2016,1000,Lower middle income
+Lesotho,2017,1000,Lower middle income
+Lesotho,2018,1100,Lower middle income
+Lesotho,2019,1300,Lower middle income
+Lesotho,2020,1500,Lower middle income
+Lesotho,2021,1600,Lower middle income
+Lithuania,2001,430,High income
+Lithuania,2002,390,High income
+Lithuania,2003,390,High income
+Lithuania,2004,320,High income
+Lithuania,2005,390,High income
+Lithuania,2006,390,High income
+Lithuania,2007,370,High income
+Lithuania,2008,360,High income
+Lithuania,2009,1300,High income
+Lithuania,2010,230,High income
+Lithuania,2011,230,High income
+Lithuania,2012,270,High income
+Lithuania,2013,220,High income
+Lithuania,2014,240,High income
+Lithuania,2015,200,High income
+Lithuania,2016,180,High income
+Lithuania,2017,160,High income
+Lithuania,2018,120,High income
+Lithuania,2019,120,High income
+Lithuania,2020,110,High income
+Lithuania,2021,100,High income
+Latvia,2001,410,High income
+Latvia,2002,270,High income
+Latvia,2003,240,High income
+Latvia,2004,200,High income
+Latvia,2005,200,High income
+Latvia,2006,200,High income
+Latvia,2007,160,High income
+Latvia,2008,130,High income
+Latvia,2009,110,High income
+Latvia,2010,94,High income
+Latvia,2011,82,High income
+Latvia,2012,64,High income
+Latvia,2013,110,High income
+Latvia,2014,69,High income
+Latvia,2015,99,High income
+Latvia,2016,80,High income
+Latvia,2017,75,High income
+Latvia,2018,65,High income
+Latvia,2019,79,High income
+Latvia,2020,61,High income
+Latvia,2021,65,High income
+Morocco,2001,2300,Lower middle income
+Morocco,2002,2500,Lower middle income
+Morocco,2003,2200,Lower middle income
+Morocco,2004,2100,Lower middle income
+Morocco,2005,2200,Lower middle income
+Morocco,2006,2200,Lower middle income
+Morocco,2007,2100,Lower middle income
+Morocco,2008,2200,Lower middle income
+Morocco,2009,2300,Lower middle income
+Morocco,2010,2300,Lower middle income
+Morocco,2011,2400,Lower middle income
+Morocco,2012,2400,Lower middle income
+Morocco,2013,2400,Lower middle income
+Morocco,2014,2500,Lower middle income
+Morocco,2015,2500,Lower middle income
+Morocco,2016,2600,Lower middle income
+Morocco,2017,2600,Lower middle income
+Morocco,2018,2600,Lower middle income
+Morocco,2019,2500,Lower middle income
+Morocco,2020,2400,Lower middle income
+Morocco,2021,2400,Lower middle income
+Republic of Moldova,2001,790,Upper middle income
+Republic of Moldova,2002,810,Upper middle income
+Republic of Moldova,2003,780,Upper middle income
+Republic of Moldova,2004,860,Upper middle income
+Republic of Moldova,2005,890,Upper middle income
+Republic of Moldova,2006,820,Upper middle income
+Republic of Moldova,2007,790,Upper middle income
+Republic of Moldova,2008,690,Upper middle income
+Republic of Moldova,2009,700,Upper middle income
+Republic of Moldova,2010,620,Upper middle income
+Republic of Moldova,2011,520,Upper middle income
+Republic of Moldova,2012,470,Upper middle income
+Republic of Moldova,2013,330,Upper middle income
+Republic of Moldova,2014,310,Upper middle income
+Republic of Moldova,2015,260,Upper middle income
+Republic of Moldova,2016,230,Upper middle income
+Republic of Moldova,2017,180,Upper middle income
+Republic of Moldova,2018,170,Upper middle income
+Republic of Moldova,2019,150,Upper middle income
+Republic of Moldova,2020,110,Upper middle income
+Republic of Moldova,2021,140,Upper middle income
+Madagascar,2001,9100,Low income
+Madagascar,2002,9800,Low income
+Madagascar,2003,9800,Low income
+Madagascar,2004,10000,Low income
+Madagascar,2005,12000,Low income
+Madagascar,2006,11000,Low income
+Madagascar,2007,12000,Low income
+Madagascar,2008,12000,Low income
+Madagascar,2009,12000,Low income
+Madagascar,2010,12000,Low income
+Madagascar,2011,12000,Low income
+Madagascar,2012,12000,Low income
+Madagascar,2013,12000,Low income
+Madagascar,2014,12000,Low income
+Madagascar,2015,12000,Low income
+Madagascar,2016,12000,Low income
+Madagascar,2017,12000,Low income
+Madagascar,2018,12000,Low income
+Madagascar,2019,11000,Low income
+Madagascar,2020,12000,Low income
+Madagascar,2021,11000,Low income
+Maldives,2001,17,Upper middle income
+Maldives,2002,25,Upper middle income
+Maldives,2003,7,Upper middle income
+Maldives,2004,3,Upper middle income
+Maldives,2005,5,Upper middle income
+Maldives,2006,6,Upper middle income
+Maldives,2007,6,Upper middle income
+Maldives,2008,8,Upper middle income
+Maldives,2009,8,Upper middle income
+Maldives,2010,8,Upper middle income
+Maldives,2011,10,Upper middle income
+Maldives,2012,6,Upper middle income
+Maldives,2013,9,Upper middle income
+Maldives,2014,8,Upper middle income
+Maldives,2015,7,Upper middle income
+Maldives,2016,12,Upper middle income
+Maldives,2017,11,Upper middle income
+Maldives,2018,10,Upper middle income
+Maldives,2019,10,Upper middle income
+Maldives,2020,10,Upper middle income
+Maldives,2021,9,Upper middle income
+Mexico,2001,3700,Upper middle income
+Mexico,2002,3500,Upper middle income
+Mexico,2003,3500,Upper middle income
+Mexico,2004,2800,Upper middle income
+Mexico,2005,2900,Upper middle income
+Mexico,2006,2600,Upper middle income
+Mexico,2007,2400,Upper middle income
+Mexico,2008,2600,Upper middle income
+Mexico,2009,2400,Upper middle income
+Mexico,2010,2600,Upper middle income
+Mexico,2011,2700,Upper middle income
+Mexico,2012,2400,Upper middle income
+Mexico,2013,2500,Upper middle income
+Mexico,2014,2300,Upper middle income
+Mexico,2015,2200,Upper middle income
+Mexico,2016,2200,Upper middle income
+Mexico,2017,2200,Upper middle income
+Mexico,2018,2100,Upper middle income
+Mexico,2019,2300,Upper middle income
+Mexico,2020,2200,Upper middle income
+Mexico,2021,2300,Upper middle income
+Marshall Islands,2001,45,Upper middle income
+Marshall Islands,2002,39,Upper middle income
+Marshall Islands,2003,45,Upper middle income
+Marshall Islands,2004,85,Upper middle income
+Marshall Islands,2005,79,Upper middle income
+Marshall Islands,2006,88,Upper middle income
+Marshall Islands,2007,90,Upper middle income
+Marshall Islands,2008,64,Upper middle income
+Marshall Islands,2009,63,Upper middle income
+Marshall Islands,2010,79,Upper middle income
+Marshall Islands,2011,56,Upper middle income
+Marshall Islands,2012,56,Upper middle income
+Marshall Islands,2013,56,Upper middle income
+Marshall Islands,2014,52,Upper middle income
+Marshall Islands,2015,49,Upper middle income
+Marshall Islands,2016,62,Upper middle income
+Marshall Islands,2017,67,Upper middle income
+Marshall Islands,2018,140,Upper middle income
+Marshall Islands,2019,75,Upper middle income
+Marshall Islands,2020,48,Upper middle income
+Marshall Islands,2021,38,Upper middle income
+North Macedonia,2001,94,Upper middle income
+North Macedonia,2002,79,Upper middle income
+North Macedonia,2003,86,Upper middle income
+North Macedonia,2004,61,Upper middle income
+North Macedonia,2005,68,Upper middle income
+North Macedonia,2006,64,Upper middle income
+North Macedonia,2007,59,Upper middle income
+North Macedonia,2008,48,Upper middle income
+North Macedonia,2009,19,Upper middle income
+North Macedonia,2010,34,Upper middle income
+North Macedonia,2011,27,Upper middle income
+North Macedonia,2012,23,Upper middle income
+North Macedonia,2013,20,Upper middle income
+North Macedonia,2014,24,Upper middle income
+North Macedonia,2015,18,Upper middle income
+North Macedonia,2016,27,Upper middle income
+North Macedonia,2017,11,Upper middle income
+North Macedonia,2018,22,Upper middle income
+North Macedonia,2019,8,Upper middle income
+North Macedonia,2020,20,Upper middle income
+North Macedonia,2021,12,Upper middle income
+Mali,2001,1600,Low income
+Mali,2002,1800,Low income
+Mali,2003,1900,Low income
+Mali,2004,2100,Low income
+Mali,2005,2200,Low income
+Mali,2006,2200,Low income
+Mali,2007,2300,Low income
+Mali,2008,2000,Low income
+Mali,2009,2000,Low income
+Mali,2010,2400,Low income
+Mali,2011,2300,Low income
+Mali,2012,2600,Low income
+Mali,2013,2200,Low income
+Mali,2014,2300,Low income
+Mali,2015,2000,Low income
+Mali,2016,2000,Low income
+Mali,2017,2300,Low income
+Mali,2018,2200,Low income
+Mali,2019,2200,Low income
+Mali,2020,2200,Low income
+Mali,2021,2100,Low income
+Myanmar,2001,97000,Lower middle income
+Myanmar,2002,90000,Lower middle income
+Myanmar,2003,81000,Lower middle income
+Myanmar,2004,71000,Lower middle income
+Myanmar,2005,66000,Lower middle income
+Myanmar,2006,59000,Lower middle income
+Myanmar,2007,54000,Lower middle income
+Myanmar,2008,58000,Lower middle income
+Myanmar,2009,53000,Lower middle income
+Myanmar,2010,49000,Lower middle income
+Myanmar,2011,43000,Lower middle income
+Myanmar,2012,38000,Lower middle income
+Myanmar,2013,37000,Lower middle income
+Myanmar,2014,31000,Lower middle income
+Myanmar,2015,29000,Lower middle income
+Myanmar,2016,26000,Lower middle income
+Myanmar,2017,26000,Lower middle income
+Myanmar,2018,20000,Lower middle income
+Myanmar,2019,19000,Lower middle income
+Myanmar,2020,20000,Lower middle income
+Myanmar,2021,31000,Lower middle income
+Montenegro,2005,4,Upper middle income
+Montenegro,2006,6,Upper middle income
+Montenegro,2007,9,Upper middle income
+Montenegro,2008,4,Upper middle income
+Montenegro,2009,1,Upper middle income
+Montenegro,2010,1,Upper middle income
+Montenegro,2011,1,Upper middle income
+Montenegro,2012,1,Upper middle income
+Montenegro,2013,1,Upper middle income
+Montenegro,2014,1,Upper middle income
+Montenegro,2015,1,Upper middle income
+Montenegro,2016,1,Upper middle income
+Montenegro,2017,1,Upper middle income
+Montenegro,2018,1,Upper middle income
+Montenegro,2019,1,Upper middle income
+Montenegro,2020,1,Upper middle income
+Montenegro,2021,1,Upper middle income
+Mongolia,2001,490,Upper middle income
+Mongolia,2002,480,Upper middle income
+Mongolia,2003,470,Upper middle income
+Mongolia,2004,450,Upper middle income
+Mongolia,2005,430,Upper middle income
+Mongolia,2006,420,Upper middle income
+Mongolia,2007,400,Upper middle income
+Mongolia,2008,370,Upper middle income
+Mongolia,2009,350,Upper middle income
+Mongolia,2010,340,Upper middle income
+Mongolia,2011,330,Upper middle income
+Mongolia,2012,330,Upper middle income
+Mongolia,2013,330,Upper middle income
+Mongolia,2014,330,Upper middle income
+Mongolia,2015,330,Upper middle income
+Mongolia,2016,330,Upper middle income
+Mongolia,2017,330,Upper middle income
+Mongolia,2018,330,Upper middle income
+Mongolia,2019,330,Upper middle income
+Mongolia,2020,330,Upper middle income
+Mongolia,2021,360,Upper middle income
+Mozambique,2001,7200,Low income
+Mozambique,2002,7200,Low income
+Mozambique,2003,7000,Low income
+Mozambique,2004,6800,Low income
+Mozambique,2005,6400,Low income
+Mozambique,2006,6000,Low income
+Mozambique,2007,9000,Low income
+Mozambique,2008,7000,Low income
+Mozambique,2009,5900,Low income
+Mozambique,2010,7200,Low income
+Mozambique,2011,7300,Low income
+Mozambique,2012,8000,Low income
+Mozambique,2013,8300,Low income
+Mozambique,2014,8300,Low income
+Mozambique,2015,8900,Low income
+Mozambique,2016,7900,Low income
+Mozambique,2017,6100,Low income
+Mozambique,2018,5600,Low income
+Mozambique,2019,5700,Low income
+Mozambique,2020,6800,Low income
+Mozambique,2021,7600,Low income
+Mauritania,2001,1300,Lower middle income
+Mauritania,2002,1300,Lower middle income
+Mauritania,2003,1300,Lower middle income
+Mauritania,2004,1100,Lower middle income
+Mauritania,2005,1500,Lower middle income
+Mauritania,2006,1200,Lower middle income
+Mauritania,2007,1100,Lower middle income
+Mauritania,2008,1100,Lower middle income
+Mauritania,2009,1000,Lower middle income
+Mauritania,2010,1000,Lower middle income
+Mauritania,2011,1200,Lower middle income
+Mauritania,2012,840,Lower middle income
+Mauritania,2013,940,Lower middle income
+Mauritania,2014,830,Lower middle income
+Mauritania,2015,900,Lower middle income
+Mauritania,2016,810,Lower middle income
+Mauritania,2017,750,Lower middle income
+Mauritania,2018,750,Lower middle income
+Mauritania,2019,680,Lower middle income
+Mauritania,2020,700,Lower middle income
+Mauritania,2021,620,Lower middle income
+Mauritius,2001,10,Upper middle income
+Mauritius,2002,9,Upper middle income
+Mauritius,2003,12,Upper middle income
+Mauritius,2004,16,Upper middle income
+Mauritius,2005,15,Upper middle income
+Mauritius,2006,8,Upper middle income
+Mauritius,2007,15,Upper middle income
+Mauritius,2008,16,Upper middle income
+Mauritius,2009,16,Upper middle income
+Mauritius,2010,13,Upper middle income
+Mauritius,2011,20,Upper middle income
+Mauritius,2012,17,Upper middle income
+Mauritius,2013,18,Upper middle income
+Mauritius,2014,19,Upper middle income
+Mauritius,2015,16,Upper middle income
+Mauritius,2016,19,Upper middle income
+Mauritius,2017,21,Upper middle income
+Mauritius,2018,17,Upper middle income
+Mauritius,2019,17,Upper middle income
+Mauritius,2020,9,Upper middle income
+Mauritius,2021,11,Upper middle income
+Malawi,2001,2100,Low income
+Malawi,2002,3400,Low income
+Malawi,2003,3300,Low income
+Malawi,2004,3700,Low income
+Malawi,2005,4000,Low income
+Malawi,2006,3600,Low income
+Malawi,2007,3900,Low income
+Malawi,2008,4600,Low income
+Malawi,2009,4600,Low income
+Malawi,2010,3000,Low income
+Malawi,2011,5200,Low income
+Malawi,2012,4600,Low income
+Malawi,2013,4800,Low income
+Malawi,2014,4500,Low income
+Malawi,2015,3800,Low income
+Malawi,2016,3300,Low income
+Malawi,2017,2900,Low income
+Malawi,2018,3000,Low income
+Malawi,2019,2700,Low income
+Malawi,2020,3100,Low income
+Malawi,2021,3100,Low income
+Malaysia,2001,1700,Upper middle income
+Malaysia,2002,1500,Upper middle income
+Malaysia,2003,1500,Upper middle income
+Malaysia,2004,1500,Upper middle income
+Malaysia,2005,1500,Upper middle income
+Malaysia,2006,1700,Upper middle income
+Malaysia,2007,1600,Upper middle income
+Malaysia,2008,1600,Upper middle income
+Malaysia,2009,1800,Upper middle income
+Malaysia,2010,1700,Upper middle income
+Malaysia,2011,1700,Upper middle income
+Malaysia,2012,1500,Upper middle income
+Malaysia,2013,1400,Upper middle income
+Malaysia,2014,1500,Upper middle income
+Malaysia,2015,1700,Upper middle income
+Malaysia,2016,1900,Upper middle income
+Malaysia,2017,1800,Upper middle income
+Malaysia,2018,1500,Upper middle income
+Malaysia,2019,1700,Upper middle income
+Malaysia,2020,1400,Upper middle income
+Malaysia,2021,2100,Upper middle income
+Namibia,2001,1000,Upper middle income
+Namibia,2002,1300,Upper middle income
+Namibia,2003,1400,Upper middle income
+Namibia,2004,1400,Upper middle income
+Namibia,2005,1400,Upper middle income
+Namibia,2006,1300,Upper middle income
+Namibia,2007,1200,Upper middle income
+Namibia,2008,1600,Upper middle income
+Namibia,2009,1600,Upper middle income
+Namibia,2010,1600,Upper middle income
+Namibia,2011,1600,Upper middle income
+Namibia,2012,1600,Upper middle income
+Namibia,2013,1700,Upper middle income
+Namibia,2014,1700,Upper middle income
+Namibia,2015,1500,Upper middle income
+Namibia,2016,1700,Upper middle income
+Namibia,2017,1600,Upper middle income
+Namibia,2018,1600,Upper middle income
+Namibia,2019,1500,Upper middle income
+Namibia,2020,1700,Upper middle income
+Namibia,2021,1700,Upper middle income
+Niger,2001,2400,Low income
+Niger,2002,3100,Low income
+Niger,2003,3000,Low income
+Niger,2004,3700,Low income
+Niger,2005,3800,Low income
+Niger,2006,4000,Low income
+Niger,2007,4100,Low income
+Niger,2008,4300,Low income
+Niger,2009,4300,Low income
+Niger,2010,4400,Low income
+Niger,2011,4500,Low income
+Niger,2012,4300,Low income
+Niger,2013,4100,Low income
+Niger,2014,4000,Low income
+Niger,2015,4000,Low income
+Niger,2016,4100,Low income
+Niger,2017,3800,Low income
+Niger,2018,3600,Low income
+Niger,2019,3400,Low income
+Niger,2020,3500,Low income
+Niger,2021,3300,Low income
+Nigeria,2001,81000,Lower middle income
+Nigeria,2002,88000,Lower middle income
+Nigeria,2003,90000,Lower middle income
+Nigeria,2004,88000,Lower middle income
+Nigeria,2005,88000,Lower middle income
+Nigeria,2006,87000,Lower middle income
+Nigeria,2007,85000,Lower middle income
+Nigeria,2008,82000,Lower middle income
+Nigeria,2009,86000,Lower middle income
+Nigeria,2010,92000,Lower middle income
+Nigeria,2011,93000,Lower middle income
+Nigeria,2012,97000,Lower middle income
+Nigeria,2013,102000,Lower middle income
+Nigeria,2014,112000,Lower middle income
+Nigeria,2015,118000,Lower middle income
+Nigeria,2016,121000,Lower middle income
+Nigeria,2017,125000,Lower middle income
+Nigeria,2018,131000,Lower middle income
+Nigeria,2019,133000,Lower middle income
+Nigeria,2020,136000,Lower middle income
+Nigeria,2021,117000,Lower middle income
+Nicaragua,2001,250,Lower middle income
+Nicaragua,2002,210,Lower middle income
+Nicaragua,2003,250,Lower middle income
+Nicaragua,2004,220,Lower middle income
+Nicaragua,2005,230,Lower middle income
+Nicaragua,2006,180,Lower middle income
+Nicaragua,2007,170,Lower middle income
+Nicaragua,2008,140,Lower middle income
+Nicaragua,2009,140,Lower middle income
+Nicaragua,2010,190,Lower middle income
+Nicaragua,2011,150,Lower middle income
+Nicaragua,2012,140,Lower middle income
+Nicaragua,2013,110,Lower middle income
+Nicaragua,2014,99,Lower middle income
+Nicaragua,2015,120,Lower middle income
+Nicaragua,2016,120,Lower middle income
+Nicaragua,2017,120,Lower middle income
+Nicaragua,2018,97,Lower middle income
+Nicaragua,2019,96,Lower middle income
+Nicaragua,2020,84,Lower middle income
+Nicaragua,2021,77,Lower middle income
+Netherlands,2001,92,High income
+Netherlands,2002,76,High income
+Netherlands,2003,76,High income
+Netherlands,2004,82,High income
+Netherlands,2005,73,High income
+Netherlands,2006,79,High income
+Netherlands,2007,56,High income
+Netherlands,2008,53,High income
+Netherlands,2009,65,High income
+Netherlands,2010,56,High income
+Netherlands,2011,37,High income
+Netherlands,2012,35,High income
+Netherlands,2013,40,High income
+Netherlands,2014,35,High income
+Netherlands,2015,37,High income
+Netherlands,2016,30,High income
+Netherlands,2017,24,High income
+Netherlands,2018,28,High income
+Netherlands,2019,20,High income
+Netherlands,2020,33,High income
+Netherlands,2021,21,High income
+Nepal,2001,32000,Lower middle income
+Nepal,2002,30000,Lower middle income
+Nepal,2003,28000,Lower middle income
+Nepal,2004,28000,Lower middle income
+Nepal,2005,26000,Lower middle income
+Nepal,2006,26000,Lower middle income
+Nepal,2007,25000,Lower middle income
+Nepal,2008,24000,Lower middle income
+Nepal,2009,22000,Lower middle income
+Nepal,2010,22000,Lower middle income
+Nepal,2011,20000,Lower middle income
+Nepal,2012,20000,Lower middle income
+Nepal,2013,19000,Lower middle income
+Nepal,2014,18000,Lower middle income
+Nepal,2015,18000,Lower middle income
+Nepal,2016,18000,Lower middle income
+Nepal,2017,18000,Lower middle income
+Nepal,2018,17000,Lower middle income
+Nepal,2019,16000,Lower middle income
+Nepal,2020,17000,Lower middle income
+Nepal,2021,17000,Lower middle income
+New Zealand,2001,11,High income
+New Zealand,2002,16,High income
+New Zealand,2003,27,High income
+New Zealand,2004,30,High income
+New Zealand,2005,21,High income
+New Zealand,2006,22,High income
+New Zealand,2007,16,High income
+New Zealand,2008,16,High income
+New Zealand,2009,16,High income
+New Zealand,2010,17,High income
+New Zealand,2011,15,High income
+New Zealand,2012,10,High income
+New Zealand,2013,12,High income
+New Zealand,2014,13,High income
+New Zealand,2015,21,High income
+New Zealand,2016,12,High income
+New Zealand,2017,11,High income
+New Zealand,2018,11,High income
+New Zealand,2019,13,High income
+New Zealand,2020,13,High income
+New Zealand,2021,13,High income
+Oman,2001,19,High income
+Oman,2002,18,High income
+Oman,2003,17,High income
+Oman,2004,16,High income
+Oman,2005,16,High income
+Oman,2006,16,High income
+Oman,2007,16,High income
+Oman,2008,16,High income
+Oman,2009,16,High income
+Oman,2010,15,High income
+Oman,2011,16,High income
+Oman,2012,17,High income
+Oman,2013,18,High income
+Oman,2014,17,High income
+Oman,2015,17,High income
+Oman,2016,18,High income
+Oman,2017,18,High income
+Oman,2018,17,High income
+Oman,2019,16,High income
+Oman,2020,16,High income
+Oman,2021,16,High income
+Pakistan,2001,58000,Lower middle income
+Pakistan,2002,58000,Lower middle income
+Pakistan,2003,58000,Lower middle income
+Pakistan,2004,58000,Lower middle income
+Pakistan,2005,56000,Lower middle income
+Pakistan,2006,56000,Lower middle income
+Pakistan,2007,55000,Lower middle income
+Pakistan,2008,55000,Lower middle income
+Pakistan,2009,55000,Lower middle income
+Pakistan,2010,53000,Lower middle income
+Pakistan,2011,53000,Lower middle income
+Pakistan,2012,52000,Lower middle income
+Pakistan,2013,51000,Lower middle income
+Pakistan,2014,50000,Lower middle income
+Pakistan,2015,49000,Lower middle income
+Pakistan,2016,48000,Lower middle income
+Pakistan,2017,47000,Lower middle income
+Pakistan,2018,46000,Lower middle income
+Pakistan,2019,45000,Lower middle income
+Pakistan,2020,50000,Lower middle income
+Pakistan,2021,54000,Lower middle income
+Panama,2001,190,High income
+Panama,2002,180,High income
+Panama,2003,200,High income
+Panama,2004,180,High income
+Panama,2005,220,High income
+Panama,2006,180,High income
+Panama,2007,180,High income
+Panama,2008,210,High income
+Panama,2009,240,High income
+Panama,2010,190,High income
+Panama,2011,170,High income
+Panama,2012,200,High income
+Panama,2013,210,High income
+Panama,2014,220,High income
+Panama,2015,230,High income
+Panama,2016,190,High income
+Panama,2017,220,High income
+Panama,2018,200,High income
+Panama,2019,200,High income
+Panama,2020,200,High income
+Panama,2021,210,High income
+Peru,2001,2500,Upper middle income
+Peru,2002,2500,Upper middle income
+Peru,2003,2400,Upper middle income
+Peru,2004,2400,Upper middle income
+Peru,2005,2300,Upper middle income
+Peru,2006,2200,Upper middle income
+Peru,2007,2000,Upper middle income
+Peru,2008,2000,Upper middle income
+Peru,2009,2300,Upper middle income
+Peru,2010,2200,Upper middle income
+Peru,2011,2100,Upper middle income
+Peru,2012,2000,Upper middle income
+Peru,2013,1800,Upper middle income
+Peru,2014,1600,Upper middle income
+Peru,2015,1800,Upper middle income
+Peru,2016,2100,Upper middle income
+Peru,2017,1700,Upper middle income
+Peru,2018,2300,Upper middle income
+Peru,2019,2300,Upper middle income
+Peru,2020,2500,Upper middle income
+Peru,2021,2900,Upper middle income
+Philippines,2001,35000,Lower middle income
+Philippines,2002,37000,Lower middle income
+Philippines,2003,35000,Lower middle income
+Philippines,2004,34000,Lower middle income
+Philippines,2005,34000,Lower middle income
+Philippines,2006,34000,Lower middle income
+Philippines,2007,31000,Lower middle income
+Philippines,2008,31000,Lower middle income
+Philippines,2009,32000,Lower middle income
+Philippines,2010,31000,Lower middle income
+Philippines,2011,31000,Lower middle income
+Philippines,2012,30000,Lower middle income
+Philippines,2013,29000,Lower middle income
+Philippines,2014,30000,Lower middle income
+Philippines,2015,29000,Lower middle income
+Philippines,2016,33000,Lower middle income
+Philippines,2017,30000,Lower middle income
+Philippines,2018,30000,Lower middle income
+Philippines,2019,30000,Lower middle income
+Philippines,2020,35000,Lower middle income
+Philippines,2021,41000,Lower middle income
+Papua New Guinea,2001,19000,Lower middle income
+Papua New Guinea,2002,18000,Lower middle income
+Papua New Guinea,2003,16000,Lower middle income
+Papua New Guinea,2004,14000,Lower middle income
+Papua New Guinea,2005,13000,Lower middle income
+Papua New Guinea,2006,12000,Lower middle income
+Papua New Guinea,2007,11000,Lower middle income
+Papua New Guinea,2008,11000,Lower middle income
+Papua New Guinea,2009,11000,Lower middle income
+Papua New Guinea,2010,11000,Lower middle income
+Papua New Guinea,2011,12000,Lower middle income
+Papua New Guinea,2012,9900,Lower middle income
+Papua New Guinea,2013,10000,Lower middle income
+Papua New Guinea,2014,11000,Lower middle income
+Papua New Guinea,2015,12000,Lower middle income
+Papua New Guinea,2016,12000,Lower middle income
+Papua New Guinea,2017,12000,Lower middle income
+Papua New Guinea,2018,12000,Lower middle income
+Papua New Guinea,2019,12000,Lower middle income
+Papua New Guinea,2020,14000,Lower middle income
+Papua New Guinea,2021,14000,Lower middle income
+Poland,2001,1100,High income
+Poland,2002,1000,High income
+Poland,2003,1000,High income
+Poland,2004,910,High income
+Poland,2005,900,High income
+Poland,2006,820,High income
+Poland,2007,830,High income
+Poland,2008,890,High income
+Poland,2009,810,High income
+Poland,2010,630,High income
+Poland,2011,700,High income
+Poland,2012,680,High income
+Poland,2013,580,High income
+Poland,2014,580,High income
+Poland,2015,590,High income
+Poland,2016,600,High income
+Poland,2017,560,High income
+Poland,2018,580,High income
+Poland,2019,530,High income
+Poland,2020,540,High income
+Poland,2021,500,High income
+Portugal,2001,390,High income
+Portugal,2002,380,High income
+Portugal,2003,390,High income
+Portugal,2004,370,High income
+Portugal,2005,350,High income
+Portugal,2006,320,High income
+Portugal,2007,300,High income
+Portugal,2008,270,High income
+Portugal,2009,290,High income
+Portugal,2010,230,High income
+Portugal,2011,240,High income
+Portugal,2012,230,High income
+Portugal,2013,230,High income
+Portugal,2014,220,High income
+Portugal,2015,230,High income
+Portugal,2016,210,High income
+Portugal,2017,200,High income
+Portugal,2018,240,High income
+Portugal,2019,180,High income
+Portugal,2020,180,High income
+Portugal,2021,240,High income
+Paraguay,2001,180,Upper middle income
+Paraguay,2002,190,Upper middle income
+Paraguay,2003,200,Upper middle income
+Paraguay,2004,240,Upper middle income
+Paraguay,2005,250,Upper middle income
+Paraguay,2006,220,Upper middle income
+Paraguay,2007,190,Upper middle income
+Paraguay,2008,220,Upper middle income
+Paraguay,2009,190,Upper middle income
+Paraguay,2010,230,Upper middle income
+Paraguay,2011,230,Upper middle income
+Paraguay,2012,210,Upper middle income
+Paraguay,2013,210,Upper middle income
+Paraguay,2014,220,Upper middle income
+Paraguay,2015,220,Upper middle income
+Paraguay,2016,250,Upper middle income
+Paraguay,2017,220,Upper middle income
+Paraguay,2018,230,Upper middle income
+Paraguay,2019,260,Upper middle income
+Paraguay,2020,220,Upper middle income
+Paraguay,2021,240,Upper middle income
+Palestine,2001,33,Lower middle income
+Palestine,2002,25,Lower middle income
+Palestine,2003,16,Lower middle income
+Palestine,2004,10,Lower middle income
+Palestine,2005,11,Lower middle income
+Palestine,2006,16,Lower middle income
+Palestine,2007,12,Lower middle income
+Palestine,2008,14,Lower middle income
+Palestine,2009,12,Lower middle income
+Palestine,2010,10,Lower middle income
+Palestine,2011,10,Lower middle income
+Palestine,2012,10,Lower middle income
+Palestine,2013,11,Lower middle income
+Palestine,2014,12,Lower middle income
+Palestine,2015,11,Lower middle income
+Palestine,2016,9,Lower middle income
+Palestine,2017,7,Lower middle income
+Palestine,2018,7,Lower middle income
+Palestine,2019,5,Lower middle income
+Palestine,2020,6,Lower middle income
+Palestine,2021,5,Lower middle income
+Qatar,2001,5,High income
+Qatar,2002,4,High income
+Qatar,2003,4,High income
+Qatar,2004,3,High income
+Qatar,2005,3,High income
+Qatar,2006,3,High income
+Qatar,2007,4,High income
+Qatar,2008,5,High income
+Qatar,2009,5,High income
+Qatar,2010,5,High income
+Qatar,2011,5,High income
+Qatar,2012,5,High income
+Qatar,2013,6,High income
+Qatar,2014,7,High income
+Qatar,2015,7,High income
+Qatar,2016,8,High income
+Qatar,2017,8,High income
+Qatar,2018,8,High income
+Qatar,2019,8,High income
+Qatar,2020,8,High income
+Qatar,2021,8,High income
+Romania,2001,2300,High income
+Romania,2002,2300,High income
+Romania,2003,2200,High income
+Romania,2004,2000,High income
+Romania,2005,1700,High income
+Romania,2006,1700,High income
+Romania,2007,1600,High income
+Romania,2008,1700,High income
+Romania,2009,1500,High income
+Romania,2010,1500,High income
+Romania,2011,1300,High income
+Romania,2012,1200,High income
+Romania,2013,1100,High income
+Romania,2014,1100,High income
+Romania,2015,1000,High income
+Romania,2016,960,High income
+Romania,2017,920,High income
+Romania,2018,920,High income
+Romania,2019,910,High income
+Romania,2020,780,High income
+Romania,2021,820,High income
+Russian Federation,2001,30000,High income
+Russian Federation,2002,32000,High income
+Russian Federation,2003,33000,High income
+Russian Federation,2004,32000,High income
+Russian Federation,2005,34000,High income
+Russian Federation,2006,30000,High income
+Russian Federation,2007,27000,High income
+Russian Federation,2008,27000,High income
+Russian Federation,2009,25000,High income
+Russian Federation,2010,23000,High income
+Russian Federation,2011,21000,High income
+Russian Federation,2012,19000,High income
+Russian Federation,2013,17000,High income
+Russian Federation,2014,16000,High income
+Russian Federation,2015,14000,High income
+Russian Federation,2016,12000,High income
+Russian Federation,2017,10000,High income
+Russian Federation,2018,9200,High income
+Russian Federation,2019,7900,High income
+Russian Federation,2020,7300,High income
+Russian Federation,2021,6700,High income
+Rwanda,2001,430,Low income
+Rwanda,2002,490,Low income
+Rwanda,2003,580,Low income
+Rwanda,2004,560,Low income
+Rwanda,2005,550,Low income
+Rwanda,2006,680,Low income
+Rwanda,2007,700,Low income
+Rwanda,2008,720,Low income
+Rwanda,2009,690,Low income
+Rwanda,2010,650,Low income
+Rwanda,2011,670,Low income
+Rwanda,2012,640,Low income
+Rwanda,2013,610,Low income
+Rwanda,2014,610,Low income
+Rwanda,2015,570,Low income
+Rwanda,2016,640,Low income
+Rwanda,2017,610,Low income
+Rwanda,2018,650,Low income
+Rwanda,2019,630,Low income
+Rwanda,2020,800,Low income
+Rwanda,2021,970,Low income
+Saudi Arabia,2001,430,High income
+Saudi Arabia,2002,420,High income
+Saudi Arabia,2003,410,High income
+Saudi Arabia,2004,390,High income
+Saudi Arabia,2005,380,High income
+Saudi Arabia,2006,370,High income
+Saudi Arabia,2007,360,High income
+Saudi Arabia,2008,340,High income
+Saudi Arabia,2009,330,High income
+Saudi Arabia,2010,320,High income
+Saudi Arabia,2011,310,High income
+Saudi Arabia,2012,300,High income
+Saudi Arabia,2013,280,High income
+Saudi Arabia,2014,270,High income
+Saudi Arabia,2015,260,High income
+Saudi Arabia,2016,250,High income
+Saudi Arabia,2017,230,High income
+Saudi Arabia,2018,210,High income
+Saudi Arabia,2019,200,High income
+Saudi Arabia,2020,190,High income
+Saudi Arabia,2021,130,High income
+Sudan,2001,11000,Low income
+Sudan,2002,11000,Low income
+Sudan,2003,11000,Low income
+Sudan,2004,12000,Low income
+Sudan,2005,12000,Low income
+Sudan,2006,13000,Low income
+Sudan,2007,14000,Low income
+Sudan,2008,11000,Low income
+Sudan,2009,12000,Low income
+Sudan,2010,12000,Low income
+Sudan,2011,8100,Low income
+Sudan,2012,8400,Low income
+Sudan,2013,8100,Low income
+Sudan,2014,7500,Low income
+Sudan,2015,7200,Low income
+Sudan,2016,5900,Low income
+Sudan,2017,5300,Low income
+Sudan,2018,5000,Low income
+Sudan,2019,4500,Low income
+Sudan,2020,5400,Low income
+Sudan,2021,4600,Low income
+Senegal,2001,3800,Lower middle income
+Senegal,2002,4200,Lower middle income
+Senegal,2003,4100,Lower middle income
+Senegal,2004,4500,Lower middle income
+Senegal,2005,4500,Lower middle income
+Senegal,2006,4500,Lower middle income
+Senegal,2007,4600,Lower middle income
+Senegal,2008,4500,Lower middle income
+Senegal,2009,4700,Lower middle income
+Senegal,2010,4900,Lower middle income
+Senegal,2011,5000,Lower middle income
+Senegal,2012,4800,Lower middle income
+Senegal,2013,4500,Lower middle income
+Senegal,2014,4600,Lower middle income
+Senegal,2015,4700,Lower middle income
+Senegal,2016,4800,Lower middle income
+Senegal,2017,4500,Lower middle income
+Senegal,2018,4500,Lower middle income
+Senegal,2019,4400,Lower middle income
+Senegal,2020,4600,Lower middle income
+Senegal,2021,4500,Lower middle income
+Singapore,2001,160,High income
+Singapore,2002,140,High income
+Singapore,2003,110,High income
+Singapore,2004,82,High income
+Singapore,2005,72,High income
+Singapore,2006,68,High income
+Singapore,2007,94,High income
+Singapore,2008,93,High income
+Singapore,2009,79,High income
+Singapore,2010,88,High income
+Singapore,2011,79,High income
+Singapore,2012,71,High income
+Singapore,2013,56,High income
+Singapore,2014,67,High income
+Singapore,2015,48,High income
+Singapore,2016,48,High income
+Singapore,2017,37,High income
+Singapore,2018,34,High income
+Singapore,2019,24,High income
+Singapore,2020,24,High income
+Singapore,2021,13,High income
+Solomon Islands,2001,390,Lower middle income
+Solomon Islands,2002,340,Lower middle income
+Solomon Islands,2003,380,Lower middle income
+Solomon Islands,2004,440,Lower middle income
+Solomon Islands,2005,500,Lower middle income
+Solomon Islands,2006,420,Lower middle income
+Solomon Islands,2007,410,Lower middle income
+Solomon Islands,2008,370,Lower middle income
+Solomon Islands,2009,320,Lower middle income
+Solomon Islands,2010,270,Lower middle income
+Solomon Islands,2011,300,Lower middle income
+Solomon Islands,2012,260,Lower middle income
+Solomon Islands,2013,250,Lower middle income
+Solomon Islands,2014,230,Lower middle income
+Solomon Islands,2015,260,Lower middle income
+Solomon Islands,2016,240,Lower middle income
+Solomon Islands,2017,220,Lower middle income
+Solomon Islands,2018,220,Lower middle income
+Solomon Islands,2019,200,Lower middle income
+Solomon Islands,2020,180,Lower middle income
+Solomon Islands,2021,210,Lower middle income
+Sierra Leone,2001,9800,Low income
+Sierra Leone,2002,9700,Low income
+Sierra Leone,2003,9400,Low income
+Sierra Leone,2004,9100,Low income
+Sierra Leone,2005,9100,Low income
+Sierra Leone,2006,7400,Low income
+Sierra Leone,2007,8200,Low income
+Sierra Leone,2008,7800,Low income
+Sierra Leone,2009,7500,Low income
+Sierra Leone,2010,7300,Low income
+Sierra Leone,2011,7500,Low income
+Sierra Leone,2012,7200,Low income
+Sierra Leone,2013,7500,Low income
+Sierra Leone,2014,7500,Low income
+Sierra Leone,2015,7600,Low income
+Sierra Leone,2016,6800,Low income
+Sierra Leone,2017,6300,Low income
+Sierra Leone,2018,5900,Low income
+Sierra Leone,2019,5700,Low income
+Sierra Leone,2020,6400,Low income
+Sierra Leone,2021,5700,Low income
+El Salvador,2001,110,Lower middle income
+El Salvador,2002,120,Lower middle income
+El Salvador,2003,80,Lower middle income
+El Salvador,2004,100,Lower middle income
+El Salvador,2005,92,Lower middle income
+El Salvador,2006,59,Lower middle income
+El Salvador,2007,96,Lower middle income
+El Salvador,2008,79,Lower middle income
+El Salvador,2009,68,Lower middle income
+El Salvador,2010,88,Lower middle income
+El Salvador,2011,64,Lower middle income
+El Salvador,2012,78,Lower middle income
+El Salvador,2013,72,Lower middle income
+El Salvador,2014,83,Lower middle income
+El Salvador,2015,62,Lower middle income
+El Salvador,2016,69,Lower middle income
+El Salvador,2017,61,Lower middle income
+El Salvador,2018,100,Lower middle income
+El Salvador,2019,61,Lower middle income
+El Salvador,2020,76,Lower middle income
+El Salvador,2021,76,Lower middle income
+Somalia,2001,11000,Low income
+Somalia,2002,11000,Low income
+Somalia,2003,11000,Low income
+Somalia,2004,9800,Low income
+Somalia,2005,9200,Low income
+Somalia,2006,9400,Low income
+Somalia,2007,9100,Low income
+Somalia,2008,7800,Low income
+Somalia,2009,7500,Low income
+Somalia,2010,7300,Low income
+Somalia,2011,6000,Low income
+Somalia,2012,5300,Low income
+Somalia,2013,5000,Low income
+Somalia,2014,5500,Low income
+Somalia,2015,5400,Low income
+Somalia,2016,5600,Low income
+Somalia,2017,5000,Low income
+Somalia,2018,5200,Low income
+Somalia,2019,5300,Low income
+Somalia,2020,5300,Low income
+Somalia,2021,5400,Low income
+Serbia,2005,260,Upper middle income
+Serbia,2006,210,Upper middle income
+Serbia,2007,230,Upper middle income
+Serbia,2008,180,Upper middle income
+Serbia,2009,170,Upper middle income
+Serbia,2010,160,Upper middle income
+Serbia,2011,140,Upper middle income
+Serbia,2012,150,Upper middle income
+Serbia,2013,140,Upper middle income
+Serbia,2014,110,Upper middle income
+Serbia,2015,83,Upper middle income
+Serbia,2016,94,Upper middle income
+Serbia,2017,88,Upper middle income
+Serbia,2018,80,Upper middle income
+Serbia,2019,51,Upper middle income
+Serbia,2020,50,Upper middle income
+Serbia,2021,42,Upper middle income
+South Sudan,2011,13000,Low income
+South Sudan,2012,11000,Low income
+South Sudan,2013,14000,Low income
+South Sudan,2014,14000,Low income
+South Sudan,2015,13000,Low income
+South Sudan,2016,12000,Low income
+South Sudan,2017,11000,Low income
+South Sudan,2018,8700,Low income
+South Sudan,2019,8200,Low income
+South Sudan,2020,8400,Low income
+South Sudan,2021,7700,Low income
+Sao Tome and Principe,2001,90,Lower middle income
+Sao Tome and Principe,2002,87,Lower middle income
+Sao Tome and Principe,2003,110,Lower middle income
+Sao Tome and Principe,2004,110,Lower middle income
+Sao Tome and Principe,2005,130,Lower middle income
+Sao Tome and Principe,2006,120,Lower middle income
+Sao Tome and Principe,2007,67,Lower middle income
+Sao Tome and Principe,2008,44,Lower middle income
+Sao Tome and Principe,2009,44,Lower middle income
+Sao Tome and Principe,2010,63,Lower middle income
+Sao Tome and Principe,2011,68,Lower middle income
+Sao Tome and Principe,2012,52,Lower middle income
+Sao Tome and Principe,2013,59,Lower middle income
+Sao Tome and Principe,2014,62,Lower middle income
+Sao Tome and Principe,2015,69,Lower middle income
+Sao Tome and Principe,2016,63,Lower middle income
+Sao Tome and Principe,2017,45,Lower middle income
+Sao Tome and Principe,2018,44,Lower middle income
+Sao Tome and Principe,2019,36,Lower middle income
+Sao Tome and Principe,2020,25,Lower middle income
+Sao Tome and Principe,2021,20,Lower middle income
+Suriname,2001,10,Upper middle income
+Suriname,2002,6,Upper middle income
+Suriname,2003,11,Upper middle income
+Suriname,2004,6,Upper middle income
+Suriname,2005,9,Upper middle income
+Suriname,2006,7,Upper middle income
+Suriname,2007,8,Upper middle income
+Suriname,2008,15,Upper middle income
+Suriname,2009,14,Upper middle income
+Suriname,2010,17,Upper middle income
+Suriname,2011,14,Upper middle income
+Suriname,2012,15,Upper middle income
+Suriname,2013,6,Upper middle income
+Suriname,2014,12,Upper middle income
+Suriname,2015,13,Upper middle income
+Suriname,2016,13,Upper middle income
+Suriname,2017,13,Upper middle income
+Suriname,2018,14,Upper middle income
+Suriname,2019,14,Upper middle income
+Suriname,2020,14,Upper middle income
+Suriname,2021,18,Upper middle income
+Slovenia,2001,27,High income
+Slovenia,2002,22,High income
+Slovenia,2003,29,High income
+Slovenia,2004,12,High income
+Slovenia,2005,18,High income
+Slovenia,2006,18,High income
+Slovenia,2007,29,High income
+Slovenia,2008,35,High income
+Slovenia,2009,25,High income
+Slovenia,2010,20,High income
+Slovenia,2011,14,High income
+Slovenia,2012,11,High income
+Slovenia,2013,9,High income
+Slovenia,2014,21,High income
+Slovenia,2015,11,High income
+Slovenia,2016,7,High income
+Slovenia,2017,7,High income
+Slovenia,2018,6,High income
+Slovenia,2019,14,High income
+Slovenia,2020,17,High income
+Slovenia,2021,12,High income
+Eswatini,2001,690,Lower middle income
+Eswatini,2002,740,Lower middle income
+Eswatini,2003,830,Lower middle income
+Eswatini,2004,840,Lower middle income
+Eswatini,2005,880,Lower middle income
+Eswatini,2006,880,Lower middle income
+Eswatini,2007,580,Lower middle income
+Eswatini,2008,470,Lower middle income
+Eswatini,2009,580,Lower middle income
+Eswatini,2010,620,Lower middle income
+Eswatini,2011,640,Lower middle income
+Eswatini,2012,610,Lower middle income
+Eswatini,2013,580,Lower middle income
+Eswatini,2014,500,Lower middle income
+Eswatini,2015,400,Lower middle income
+Eswatini,2016,350,Lower middle income
+Eswatini,2017,340,Lower middle income
+Eswatini,2018,400,Lower middle income
+Eswatini,2019,260,Lower middle income
+Eswatini,2020,350,Lower middle income
+Eswatini,2021,360,Lower middle income
+Syrian Arab Republic,2001,87,Low income
+Syrian Arab Republic,2002,77,Low income
+Syrian Arab Republic,2003,69,Low income
+Syrian Arab Republic,2004,52,Low income
+Syrian Arab Republic,2005,67,Low income
+Syrian Arab Republic,2006,65,Low income
+Syrian Arab Republic,2007,50,Low income
+Syrian Arab Republic,2008,55,Low income
+Syrian Arab Republic,2009,55,Low income
+Syrian Arab Republic,2010,30,Low income
+Syrian Arab Republic,2011,31,Low income
+Syrian Arab Republic,2012,30,Low income
+Syrian Arab Republic,2013,29,Low income
+Syrian Arab Republic,2014,27,Low income
+Syrian Arab Republic,2015,26,Low income
+Syrian Arab Republic,2016,26,Low income
+Syrian Arab Republic,2017,26,Low income
+Syrian Arab Republic,2018,26,Low income
+Syrian Arab Republic,2019,27,Low income
+Syrian Arab Republic,2020,28,Low income
+Syrian Arab Republic,2021,29,Low income
+Chad,2001,1900,Low income
+Chad,2002,2100,Low income
+Chad,2003,2500,Low income
+Chad,2004,2700,Low income
+Chad,2005,2600,Low income
+Chad,2006,3000,Low income
+Chad,2007,3400,Low income
+Chad,2008,3600,Low income
+Chad,2009,3600,Low income
+Chad,2010,3700,Low income
+Chad,2011,3900,Low income
+Chad,2012,4200,Low income
+Chad,2013,4300,Low income
+Chad,2014,4200,Low income
+Chad,2015,4100,Low income
+Chad,2016,4300,Low income
+Chad,2017,4000,Low income
+Chad,2018,3700,Low income
+Chad,2019,3500,Low income
+Chad,2020,3900,Low income
+Chad,2021,3700,Low income
+Togo,2001,430,Low income
+Togo,2002,580,Low income
+Togo,2003,690,Low income
+Togo,2004,730,Low income
+Togo,2005,750,Low income
+Togo,2006,760,Low income
+Togo,2007,910,Low income
+Togo,2008,890,Low income
+Togo,2009,1000,Low income
+Togo,2010,1000,Low income
+Togo,2011,920,Low income
+Togo,2012,910,Low income
+Togo,2013,960,Low income
+Togo,2014,890,Low income
+Togo,2015,770,Low income
+Togo,2016,660,Low income
+Togo,2017,700,Low income
+Togo,2018,710,Low income
+Togo,2019,640,Low income
+Togo,2020,700,Low income
+Togo,2021,700,Low income
+Thailand,2001,13000,Upper middle income
+Thailand,2002,13000,Upper middle income
+Thailand,2003,12000,Upper middle income
+Thailand,2004,12000,Upper middle income
+Thailand,2005,11000,Upper middle income
+Thailand,2006,10000,Upper middle income
+Thailand,2007,9500,Upper middle income
+Thailand,2008,9500,Upper middle income
+Thailand,2009,9200,Upper middle income
+Thailand,2010,8700,Upper middle income
+Thailand,2011,8900,Upper middle income
+Thailand,2012,9800,Upper middle income
+Thailand,2013,9600,Upper middle income
+Thailand,2014,10000,Upper middle income
+Thailand,2015,9900,Upper middle income
+Thailand,2016,9700,Upper middle income
+Thailand,2017,9800,Upper middle income
+Thailand,2018,9800,Upper middle income
+Thailand,2019,9800,Upper middle income
+Thailand,2020,9700,Upper middle income
+Thailand,2021,10000,Upper middle income
+Tajikistan,2001,950,Lower middle income
+Tajikistan,2002,970,Lower middle income
+Tajikistan,2003,950,Lower middle income
+Tajikistan,2004,910,Lower middle income
+Tajikistan,2005,940,Lower middle income
+Tajikistan,2006,910,Lower middle income
+Tajikistan,2007,900,Lower middle income
+Tajikistan,2008,870,Lower middle income
+Tajikistan,2009,830,Lower middle income
+Tajikistan,2010,820,Lower middle income
+Tajikistan,2011,820,Lower middle income
+Tajikistan,2012,810,Lower middle income
+Tajikistan,2013,800,Lower middle income
+Tajikistan,2014,800,Lower middle income
+Tajikistan,2015,780,Lower middle income
+Tajikistan,2016,780,Lower middle income
+Tajikistan,2017,770,Lower middle income
+Tajikistan,2018,760,Lower middle income
+Tajikistan,2019,750,Lower middle income
+Tajikistan,2020,750,Lower middle income
+Tajikistan,2021,800,Lower middle income
+Turkmenistan,2001,1200,Upper middle income
+Turkmenistan,2002,890,Upper middle income
+Turkmenistan,2003,990,Upper middle income
+Turkmenistan,2004,970,Upper middle income
+Turkmenistan,2005,1000,Upper middle income
+Turkmenistan,2006,960,Upper middle income
+Turkmenistan,2007,970,Upper middle income
+Turkmenistan,2008,880,Upper middle income
+Turkmenistan,2009,830,Upper middle income
+Turkmenistan,2010,860,Upper middle income
+Turkmenistan,2011,670,Upper middle income
+Turkmenistan,2012,560,Upper middle income
+Turkmenistan,2013,510,Upper middle income
+Turkmenistan,2014,630,Upper middle income
+Turkmenistan,2015,580,Upper middle income
+Turkmenistan,2016,650,Upper middle income
+Turkmenistan,2017,660,Upper middle income
+Turkmenistan,2018,680,Upper middle income
+Turkmenistan,2019,690,Upper middle income
+Turkmenistan,2020,710,Upper middle income
+Turkmenistan,2021,720,Upper middle income
+Timor-Leste,2002,3200,Lower middle income
+Timor-Leste,2003,2900,Lower middle income
+Timor-Leste,2004,2500,Lower middle income
+Timor-Leste,2005,2400,Lower middle income
+Timor-Leste,2006,2300,Lower middle income
+Timor-Leste,2007,2300,Lower middle income
+Timor-Leste,2008,2100,Lower middle income
+Timor-Leste,2009,1400,Lower middle income
+Timor-Leste,2010,1300,Lower middle income
+Timor-Leste,2011,1200,Lower middle income
+Timor-Leste,2012,1200,Lower middle income
+Timor-Leste,2013,1100,Lower middle income
+Timor-Leste,2014,990,Lower middle income
+Timor-Leste,2015,920,Lower middle income
+Timor-Leste,2016,670,Lower middle income
+Timor-Leste,2017,670,Lower middle income
+Timor-Leste,2018,530,Lower middle income
+Timor-Leste,2019,460,Lower middle income
+Timor-Leste,2020,870,Lower middle income
+Timor-Leste,2021,1000,Lower middle income
+Trinidad and Tobago,2001,15,High income
+Trinidad and Tobago,2002,21,High income
+Trinidad and Tobago,2003,17,High income
+Trinidad and Tobago,2004,19,High income
+Trinidad and Tobago,2005,18,High income
+Trinidad and Tobago,2006,40,High income
+Trinidad and Tobago,2007,17,High income
+Trinidad and Tobago,2008,19,High income
+Trinidad and Tobago,2009,20,High income
+Trinidad and Tobago,2010,19,High income
+Trinidad and Tobago,2011,17,High income
+Trinidad and Tobago,2012,17,High income
+Trinidad and Tobago,2013,21,High income
+Trinidad and Tobago,2014,21,High income
+Trinidad and Tobago,2015,21,High income
+Trinidad and Tobago,2016,21,High income
+Trinidad and Tobago,2017,21,High income
+Trinidad and Tobago,2018,21,High income
+Trinidad and Tobago,2019,22,High income
+Trinidad and Tobago,2020,22,High income
+Trinidad and Tobago,2021,22,High income
+Tunisia,2001,160,Lower middle income
+Tunisia,2002,160,Lower middle income
+Tunisia,2003,170,Lower middle income
+Tunisia,2004,170,Lower middle income
+Tunisia,2005,170,Lower middle income
+Tunisia,2006,170,Lower middle income
+Tunisia,2007,170,Lower middle income
+Tunisia,2008,170,Lower middle income
+Tunisia,2009,170,Lower middle income
+Tunisia,2010,160,Lower middle income
+Tunisia,2011,160,Lower middle income
+Tunisia,2012,160,Lower middle income
+Tunisia,2013,160,Lower middle income
+Tunisia,2014,160,Lower middle income
+Tunisia,2015,150,Lower middle income
+Tunisia,2016,150,Lower middle income
+Tunisia,2017,150,Lower middle income
+Tunisia,2018,140,Lower middle income
+Tunisia,2019,140,Lower middle income
+Tunisia,2020,140,Lower middle income
+Tunisia,2021,140,Lower middle income
+Turkey,2001,1400,Upper middle income
+Turkey,2002,1200,Upper middle income
+Turkey,2003,950,Upper middle income
+Turkey,2004,550,Upper middle income
+Turkey,2005,850,Upper middle income
+Turkey,2006,610,Upper middle income
+Turkey,2007,650,Upper middle income
+Turkey,2008,730,Upper middle income
+Turkey,2009,990,Upper middle income
+Turkey,2010,840,Upper middle income
+Turkey,2011,820,Upper middle income
+Turkey,2012,710,Upper middle income
+Turkey,2013,600,Upper middle income
+Turkey,2014,580,Upper middle income
+Turkey,2015,550,Upper middle income
+Turkey,2016,560,Upper middle income
+Turkey,2017,480,Upper middle income
+Turkey,2018,450,Upper middle income
+Turkey,2019,410,Upper middle income
+Turkey,2020,340,Upper middle income
+Turkey,2021,310,Upper middle income
+United Republic of Tanzania,2001,25000,Lower middle income
+United Republic of Tanzania,2002,28000,Lower middle income
+United Republic of Tanzania,2003,30000,Lower middle income
+United Republic of Tanzania,2004,32000,Lower middle income
+United Republic of Tanzania,2005,32000,Lower middle income
+United Republic of Tanzania,2006,32000,Lower middle income
+United Republic of Tanzania,2007,34000,Lower middle income
+United Republic of Tanzania,2008,33000,Lower middle income
+United Republic of Tanzania,2009,32000,Lower middle income
+United Republic of Tanzania,2010,35000,Lower middle income
+United Republic of Tanzania,2011,34000,Lower middle income
+United Republic of Tanzania,2012,32000,Lower middle income
+United Republic of Tanzania,2013,28000,Lower middle income
+United Republic of Tanzania,2014,30000,Lower middle income
+United Republic of Tanzania,2015,28000,Lower middle income
+United Republic of Tanzania,2016,27000,Lower middle income
+United Republic of Tanzania,2017,25000,Lower middle income
+United Republic of Tanzania,2018,23000,Lower middle income
+United Republic of Tanzania,2019,21000,Lower middle income
+United Republic of Tanzania,2020,19000,Lower middle income
+United Republic of Tanzania,2021,18000,Lower middle income
+Uganda,2001,5900,Low income
+Uganda,2002,5600,Low income
+Uganda,2003,5300,Low income
+Uganda,2004,5200,Low income
+Uganda,2005,5600,Low income
+Uganda,2006,5500,Low income
+Uganda,2007,5400,Low income
+Uganda,2008,4700,Low income
+Uganda,2009,5300,Low income
+Uganda,2010,5600,Low income
+Uganda,2011,5300,Low income
+Uganda,2012,6200,Low income
+Uganda,2013,6700,Low income
+Uganda,2014,7900,Low income
+Uganda,2015,9300,Low income
+Uganda,2016,9400,Low income
+Uganda,2017,10000,Low income
+Uganda,2018,8400,Low income
+Uganda,2019,6900,Low income
+Uganda,2020,9200,Low income
+Uganda,2021,6300,Low income
+Ukraine,2001,11000,Upper middle income
+Ukraine,2002,10000,Upper middle income
+Ukraine,2003,11000,Upper middle income
+Ukraine,2004,11000,Upper middle income
+Ukraine,2005,12000,Upper middle income
+Ukraine,2006,11000,Upper middle income
+Ukraine,2007,11000,Upper middle income
+Ukraine,2008,11000,Upper middle income
+Ukraine,2009,8600,Upper middle income
+Ukraine,2010,7800,Upper middle income
+Ukraine,2011,7100,Upper middle income
+Ukraine,2012,7000,Upper middle income
+Ukraine,2013,6600,Upper middle income
+Ukraine,2014,5700,Upper middle income
+Ukraine,2015,5000,Upper middle income
+Ukraine,2016,4600,Upper middle income
+Ukraine,2017,4100,Upper middle income
+Ukraine,2018,4100,Upper middle income
+Ukraine,2019,3800,Upper middle income
+Ukraine,2020,3200,Upper middle income
+Ukraine,2021,3100,Upper middle income
+Uruguay,2001,72,High income
+Uruguay,2002,59,High income
+Uruguay,2003,75,High income
+Uruguay,2004,87,High income
+Uruguay,2005,62,High income
+Uruguay,2006,42,High income
+Uruguay,2007,80,High income
+Uruguay,2008,48,High income
+Uruguay,2009,65,High income
+Uruguay,2010,47,High income
+Uruguay,2011,46,High income
+Uruguay,2012,46,High income
+Uruguay,2013,65,High income
+Uruguay,2014,74,High income
+Uruguay,2015,90,High income
+Uruguay,2016,67,High income
+Uruguay,2017,66,High income
+Uruguay,2018,68,High income
+Uruguay,2019,83,High income
+Uruguay,2020,81,High income
+Uruguay,2021,88,High income
+Uzbekistan,2001,6100,Lower middle income
+Uzbekistan,2002,6200,Lower middle income
+Uzbekistan,2003,6000,Lower middle income
+Uzbekistan,2004,5200,Lower middle income
+Uzbekistan,2005,5000,Lower middle income
+Uzbekistan,2006,3600,Lower middle income
+Uzbekistan,2007,3400,Lower middle income
+Uzbekistan,2008,3200,Lower middle income
+Uzbekistan,2009,4000,Lower middle income
+Uzbekistan,2010,3600,Lower middle income
+Uzbekistan,2011,3300,Lower middle income
+Uzbekistan,2012,2800,Lower middle income
+Uzbekistan,2013,2700,Lower middle income
+Uzbekistan,2014,2600,Lower middle income
+Uzbekistan,2015,2500,Lower middle income
+Uzbekistan,2016,2200,Lower middle income
+Uzbekistan,2017,1900,Lower middle income
+Uzbekistan,2018,1400,Lower middle income
+Uzbekistan,2019,1100,Lower middle income
+Uzbekistan,2020,900,Lower middle income
+Uzbekistan,2021,560,Lower middle income
+Venezuela (Bolivarian Republic of),2001,770,Upper middle income
+Venezuela (Bolivarian Republic of),2002,710,Upper middle income
+Venezuela (Bolivarian Republic of),2003,760,Upper middle income
+Venezuela (Bolivarian Republic of),2004,740,Upper middle income
+Venezuela (Bolivarian Republic of),2005,680,Upper middle income
+Venezuela (Bolivarian Republic of),2006,680,Upper middle income
+Venezuela (Bolivarian Republic of),2007,700,Upper middle income
+Venezuela (Bolivarian Republic of),2008,660,Upper middle income
+Venezuela (Bolivarian Republic of),2009,590,Upper middle income
+Venezuela (Bolivarian Republic of),2010,690,Upper middle income
+Venezuela (Bolivarian Republic of),2011,590,Upper middle income
+Venezuela (Bolivarian Republic of),2012,650,Upper middle income
+Venezuela (Bolivarian Republic of),2013,700,Upper middle income
+Venezuela (Bolivarian Republic of),2014,710,Upper middle income
+Venezuela (Bolivarian Republic of),2015,700,Upper middle income
+Venezuela (Bolivarian Republic of),2016,950,Upper middle income
+Venezuela (Bolivarian Republic of),2017,730,Upper middle income
+Venezuela (Bolivarian Republic of),2018,710,Upper middle income
+Venezuela (Bolivarian Republic of),2019,690,Upper middle income
+Venezuela (Bolivarian Republic of),2020,660,Upper middle income
+Venezuela (Bolivarian Republic of),2021,680,Upper middle income
+Viet Nam,2001,31000,Lower middle income
+Viet Nam,2002,27000,Lower middle income
+Viet Nam,2003,27000,Lower middle income
+Viet Nam,2004,23000,Lower middle income
+Viet Nam,2005,23000,Lower middle income
+Viet Nam,2006,21000,Lower middle income
+Viet Nam,2007,21000,Lower middle income
+Viet Nam,2008,20000,Lower middle income
+Viet Nam,2009,22000,Lower middle income
+Viet Nam,2010,21000,Lower middle income
+Viet Nam,2011,19000,Lower middle income
+Viet Nam,2012,17000,Lower middle income
+Viet Nam,2013,17000,Lower middle income
+Viet Nam,2014,15000,Lower middle income
+Viet Nam,2015,14000,Lower middle income
+Viet Nam,2016,13000,Lower middle income
+Viet Nam,2017,12000,Lower middle income
+Viet Nam,2018,11000,Lower middle income
+Viet Nam,2019,9500,Lower middle income
+Viet Nam,2020,9500,Lower middle income
+Viet Nam,2021,9400,Lower middle income
+Vanuatu,2001,220,Lower middle income
+Vanuatu,2002,220,Lower middle income
+Vanuatu,2003,190,Lower middle income
+Vanuatu,2004,160,Lower middle income
+Vanuatu,2005,150,Lower middle income
+Vanuatu,2006,110,Lower middle income
+Vanuatu,2007,100,Lower middle income
+Vanuatu,2008,110,Lower middle income
+Vanuatu,2009,92,Lower middle income
+Vanuatu,2010,96,Lower middle income
+Vanuatu,2011,95,Lower middle income
+Vanuatu,2012,82,Lower middle income
+Vanuatu,2013,76,Lower middle income
+Vanuatu,2014,73,Lower middle income
+Vanuatu,2015,53,Lower middle income
+Vanuatu,2016,63,Lower middle income
+Vanuatu,2017,44,Lower middle income
+Vanuatu,2018,39,Lower middle income
+Vanuatu,2019,33,Lower middle income
+Vanuatu,2020,33,Lower middle income
+Vanuatu,2021,36,Lower middle income
+Yemen,2001,3600,Low income
+Yemen,2002,3900,Low income
+Yemen,2003,4000,Low income
+Yemen,2004,3800,Low income
+Yemen,2005,3700,Low income
+Yemen,2006,3500,Low income
+Yemen,2007,3000,Low income
+Yemen,2008,2700,Low income
+Yemen,2009,2200,Low income
+Yemen,2010,1800,Low income
+Yemen,2011,1900,Low income
+Yemen,2012,1300,Low income
+Yemen,2013,1200,Low income
+Yemen,2014,1700,Low income
+Yemen,2015,2800,Low income
+Yemen,2016,2100,Low income
+Yemen,2017,2200,Low income
+Yemen,2018,2300,Low income
+Yemen,2019,2300,Low income
+Yemen,2020,3900,Low income
+Yemen,2021,3900,Low income
+South Africa,2001,28000,Upper middle income
+South Africa,2002,30000,Upper middle income
+South Africa,2003,32000,Upper middle income
+South Africa,2004,34000,Upper middle income
+South Africa,2005,35000,Upper middle income
+South Africa,2006,35000,Upper middle income
+South Africa,2007,34000,Upper middle income
+South Africa,2008,32000,Upper middle income
+South Africa,2009,29000,Upper middle income
+South Africa,2010,27000,Upper middle income
+South Africa,2011,25000,Upper middle income
+South Africa,2012,23000,Upper middle income
+South Africa,2013,21000,Upper middle income
+South Africa,2014,21000,Upper middle income
+South Africa,2015,20000,Upper middle income
+South Africa,2016,21000,Upper middle income
+South Africa,2017,21000,Upper middle income
+South Africa,2018,22000,Upper middle income
+South Africa,2019,22000,Upper middle income
+South Africa,2020,23000,Upper middle income
+South Africa,2021,24000,Upper middle income
+Zambia,2001,4500,Lower middle income
+Zambia,2002,3600,Lower middle income
+Zambia,2003,3100,Lower middle income
+Zambia,2004,3400,Lower middle income
+Zambia,2005,3700,Lower middle income
+Zambia,2006,3600,Lower middle income
+Zambia,2007,3500,Lower middle income
+Zambia,2008,3900,Lower middle income
+Zambia,2009,3800,Lower middle income
+Zambia,2010,4000,Lower middle income
+Zambia,2011,4200,Lower middle income
+Zambia,2012,4800,Lower middle income
+Zambia,2013,4700,Lower middle income
+Zambia,2014,4700,Lower middle income
+Zambia,2015,5000,Lower middle income
+Zambia,2016,4800,Lower middle income
+Zambia,2017,5000,Lower middle income
+Zambia,2018,5000,Lower middle income
+Zambia,2019,6200,Lower middle income
+Zambia,2020,6200,Lower middle income
+Zambia,2021,3900,Lower middle income
+Zimbabwe,2001,3100,Lower middle income
+Zimbabwe,2002,2900,Lower middle income
+Zimbabwe,2003,3400,Lower middle income
+Zimbabwe,2004,3500,Lower middle income
+Zimbabwe,2005,4100,Lower middle income
+Zimbabwe,2006,4400,Lower middle income
+Zimbabwe,2007,4200,Lower middle income
+Zimbabwe,2008,3600,Lower middle income
+Zimbabwe,2009,1600,Lower middle income
+Zimbabwe,2010,1200,Lower middle income
+Zimbabwe,2011,1600,Lower middle income
+Zimbabwe,2012,1700,Lower middle income
+Zimbabwe,2013,1300,Lower middle income
+Zimbabwe,2014,1500,Lower middle income
+Zimbabwe,2015,1100,Lower middle income
+Zimbabwe,2016,1300,Lower middle income
+Zimbabwe,2017,1200,Lower middle income
+Zimbabwe,2018,1200,Lower middle income
+Zimbabwe,2019,1700,Lower middle income
+Zimbabwe,2020,2700,Lower middle income
+Zimbabwe,2021,3100,Lower middle income
