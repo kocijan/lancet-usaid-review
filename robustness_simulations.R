@@ -3,11 +3,11 @@ library(ggplot2)
 library(viridis)
 library(patchwork)
 
-df <- read.csv("data/flattened_data/non_high_income_data.csv")
+df <- read.csv("data/flattened_data/all_cause_non_high_income_data.csv")
 
 continuousAidPoisson <- function(data) {
   model <- feglm(
-    all_cause_deaths ~ per_capita_spend | location_name,
+    deaths ~ per_capita_spend | location_name,
     offset = ~log(population),
     family = poisson(),
     data = data
@@ -17,7 +17,7 @@ continuousAidPoisson <- function(data) {
 
 continuousAidNB <- function(data) {
   model <- fenegbin(
-    all_cause_deaths ~ per_capita_spend | location_name,
+    deaths ~ per_capita_spend | location_name,
     offset = ~log(population),
     data = data
   )

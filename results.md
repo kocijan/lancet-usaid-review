@@ -46,3 +46,49 @@ We checked whether the overdispersion was entirely a result of missing controls 
 | NB2 Deviance/df | 1.06 | 1.07 |
 
 **Conclusion on Controls:** While adding time controls reduces the raw overdispersion somewhat (Poisson scaled deviance drops from ~4894 to ~3715), severe overdispersion clearly remains ($\gg 1$). The NB2 model remains necessary and continues to provide an adequate fit (Dev/df ~ 1.07). This indicates that omitted variables (at least those we can readily control for) do not fully explain the excess variance, and overdispersion modelling remains essential.
+
+## 7. Disaggregated Cause-Specific Analysis and Likelihood Comparability Check
+
+*(Note: Data for TB, HIV/AIDS, and malaria deaths comes from the WHO Global Health Observatory, not IHME GBD. Because these estimation systems differ, magnitudes and exact metrics—such as $\theta$ values—are not directly comparable to GBD-based figures, though they provide a rigorous directional check of Goflaw’s findings.)*
+
+### a. Likelihood Comparability (Poisson vs Negative Binomial FE)
+Our evaluation of the `fixest` package reveals that `feglm` (Poisson FE) utilizes standard unconditional maximum likelihood estimation (MLE), which yields estimates mathematically equivalent to conditional MLE (where fixed effects are conditioned out). In contrast, `fenegbin` uses an unconditional likelihood that directly estimates location fixed effects as dummy variables (an approach subject to the incidental parameter problem). Because the underlying likelihood frameworks differ inherently between these implementations, their raw likelihoods—and thus their AIC/BIC values—are **incomparable**. The original Lancet study's reliance on AIC/BIC to prefer the NB model in Web Table 12 is therefore methodologically flawed. Formal dispersion tests must be used instead.
+
+### b. Formal Dispersion Tests (Cameron-Trivedi)
+We ran the Cameron-Trivedi overdispersion test on standard Poisson GLM models for all causes and each specific disease (checking the alternative hypothesis of overdispersion where Var = $\mu + \alpha\mu^2$).
+
+| Disease | Pearson $\chi^2$/df | Dispersion Est ($\alpha$) | Z-statistic | P-value | NB2 $\theta$ |
+|---------|---------------------|---------------------------|-------------|---------|--------------|
+| All Cause | 4722.27 | 0.005 | 13.16 | < 0.001 | 48.80 |
+| TB        | 1135.37 | 0.122 | 41.23 | < 0.001 | 8.42 |
+| HIV       | 3639.57 | 0.346 | 42.32 | < 0.001 | 5.30 |
+| Malaria   | 908.98  | 0.077 | 28.33 | < 0.001 | 1.79 |
+
+All disease subsets show statistically significant overdispersion under the Poisson model. Noticeably, as we disaggregate by cause, the estimated overdispersion ($\alpha$) increases and the corresponding Negative Binomial dispersion parameter ($\theta = 1/\alpha$) drops significantly (from ~49 for all causes to 1.8 for malaria). This corroborates Goflaw's directional finding that disaggregation *worsens* overdispersion.
+
+### c. Disaggregated Regressions and Significance Flipping
+Re-running the baseline fixed-effects regressions across all causes versus individual diseases confirms that properly modeling the overdispersion drastically alters the statistical significance of USAID funding.
+
+For example, using the continuous `per_capita_spend` exposure:
+- **TB:** Under Poisson, the rate ratio is 0.992 (p < 0.001). Under NB2, it becomes 1.000 (p = 0.64), completely losing significance.
+- **HIV:** Under Poisson, the rate ratio is 0.961 (p < 0.001). Under NB2, it is 0.997 (p = 0.009).
+- **Malaria:** Under Poisson, the rate ratio is 0.975 (p < 0.001). Under NB2, it is 0.988 (p < 0.001).
+
+When using the quartile specifications (Q4 vs Q1), the NB2 model drastically shrinks the effects or causes them to lose significance entirely compared to the spuriously certain Poisson model, successfully reproducing the *direction* of Goflaw's claims.
+
+### d. Time-Shock Controls Only
+When we add only the "time shock" year-crisis dummies (2008, 2015, 2019, 2020, 2021) to the location FE models for the continuous specification, we observe the following changes to the significance of the USAID coefficient:
+
+| Disease | Poisson (No Controls) | Poisson (Time Shocks) | NB2 (No Controls) | NB2 (Time Shocks) |
+|---------|-----------------------|-----------------------|-------------------|-------------------|
+| HIV     | p < 0.001 | p < 0.001 | p = 0.009 | p = 0.045 |
+| Malaria | p < 0.001 | p < 0.001 | p < 0.001 | p = 0.135 |
+
+Adding causally justified time controls *diminishes* the significance of the effect sizes under the proper NB2 specification. For Malaria, the effect becomes entirely non-significant (p = 0.135), and for HIV it shifts to marginally significant (p = 0.045). This confirms Goflaw's observation that time shocks heavily confound the relationships.
+
+### e. Sample Sizes and Coverage Note
+Because each disease's observations are limited to years and countries where WHO provides estimates, the quartile spending bins and regression subsets differ inherently between causes. The coverage for our flattened regressions (filtering non-high-income countries) is as follows:
+- **All Cause:** N = 2393, Countries = 129
+- **Tuberculosis (TB):** N = 2324, Countries = 121
+- **HIV/AIDS:** N = 1998, Countries = 104
+- **Malaria:** N = 1927, Countries = 100

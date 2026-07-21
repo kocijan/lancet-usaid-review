@@ -1,0 +1,8 @@
+## 1. Likelihood Comparability (Poisson vs Negative Binomial)
+
+Based on the documentation for `fixest::fenegbin` and `fixest::feglm` with a Poisson family, the two models handle fixed effects differently under the hood when generating likelihoods:
+
+- **Poisson FE (`feglm`, family = poisson):** Standard unconditional maximum likelihood estimation (MLE) for the Poisson model with dummy variables yields the exact same estimates as conditional MLE (where the fixed effects are conditioned out). While `fixest` uses an efficient algorithm to estimate these effects, the structure relies on the well-known equivalence between unconditional and conditional Poisson FE.
+- **Negative Binomial FE (`fenegbin`):** As referenced in the `fixest` documentation (citing Allison and Waterman, 2002), `fenegbin` estimates an *unconditional* Negative Binomial model. There is no true conditional Negative Binomial estimator that concentrates out the fixed effects while allowing for overdispersion in the same general way as Poisson. Instead, `fenegbin` directly estimates the fixed effects as dummy parameters.
+
+**Conclusion:** Because the Poisson FE model effectively represents a conditional likelihood framework (or an equivalent where the incidental parameter problem is avoided), while the Negative Binomial FE uses a direct unconditional likelihood subject to the incidental parameter problem, their raw likelihoods (and consequently their AIC and BIC values) are generally **incomparable**. The original authors' reliance on AIC/BIC to prefer the NB model in Web Table 12 is therefore methodologically flawed. The correct approach is to run a formal dispersion test on the Poisson model.

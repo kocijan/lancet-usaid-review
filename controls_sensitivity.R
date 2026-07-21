@@ -1,6 +1,6 @@
 library(fixest)
 
-df <- read.csv("data/flattened_data/non_high_income_data.csv")
+df <- read.csv("data/flattened_data/all_cause_non_high_income_data.csv")
 incomes <- read.csv("data/other_data/incomes.csv")
 # Join incomes data
 df <- merge(df, incomes, by = "location_name", all.x = TRUE)
@@ -14,9 +14,9 @@ df$income_group_factor <- as.factor(df$income_group.x)
 print("--- CONTROLS SENSITIVITY ---")
 
 # Without Controls (Continuous)
-pois_nc <- feglm(all_cause_deaths ~ per_capita_spend | location_name, offset = ~log(population), family = poisson(), data = df)
-nb1_nc <- feglm(all_cause_deaths ~ per_capita_spend | location_name, offset = ~log(population), family = quasipoisson(), data = df)
-nb2_nc <- fenegbin(all_cause_deaths ~ per_capita_spend | location_name, offset = ~log(population), data = df)
+pois_nc <- feglm(deaths ~ per_capita_spend | location_name, offset = ~log(population), family = poisson(), data = df)
+nb1_nc <- feglm(deaths ~ per_capita_spend | location_name, offset = ~log(population), family = quasipoisson(), data = df)
+nb2_nc <- fenegbin(deaths ~ per_capita_spend | location_name, offset = ~log(population), data = df)
 
 n_nc <- nobs(pois_nc)
 k_nc <- length(coef(pois_nc)) + length(unique(df$location_name))
@@ -29,9 +29,9 @@ phi_nb1_nc <- summary(nb1_nc)$dispersion
 theta_nb2_nc <- nb2_nc$theta
 
 # With Controls (Continuous) - Adding Year Fixed Effects
-pois_wc <- feglm(all_cause_deaths ~ per_capita_spend | location_name + year_factor, offset = ~log(population), family = poisson(), data = df)
-nb1_wc <- feglm(all_cause_deaths ~ per_capita_spend | location_name + year_factor, offset = ~log(population), family = quasipoisson(), data = df)
-nb2_wc <- fenegbin(all_cause_deaths ~ per_capita_spend | location_name + year_factor, offset = ~log(population), data = df)
+pois_wc <- feglm(deaths ~ per_capita_spend | location_name + year_factor, offset = ~log(population), family = poisson(), data = df)
+nb1_wc <- feglm(deaths ~ per_capita_spend | location_name + year_factor, offset = ~log(population), family = quasipoisson(), data = df)
+nb2_wc <- fenegbin(deaths ~ per_capita_spend | location_name + year_factor, offset = ~log(population), data = df)
 
 n_wc <- nobs(pois_wc)
 k_wc <- length(coef(pois_wc)) + length(unique(df$location_name)) + length(unique(df$year_factor)) - 1

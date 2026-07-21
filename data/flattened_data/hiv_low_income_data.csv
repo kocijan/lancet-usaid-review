@@ -1,0 +1,1317 @@
+location_name,year,deaths,income_group,exposure_country_name,current_amount,constant_amount,Country Code,population,per_capita_spend,spend_quartile,is_q1_by_year,is_q2_by_year,is_q3_by_year,is_q4_by_year,spend_quartile_overall,is_q1_overall,is_q2_overall,is_q3_overall,is_q4_overall
+Afghanistan,2001,100,Low income,Afghanistan,4876558,8004323,AFG,20284307,0.24041038227236455,2,false,true,false,false,1,true,false,false,false
+Afghanistan,2002,100,Low income,Afghanistan,69080855,111632246,AFG,21378117,3.2313816506851376,3,false,false,true,false,3,false,false,true,false
+Afghanistan,2003,200,Low income,Afghanistan,229403052,363725555,AFG,22733049,10.091169556710145,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2004,200,Low income,Afghanistan,553198496,856205652,AFG,23560654,23.479759772373043,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2005,200,Low income,Afghanistan,694051314,1042486082,AFG,24404567,28.439402919953466,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2006,200,Low income,Afghanistan,1173610720,1707337137,AFG,25424094,46.16135859157853,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2007,200,Low income,Afghanistan,806590377,1141968044,AFG,25909852,31.130643934206958,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2008,200,Low income,Afghanistan,973803321,1350666622,AFG,26482622,36.771408850679514,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2009,200,Low income,Afghanistan,1533594123,2105565571,AFG,27466101,55.83588740899191,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2010,500,Low income,Afghanistan,1941619174,2642879656,AFG,28284089,68.64704654266927,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2011,500,Low income,Afghanistan,2240123968,2989199075,AFG,29347708,76.33045715188389,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2012,500,Low income,Afghanistan,2192610626,2873652319,AFG,30560034,71.74765008442071,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2013,500,Low income,Afghanistan,1149437591,1479614543,AFG,31622704,36.3484916090667,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2014,500,Low income,Afghanistan,1269799601,1605265497,AFG,32792523,38.7222294850567,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2015,500,Low income,Afghanistan,1523208571,1905884233,AFG,33831764,45.02303134415338,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2016,500,Low income,Afghanistan,1282979424,1592569650,AFG,34700612,36.97281834683492,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2017,500,Low income,Afghanistan,1060315753,1294327403,AFG,35688935,29.709929786360956,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2018,500,Low income,Afghanistan,776580193,927383512,AFG,36743039,21.135437191245938,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2019,500,Low income,Afghanistan,1041084253,1220681535,AFG,37856121,27.5010810801244,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2020,500,Low income,Afghanistan,1083755789,1254328888,AFG,39068979,27.739547250518115,4,false,false,false,true,4,false,false,false,true
+Afghanistan,2021,500,Low income,Afghanistan,824306083,922301041,AFG,40000412,20.60743981836987,4,false,false,false,true,4,false,false,false,true
+Angola,2001,10000,Lower middle income,Angola,26445382,43407117,AGO,16747208,1.5790919895423763,3,false,false,true,false,2,false,true,false,false
+Angola,2002,11000,Lower middle income,Angola,27878598,45050842,AGO,17327699,1.6089036403506316,3,false,false,true,false,3,false,false,true,false
+Angola,2003,12000,Lower middle income,Angola,37409975,59314652,AGO,17943712,2.0848515067562388,3,false,false,true,false,3,false,false,true,false
+Angola,2004,13000,Lower middle income,Angola,45016054,69672991,AGO,18600423,2.4201629178003103,3,false,false,true,false,3,false,false,true,false
+Angola,2005,14000,Lower middle income,Angola,28531992,42855914,AGO,19291161,1.4790189144137047,2,false,true,false,false,2,false,true,false,false
+Angola,2006,14000,Lower middle income,Angola,21322156,31018891,AGO,20015279,1.0652939686726326,2,false,true,false,false,2,false,true,false,false
+Angola,2007,15000,Lower middle income,Angola,24648034,34896591,AGO,20778561,1.1862243010957303,2,false,true,false,false,2,false,true,false,false
+Angola,2008,15000,Lower middle income,Angola,41642066,57757605,AGO,21578655,1.929780424220138,3,false,false,true,false,3,false,false,true,false
+Angola,2009,15000,Lower middle income,Angola,20510983,28160768,AGO,22414773,0.9150653901335517,2,false,true,false,false,2,false,true,false,false
+Angola,2010,16000,Lower middle income,Angola,15315757,20847393,AGO,23294825,0.6574746537052757,2,false,true,false,false,2,false,true,false,false
+Angola,2011,16000,Lower middle income,Angola,20650028,27555191,AGO,24218352,0.85266032965414,2,false,true,false,false,2,false,true,false,false
+Angola,2012,17000,Lower middle income,Angola,18936517,24818345,AGO,25177394,0.7521237900951941,2,false,true,false,false,2,false,true,false,false
+Angola,2013,16000,Lower middle income,Angola,10522314,13544855,AGO,26165620,0.4021427353909443,1,true,false,false,false,1,true,false,false,false
+Angola,2014,15000,Lower middle income,Angola,11308554,14296137,AGO,27160769,0.4163561790168754,1,true,false,false,false,2,false,true,false,false
+Angola,2015,15000,Lower middle income,Angola,11390307,14251897,AGO,28157798,0.4045169654246401,1,true,false,false,false,1,true,false,false,false
+Angola,2016,16000,Lower middle income,Angola,9202600,11423241,AGO,29183070,0.31534036686339034,1,true,false,false,false,1,true,false,false,false
+Angola,2017,17000,Lower middle income,Angola,7769208,9483872,AGO,30234839,0.25696210917478346,1,true,false,false,false,1,true,false,false,false
+Angola,2018,18000,Lower middle income,Angola,7790099,9302850,AGO,31297155,0.24890757642348002,1,true,false,false,false,1,true,false,false,false
+Angola,2019,18000,Lower middle income,Angola,6380549,7481252,AGO,32375632,0.19707874737395087,1,true,false,false,false,1,true,false,false,false
+Angola,2020,17000,Lower middle income,Angola,4072530,4713510,AGO,33451132,0.1217456557225029,1,true,false,false,false,1,true,false,false,false
+Angola,2021,16000,Lower middle income,Angola,7410982,8292007,AGO,34532429,0.21460934589918362,1,true,false,false,false,1,true,false,false,false
+Burundi,2001,11000,Low income,Burundi,850381,1395810,BDI,6634365,0.1281782054499564,2,false,true,false,false,1,true,false,false,false
+Burundi,2002,11000,Low income,Burundi,10981124,17745112,BDI,6824132,1.6091605496493913,3,false,false,true,false,3,false,false,true,false
+Burundi,2003,11000,Low income,Burundi,22926410,36350525,BDI,7043154,3.255133992526644,3,false,false,true,false,3,false,false,true,false
+Burundi,2004,10000,Low income,Burundi,23062084,35694031,BDI,7310656,3.1545847595619327,3,false,false,true,false,3,false,false,true,false
+Burundi,2005,9300,Low income,Burundi,19071538,28646023,BDI,7587299,2.513613606106732,3,false,false,true,false,3,false,false,true,false
+Burundi,2006,8500,Low income,Burundi,28132287,40926090,BDI,7865547,3.5766472439869728,4,false,false,false,true,3,false,false,true,false
+Burundi,2007,7800,Low income,Burundi,14812322,20971243,BDI,8161874,1.8148187536342757,3,false,false,true,false,3,false,false,true,false
+Burundi,2008,7000,Low income,Burundi,11812587,16384081,BDI,8505637,1.3887951014133333,2,false,true,false,false,2,false,true,false,false
+Burundi,2009,6300,Low income,Burundi,8652916,11880117,BDI,8947646,0.9670606101314245,2,false,true,false,false,2,false,true,false,false
+Burundi,2010,5800,Low income,Burundi,8056122,10965772,BDI,9376444,0.8591873422376329,2,false,true,false,false,2,false,true,false,false
+Burundi,2011,5000,Low income,Burundi,9497894,12673886,BDI,9717978,0.9773529020131554,2,false,true,false,false,2,false,true,false,false
+Burundi,2012,4500,Low income,Burundi,5050530,6619266,BDI,10071028,0.501491009656611,2,false,true,false,false,2,false,true,false,false
+Burundi,2013,4200,Low income,Burundi,4146729,5337878,BDI,10439341,0.3972213380135777,1,true,false,false,false,1,true,false,false,false
+Burundi,2014,3800,Low income,Burundi,3790127,4791435,BDI,10799785,0.3509446715837399,1,true,false,false,false,1,true,false,false,false
+Burundi,2015,3300,Low income,Burundi,5793508,7249007,BDI,11047580,0.524414215601969,2,false,true,false,false,2,false,true,false,false
+Burundi,2016,2600,Low income,Burundi,2628869,3263226,BDI,11239451,0.23389656665614716,1,true,false,false,false,1,true,false,false,false
+Burundi,2017,2100,Low income,Burundi,12767170,15584873,BDI,11506762,1.109536288314645,2,false,true,false,false,2,false,true,false,false
+Burundi,2018,1700,Low income,Burundi,11047028,13192256,BDI,11859446,0.9314961255357123,2,false,true,false,false,2,false,true,false,false
+Burundi,2019,1500,Low income,Burundi,19220602,22536335,BDI,12255336,1.5683455761637217,2,false,true,false,false,2,false,true,false,false
+Burundi,2020,1400,Low income,Burundi,14734703,17053799,BDI,12617036,1.1678418766499516,2,false,true,false,false,2,false,true,false,false
+Burundi,2021,1300,Low income,Burundi,19225900,21511497,BDI,12965481,1.4828528151018847,2,false,true,false,false,2,false,true,false,false
+Benin,2001,4000,Lower middle income,Benin,22943304,37658858,BEN,7445596,3.0814596977864497,4,false,false,false,true,3,false,false,true,false
+Benin,2002,4400,Lower middle income,Benin,18146225,29323663,BEN,7675426,2.364197765700562,3,false,false,true,false,3,false,false,true,false
+Benin,2003,4700,Lower middle income,Benin,22527738,35718417,BEN,7913070,2.846902403239198,3,false,false,true,false,3,false,false,true,false
+Benin,2004,5000,Lower middle income,Benin,16158696,25009407,BEN,8159094,1.980452241388566,3,false,false,true,false,3,false,false,true,false
+Benin,2005,5200,Lower middle income,Benin,20765608,31190570,BEN,8426144,2.4644259580657533,3,false,false,true,false,3,false,false,true,false
+Benin,2006,5400,Lower middle income,Benin,17054098,24809837,BEN,8693242,1.9617650124084893,3,false,false,true,false,3,false,false,true,false
+Benin,2007,5500,Lower middle income,Benin,13017077,18429511,BEN,8953969,1.4537773137253436,3,false,false,true,false,2,false,true,false,false
+Benin,2008,3500,Lower middle income,Benin,16404975,22753718,BEN,9228466,1.7776491780974215,3,false,false,true,false,3,false,false,true,false
+Benin,2009,2400,Lower middle income,Benin,8524910,11704358,BEN,9509423,0.8964697437478594,2,false,true,false,false,2,false,true,false,false
+Benin,2010,2100,Lower middle income,Benin,10698678,14562752,BEN,9797484,1.0919821864470511,3,false,false,true,false,2,false,true,false,false
+Benin,2011,2100,Lower middle income,Benin,14526324,19383776,BEN,10093623,1.4391585657597872,2,false,true,false,false,2,false,true,false,false
+Benin,2012,2000,Lower middle income,Benin,10289143,13485031,BEN,10397657,0.989563610340291,2,false,true,false,false,2,false,true,false,false
+Benin,2013,1900,Lower middle income,Benin,6736872,8672039,BEN,10708834,0.62909482022039,2,false,true,false,false,2,false,true,false,false
+Benin,2014,2100,Lower middle income,Benin,4730095,5979714,BEN,11030004,0.42883891973203275,1,true,false,false,false,2,false,true,false,false
+Benin,2015,2000,Lower middle income,Benin,5563652,6961402,BEN,11360681,0.48972874073305994,1,true,false,false,false,2,false,true,false,false
+Benin,2016,2000,Lower middle income,Benin,5424630,6733627,BEN,11697842,0.46372912200387045,1,true,false,false,false,2,false,true,false,false
+Benin,2017,2100,Lower middle income,Benin,3837419,4684336,BEN,12039780,0.3187283322452736,1,true,false,false,false,1,true,false,false,false
+Benin,2018,1800,Lower middle income,Benin,3041381,3631982,BEN,12383347,0.24560250148849094,1,true,false,false,false,1,true,false,false,false
+Benin,2019,1800,Lower middle income,Benin,3415328,4004508,BEN,12726755,0.26835811642480745,1,true,false,false,false,1,true,false,false,false
+Benin,2020,1600,Lower middle income,Benin,5143209,5952707,BEN,13070169,0.39350745962045325,1,true,false,false,false,1,true,false,false,false
+Benin,2021,1500,Lower middle income,Benin,5011133,5606864,BEN,13413417,0.3735910842106825,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2001,13000,Low income,Burkina Faso,180267,295885,BFA,12295001,0.014661812552922931,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2002,13000,Low income,Burkina Faso,361927,584862,BFA,12680897,0.028541119764634946,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2003,12000,Low income,Burkina Faso,374193,593295,BFA,13082532,0.028602490710513837,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2004,12000,Low income,Burkina Faso,825973,1278389,BFA,13500533,0.06118076967776013,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2005,10000,Low income,Burkina Faso,536260,805479,BFA,13932123,0.03849090336052876,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2006,9000,Low income,Burkina Faso,55,80,BFA,14373707,3.826431135684065e-6,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2007,8000,Low income,Burkina Faso,458292,648850,BFA,14816307,0.03093159449247373,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2008,7200,Low income,Burkina Faso,839186,1163952,BFA,15258093,0.054999402612108866,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2009,6100,Low income,Burkina Faso,2569734,3528147,BFA,15710066,0.16357245093687067,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2010,5500,Low income,Burkina Faso,5835924,7943704,BFA,16176498,0.360765599575384,2,false,true,false,false,1,true,false,false,false
+Burkina Faso,2011,5000,Low income,Burkina Faso,3612077,4819921,BFA,16661908,0.21678651688630138,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2012,4800,Low income,Burkina Faso,4230571,5544617,BFA,17172287,0.24636037121904614,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2013,4500,Low income,Burkina Faso,6670511,8586618,BFA,17695409,0.37696280430703805,1,true,false,false,false,1,true,false,false,false
+Burkina Faso,2014,4300,Low income,Burkina Faso,11013025,13922536,BFA,18229461,0.6041333312049105,2,false,true,false,false,2,false,true,false,false
+Burkina Faso,2015,4000,Low income,Burkina Faso,12892800,16131862,BFA,18777487,0.6866094488575601,2,false,true,false,false,2,false,true,false,false
+Burkina Faso,2016,3700,Low income,Burkina Faso,8263945,10258082,BFA,19334856,0.42741176867311553,1,true,false,false,false,2,false,true,false,false
+Burkina Faso,2017,3500,Low income,Burkina Faso,14655816,17890352,BFA,19894407,0.7366802136902095,1,true,false,false,false,2,false,true,false,false
+Burkina Faso,2018,3200,Low income,Burkina Faso,8766369,10468705,BFA,20438288,0.42891894859295454,1,true,false,false,false,2,false,true,false,false
+Burkina Faso,2019,3100,Low income,Burkina Faso,20472707,24004440,BFA,20961952,0.976660332014881,2,false,true,false,false,2,false,true,false,false
+Burkina Faso,2020,2800,Low income,Burkina Faso,40519213,46896548,BFA,21478690,1.8864843712535542,2,false,true,false,false,3,false,false,true,false
+Burkina Faso,2021,2700,Low income,Burkina Faso,80371867,89926597,BFA,21995243,3.654056788551961,3,false,false,true,false,3,false,false,true,false
+Bangladesh,2001,100,Lower middle income,Bangladesh,47541700,78034357,BGD,136805810,0.34751228767257764,2,false,true,false,false,1,true,false,false,false
+Bangladesh,2002,100,Lower middle income,Bangladesh,45631439,73738814,BGD,138933658,0.3284404920800401,2,false,true,false,false,1,true,false,false,false
+Bangladesh,2003,200,Lower middle income,Bangladesh,48887817,77513128,BGD,140970351,0.3467950292611529,2,false,true,false,false,1,true,false,false,false
+Bangladesh,2004,200,Lower middle income,Bangladesh,58633445,90749136,BGD,142902856,0.41030282137958113,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2005,200,Lower middle income,Bangladesh,57892637,86956497,BGD,144715786,0.4000436897741066,2,false,true,false,false,1,true,false,false,false
+Bangladesh,2006,500,Lower middle income,Bangladesh,47732287,69439648,BGD,146405973,0.3260269101179362,2,false,true,false,false,1,true,false,false,false
+Bangladesh,2007,500,Lower middle income,Bangladesh,49159517,69599889,BGD,147989278,0.3321829639576997,2,false,true,false,false,1,true,false,false,false
+Bangladesh,2008,500,Lower middle income,Bangladesh,54456155,75530745,BGD,149474264,0.3643179336879023,1,true,false,false,false,1,true,false,false,false
+Bangladesh,2009,500,Lower middle income,Bangladesh,49376531,67792048,BGD,150873714,0.32727060062961,1,true,false,false,false,1,true,false,false,false
+Bangladesh,2010,500,Lower middle income,Bangladesh,63186945,86008353,BGD,152201981,0.4151519223655834,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2011,500,Lower middle income,Bangladesh,47859971,63863868,BGD,153591076,0.3116064568751377,1,true,false,false,false,1,true,false,false,false
+Bangladesh,2012,500,Lower middle income,Bangladesh,98141247,128624677,BGD,155070101,0.6328831049126614,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2013,500,Lower middle income,Bangladesh,106698781,137348102,BGD,156532141,0.6816413569657876,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2014,500,Lower middle income,Bangladesh,133365617,168599206,BGD,157964929,0.8442735855627802,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2015,500,Lower middle income,Bangladesh,136229360,170454238,BGD,159383179,0.8547285909010511,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2016,510,Lower middle income,Bangladesh,121897606,151312188,BGD,160811932,0.7580134414404026,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2017,520,Lower middle income,Bangladesh,119284674,145610808,BGD,162186147,0.7354800407213571,1,true,false,false,false,2,false,true,false,false
+Bangladesh,2018,520,Lower middle income,Bangladesh,100361733,119850880,BGD,163523103,0.6137465052873905,1,true,false,false,false,2,false,true,false,false
+Bangladesh,2019,560,Lower middle income,Bangladesh,172883014,202707043,BGD,164913055,1.0483282478758276,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2020,580,Lower middle income,Bangladesh,196041978,226897163,BGD,166298024,1.1788593350934826,2,false,true,false,false,2,false,true,false,false
+Bangladesh,2021,580,Lower middle income,Bangladesh,237534973,265773562,BGD,167658854,1.4167755971897553,2,false,true,false,false,2,false,true,false,false
+Bolivia (Plurinational State of),2001,1100,Lower middle income,Bolivia,88374712,145057166,BOL,8752736,10.096809957480724,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2002,1200,Lower middle income,Bolivia,60073760,97077093,BOL,8900355,6.74959144888041,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2003,1200,Lower middle income,Bolivia,72140132,114380395,BOL,9050700,7.970668788049543,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2004,1300,Lower middle income,Bolivia,65391672,101209095,BOL,9204287,7.104479901593681,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2005,1300,Lower middle income,Bolivia,38581881,57951151,BOL,9360754,4.1216638104152725,3,false,false,true,false,4,false,false,false,true
+Bolivia (Plurinational State of),2006,1400,Lower middle income,Bolivia,47874967,69647195,BOL,9521689,5.027991042345533,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2007,1400,Lower middle income,Bolivia,40472090,57300244,BOL,9685960,4.178428364354178,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2008,1400,Lower middle income,Bolivia,49504271,68662516,BOL,9850858,5.025376571259072,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2009,1400,Lower middle income,Bolivia,50962885,69970043,BOL,10016275,5.088007767358624,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2010,1400,Lower middle income,Bolivia,43980683,59865312,BOL,10182345,4.319307880453864,4,false,false,false,true,4,false,false,false,true
+Bolivia (Plurinational State of),2011,1400,Lower middle income,Bolivia,37844306,50499063,BOL,10348929,3.656833088718649,4,false,false,false,true,3,false,false,true,false
+Bolivia (Plurinational State of),2012,1400,Lower middle income,Bolivia,30932563,40540445,BOL,10515807,2.9415301174698243,3,false,false,true,false,3,false,false,true,false
+Bolivia (Plurinational State of),2013,1300,Lower middle income,Bolivia,15953768,20536506,BOL,10682608,1.493433813166223,2,false,true,false,false,2,false,true,false,false
+Bolivia (Plurinational State of),2014,1300,Lower middle income,Bolivia,139860,176811,BOL,10848888,0.012891643825616046,1,true,false,false,false,1,true,false,false,false
+Bolivia (Plurinational State of),2015,1200,Lower middle income,Bolivia,154559,193388,BOL,11014705,0.014032059869056866,1,true,false,false,false,1,true,false,false,false
+Bolivia (Plurinational State of),2016,1100,Lower middle income,Bolivia,183337,227579,BOL,11180020,0.016398628982774627,1,true,false,false,false,1,true,false,false,false
+Bolivia (Plurinational State of),2017,1000,Lower middle income,Bolivia,417926,510163,BOL,11344587,0.036839243244377255,1,true,false,false,false,1,true,false,false,false
+Bolivia (Plurinational State of),2020,740,Lower middle income,Bolivia,418416,484267,BOL,11816299,0.035410072138492774,1,true,false,false,false,1,true,false,false,false
+Bolivia (Plurinational State of),2021,680,Lower middle income,Bolivia,8996608,10066142,BOL,11937360,0.753651393607967,1,true,false,false,false,2,false,true,false,false
+Bhutan,2012,100,Lower middle income,Bhutan,75000,98296,BTN,717279,0.10456182322359918,1,true,false,false,false,1,true,false,false,false
+Bhutan,2013,100,Lower middle income,Bhutan,10810,13915,BTN,725273,0.0149047324248938,1,true,false,false,false,1,true,false,false,false
+Bhutan,2014,100,Lower middle income,Bhutan,127217,160826,BTN,733139,0.17352371105615716,1,true,false,false,false,1,true,false,false,false
+Bhutan,2015,100,Lower middle income,Bhutan,20088,25135,BTN,740618,0.02712329432987046,1,true,false,false,false,1,true,false,false,false
+Bhutan,2016,100,Lower middle income,Bhutan,291863,362291,BTN,747866,0.39026108955347616,1,true,false,false,false,1,true,false,false,false
+Bhutan,2017,100,Lower middle income,Bhutan,39168,47813,BTN,754335,0.05192387997375172,1,true,false,false,false,1,true,false,false,false
+Bhutan,2018,100,Lower middle income,Bhutan,200029,238872,BTN,759759,0.26327953995938186,1,true,false,false,false,1,true,false,false,false
+Bhutan,2019,100,Lower middle income,Bhutan,67152,78736,BTN,764824,0.0878005920316308,1,true,false,false,false,1,true,false,false,false
+Bhutan,2020,100,Lower middle income,Bhutan,1625353,1881170,BTN,770006,2.11083160390958,3,false,false,true,false,3,false,false,true,false
+Bhutan,2021,100,Lower middle income,Bhutan,633021,708275,BTN,775442,0.8163357156305694,1,true,false,false,false,2,false,true,false,false
+Central African Republic,2001,13000,Low income,Central African Republic,115536,189642,CAF,3919487,0.029477327007335397,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2002,13000,Low income,Central African Republic,71939,116253,CAF,4006077,0.01795746811656391,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2003,13000,Low income,Central African Republic,103243,163694,CAF,4103086,0.025162280293418174,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2004,14000,Low income,Central African Republic,69680,107846,CAF,4192826,0.01661886279087184,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2006,13000,Low income,Central African Republic,104286,151712,CAF,4377579,0.023822756825176657,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2007,12000,Low income,Central African Republic,733785,1038889,CAF,4462770,0.16442366512278248,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2008,11000,Low income,Central African Republic,4011524,5563988,CAF,4558984,0.8799162269488114,2,false,true,false,false,2,false,true,false,false
+Central African Republic,2009,9700,Low income,Central African Republic,911958,1252082,CAF,4529047,0.2013575924471528,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2010,9600,Low income,Central African Republic,1314104,1788722,CAF,4492995,0.2924784024909888,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2011,9700,Low income,Central African Republic,1270074,1694774,CAF,4565021,0.27821865441582855,1,true,false,false,false,1,true,false,false,false
+Central African Republic,2012,9600,Low income,Central African Republic,2428224,3182452,CAF,4610848,0.5266328449777568,2,false,true,false,false,2,false,true,false,false
+Central African Republic,2013,9200,Low income,Central African Republic,3553528,4574280,CAF,4642419,0.765447496229875,2,false,true,false,false,2,false,true,false,false
+Central African Republic,2014,8400,Low income,Central African Republic,19664097,24859119,CAF,4623182,4.253368567363344,4,false,false,false,true,4,false,false,false,true
+Central African Republic,2015,6900,Low income,Central African Republic,42601128,53303810,CAF,4629320,9.202459108465174,4,false,false,false,true,4,false,false,false,true
+Central African Republic,2016,6100,Low income,Central African Republic,36373828,45151035,CAF,4713663,7.716679788096858,4,false,false,false,true,4,false,false,false,true
+Central African Republic,2017,5700,Low income,Central African Republic,33286323,40632605,CAF,4793511,6.944038096501708,4,false,false,false,true,4,false,false,false,true
+Central African Republic,2018,5400,Low income,Central African Republic,49335525,58915936,CAF,4878657,10.112521745226196,4,false,false,false,true,4,false,false,false,true
+Central African Republic,2019,4800,Low income,Central African Republic,69071818,80987391,CAF,4944703,13.968850707514688,4,false,false,false,true,4,false,false,false,true
+Central African Republic,2020,4200,Low income,Central African Republic,62238818,72034625,CAF,5026628,12.38182296362492,4,false,false,false,true,4,false,false,false,true
+Central African Republic,2021,3700,Low income,Central African Republic,79900189,89398854,CAF,5112100,15.629621681891981,4,false,false,false,true,4,false,false,false,true
+Côte d'Ivoire,2001,61000,Lower middle income,Cote d'Ivoire,204937,336380,CIV,18178913,0.0112733363100423,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2002,62000,Lower middle income,Cote d'Ivoire,157134,253922,CIV,18654771,0.008423260730458713,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2003,62000,Lower middle income,Cote d'Ivoire,1020841,1618572,CIV,19125542,0.05337579452650283,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2004,61000,Lower middle income,Cote d'Ivoire,1872055,2897448,CIV,19595000,0.0955373819852003,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2005,57000,Lower middle income,Cote d'Ivoire,1579384,2372281,CIV,20068458,0.0786998183916273,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2006,52000,Lower middle income,Cote d'Ivoire,1724251,2508397,CIV,20546802,0.08391821754061776,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2007,48000,Lower middle income,Cote d'Ivoire,1193060,1689131,CIV,21030558,0.05672983094409573,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2008,43000,Lower middle income,Cote d'Ivoire,37993535,52697088,CIV,21514439,1.7659551801466913,3,false,false,true,false,3,false,false,true,false
+Côte d'Ivoire,2009,37000,Lower middle income,Cote d'Ivoire,2927155,4018877,CIV,21997940,0.1330649597189555,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2010,34000,Lower middle income,Cote d'Ivoire,2450767,3335913,CIV,22488065,0.10898078603027873,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2011,32000,Lower middle income,Cote d'Ivoire,622003,829996,CIV,22982000,0.027064789835523455,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2012,29000,Lower middle income,Cote d'Ivoire,21402339,28050060,CIV,23467078,0.9120155052963986,2,false,true,false,false,2,false,true,false,false
+Côte d'Ivoire,2013,28000,Lower middle income,Cote d'Ivoire,17165625,22096467,CIV,23939775,0.7170336813942487,2,false,true,false,false,2,false,true,false,false
+Côte d'Ivoire,2014,26000,Lower middle income,Cote d'Ivoire,18881422,23869660,CIV,24527395,0.7698095129955709,2,false,true,false,false,2,false,true,false,false
+Côte d'Ivoire,2015,24000,Lower middle income,Cote d'Ivoire,18731019,23436820,CIV,25246342,0.7419300190102788,2,false,true,false,false,2,false,true,false,false
+Côte d'Ivoire,2016,21000,Lower middle income,Cote d'Ivoire,20673176,25661734,CIV,25989405,0.7954462982126755,2,false,true,false,false,2,false,true,false,false
+Côte d'Ivoire,2017,19000,Lower middle income,Cote d'Ivoire,15196559,18550429,CIV,26733372,0.5684490157096531,1,true,false,false,false,2,false,true,false,false
+Côte d'Ivoire,2018,16000,Lower middle income,Cote d'Ivoire,12043947,14382744,CIV,27464173,0.4385330299222919,1,true,false,false,false,2,false,true,false,false
+Côte d'Ivoire,2019,14000,Lower middle income,Cote d'Ivoire,10434243,12234245,CIV,28193009,0.3701003677897595,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2020,12000,Lower middle income,Cote d'Ivoire,10746382,12437757,CIV,28915449,0.3716484568508689,1,true,false,false,false,1,true,false,false,false
+Côte d'Ivoire,2021,11000,Lower middle income,Cote d'Ivoire,13150953,14714356,CIV,29639736,0.44369332439398246,1,true,false,false,false,2,false,true,false,false
+Cameroon,2001,29000,Lower middle income,Cameroon,189055,310310,CMR,15309490,0.012348876415870156,1,true,false,false,false,1,true,false,false,false
+Cameroon,2002,32000,Lower middle income,Cameroon,187132,302398,CMR,15725528,0.011899886604761378,1,true,false,false,false,1,true,false,false,false
+Cameroon,2003,35000,Lower middle income,Cameroon,1012972,1606096,CMR,16160340,0.06268259207417666,1,true,false,false,false,1,true,false,false,false
+Cameroon,2004,35000,Lower middle income,Cameroon,720959,1115856,CMR,16610487,0.043403844812015445,1,true,false,false,false,1,true,false,false,false
+Cameroon,2005,35000,Lower middle income,Cameroon,434686,652911,CMR,17074594,0.025458057743569188,1,true,false,false,false,1,true,false,false,false
+Cameroon,2006,35000,Lower middle income,Cameroon,745637,1084733,CMR,17550407,0.04248545347124998,1,true,false,false,false,1,true,false,false,false
+Cameroon,2007,35000,Lower middle income,Cameroon,1581404,2238946,CMR,18049896,0.08761291477801313,1,true,false,false,false,1,true,false,false,false
+Cameroon,2008,33000,Lower middle income,Cameroon,1016415,1409766,CMR,18574056,0.05472229651940319,1,true,false,false,false,1,true,false,false,false
+Cameroon,2009,32000,Lower middle income,Cameroon,957367,1314424,CMR,19113974,0.05008728169244135,1,true,false,false,false,1,true,false,false,false
+Cameroon,2010,31000,Lower middle income,Cameroon,748488,1018819,CMR,19668066,0.038056004082963724,1,true,false,false,false,1,true,false,false,false
+Cameroon,2011,31000,Lower middle income,Cameroon,216711,289179,CMR,20232304,0.010711137990018339,1,true,false,false,false,1,true,false,false,false
+Cameroon,2012,29000,Lower middle income,Cameroon,1010058,1323788,CMR,20809529,0.04853824418611301,1,true,false,false,false,1,true,false,false,false
+Cameroon,2013,29000,Lower middle income,Cameroon,1125118,1448308,CMR,21402376,0.05256977075816255,1,true,false,false,false,1,true,false,false,false
+Cameroon,2014,30000,Lower middle income,Cameroon,801463,1013199,CMR,22059893,0.036331227898521536,1,true,false,false,false,1,true,false,false,false
+Cameroon,2015,29000,Lower middle income,Cameroon,4538408,5678594,CMR,22763414,0.19937290601488863,1,true,false,false,false,1,true,false,false,false
+Cameroon,2016,26000,Lower middle income,Cameroon,2452493,3044296,CMR,23454161,0.10456536901916892,1,true,false,false,false,1,true,false,false,false
+Cameroon,2017,23000,Lower middle income,Cameroon,6878254,8396285,CMR,24128601,0.2850664238676747,1,true,false,false,false,1,true,false,false,false
+Cameroon,2018,20000,Lower middle income,Cameroon,21488533,25661365,CMR,24806383,0.8662501502133544,1,true,false,false,false,2,false,true,false,false
+Cameroon,2019,18000,Lower middle income,Cameroon,22714110,26632490,CMR,25506095,0.8905365560663049,1,true,false,false,false,2,false,true,false,false
+Cameroon,2020,16000,Lower middle income,Cameroon,29043798,33615014,CMR,26210558,1.108095371338527,2,false,true,false,false,2,false,true,false,false
+Cameroon,2021,14000,Lower middle income,Cameroon,36558430,40904577,CMR,26915758,1.3582537783256932,2,false,true,false,false,2,false,true,false,false
+Democratic Republic of the Congo,2001,7800,Low income,Congo (Kinshasa),14759327,24225774,COG,3272537,4.510056570788962,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2002,7800,Low income,Congo (Kinshasa),38377624,62016900,COG,3350771,11.45337117934947,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2003,7800,Low income,Congo (Kinshasa),57499611,91167394,COG,3445753,16.68709597002455,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2004,7800,Low income,Congo (Kinshasa),65486120,101355264,COG,3565554,18.366323999019507,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2005,7500,Low income,Congo (Kinshasa),71083045,106768885,COG,3696393,19.230380806369887,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2006,7200,Low income,Congo (Kinshasa),77183222,112284051,COG,3837409,20.113368681837144,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2007,7100,Low income,Congo (Kinshasa),81296784,115099718,COG,3980430,20.42412101205146,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2008,6300,Low income,Congo (Kinshasa),94969960,131723483,COG,4113517,23.087290024570216,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2009,5600,Low income,Congo (Kinshasa),79142304,108659310,COG,4281219,18.485927489343574,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2010,5800,Low income,Congo (Kinshasa),78966612,107487220,COG,4462290,17.696432101006433,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2011,5700,Low income,Congo (Kinshasa),108390505,144635185,COG,4609724,23.51344787670585,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2012,6000,Low income,Congo (Kinshasa),125736265,164790930,COG,4740450,26.52412007298885,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2013,6200,Low income,Congo (Kinshasa),120144209,154655751,COG,4857099,24.735795790861992,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2014,6400,Low income,Congo (Kinshasa),131513507,166257818,COG,4975880,26.430200688119488,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2015,6600,Low income,Congo (Kinshasa),121031356,151438049,COG,5097581,23.742900014732477,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2016,6600,Low income,Congo (Kinshasa),157575545,195599410,COG,5222536,30.17222763040791,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2017,6600,Low income,Congo (Kinshasa),172130695,210119908,COG,5351011,32.16788285428679,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2018,6700,Low income,Congo (Kinshasa),195025312,232897076,COG,5483118,35.56832298703037,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2019,6700,Low income,Congo (Kinshasa),343787595,403094338,COG,5616661,61.2085356406591,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2020,6800,Low income,Congo (Kinshasa),427066603,494282917,COG,5752791,74.23641898341171,4,false,false,false,true,4,false,false,false,true
+Democratic Republic of the Congo,2021,6700,Low income,Congo (Kinshasa),413735831,462921424,COG,5892183,70.2177496863217,4,false,false,false,true,4,false,false,false,true
+Comoros,2001,100,Lower middle income,Comoros,32115,52713,COM,547220,0.05868754796973795,1,true,false,false,false,1,true,false,false,false
+Comoros,2002,100,Lower middle income,Comoros,12897,20841,COM,558923,0.023074734802468317,1,true,false,false,false,1,true,false,false,false
+Comoros,2003,100,Lower middle income,Comoros,13893,22027,COM,569798,0.02438232496428559,1,true,false,false,false,1,true,false,false,false
+Comoros,2004,100,Lower middle income,Comoros,788,1219,COM,580704,0.0013569736044525267,1,true,false,false,false,1,true,false,false,false
+Comoros,2005,100,Lower middle income,Comoros,30424,45698,COM,592677,0.05133318822900163,1,true,false,false,false,1,true,false,false,false
+Comoros,2006,100,Lower middle income,Comoros,12037,17511,COM,604753,0.019903993861956865,1,true,false,false,false,1,true,false,false,false
+Comoros,2007,100,Lower middle income,Comoros,10408,14736,COM,616927,0.016870715660037575,1,true,false,false,false,1,true,false,false,false
+Comoros,2008,100,Lower middle income,Comoros,19756,27402,COM,629307,0.031393262747752684,1,true,false,false,false,1,true,false,false,false
+Comoros,2009,100,Lower middle income,Comoros,343617,471770,COM,641947,0.5352731611799728,2,false,true,false,false,2,false,true,false,false
+Comoros,2010,100,Lower middle income,Comoros,221922,302071,COM,654836,0.33889706735732306,1,true,false,false,false,1,true,false,false,false
+Comoros,2011,100,Lower middle income,Comoros,308367,411479,COM,668056,0.4615885494629193,2,false,true,false,false,2,false,true,false,false
+Comoros,2012,100,Lower middle income,Comoros,248360,325505,COM,681630,0.3643618972169652,1,true,false,false,false,1,true,false,false,false
+Comoros,2013,100,Lower middle income,Comoros,120545,155173,COM,696192,0.17314907381871666,1,true,false,false,false,1,true,false,false,false
+Comoros,2014,100,Lower middle income,Comoros,356036,450095,COM,711503,0.5003998577658844,2,false,true,false,false,2,false,true,false,false
+Comoros,2015,100,Lower middle income,Comoros,172136,215380,COM,726682,0.23687940529695245,1,true,false,false,false,1,true,false,false,false
+Comoros,2016,100,Lower middle income,Comoros,800,993,COM,741741,0.0010785435886650461,1,true,false,false,false,1,true,false,false,false
+Comoros,2017,100,Lower middle income,Comoros,224000,273437,COM,756669,0.2960343294095569,1,true,false,false,false,1,true,false,false,false
+Comoros,2019,100,Lower middle income,Comoros,100000,117251,COM,786578,0.12713297346226313,1,true,false,false,false,1,true,false,false,false
+Comoros,2020,100,Lower middle income,Comoros,142078,164439,COM,802163,0.177118615543225,1,true,false,false,false,1,true,false,false,false
+Comoros,2021,100,Lower middle income,Comoros,57427,64255,COM,818174,0.07018922625260642,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2001,200,Lower middle income,Cabo Verde,186858,306706,CPV,460293,0.4059544681322549,2,false,true,false,false,2,false,true,false,false
+Cabo Verde,2002,200,Lower middle income,Cabo Verde,5870,9487,CPV,467046,0.012568355151312719,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2003,200,Lower middle income,Cabo Verde,56519,89613,CPV,473383,0.11939381008612476,2,false,true,false,false,1,true,false,false,false
+Cabo Verde,2004,200,Lower middle income,Cabo Verde,76302,118095,CPV,479370,0.15917141247887853,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2005,200,Lower middle income,Cabo Verde,54442,81773,CPV,485115,0.11222493635529719,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2006,100,Lower middle income,Cabo Verde,56783,82608,CPV,490728,0.11571175885622993,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2007,100,Lower middle income,Cabo Verde,31701,44886,CPV,496190,0.06388883290674943,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2008,100,Lower middle income,Cabo Verde,13188,18292,CPV,501355,0.026304714224451735,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2009,100,Lower middle income,Cabo Verde,66163,90840,CPV,506141,0.13072049093039292,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2010,100,Lower middle income,Cabo Verde,39339,53548,CPV,509784,0.07716797702556377,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2011,100,Lower middle income,Cabo Verde,117695,157051,CPV,511447,0.230121596177121,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2012,100,Lower middle income,Cabo Verde,41236,54045,CPV,511955,0.0805461417507398,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2013,100,Lower middle income,Cabo Verde,9594,12350,CPV,512225,0.018730050270877055,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2014,100,Lower middle income,Cabo Verde,22722,28726,CPV,512326,0.044350667348524185,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2015,100,Lower middle income,Cabo Verde,17040,21320,CPV,512394,0.03325565873136688,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2016,100,Lower middle income,Cabo Verde,79586,98791,CPV,512554,0.15527339558368483,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2017,100,Lower middle income,Cabo Verde,106765,130329,CPV,512893,0.20816232625518383,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2018,100,Lower middle income,Cabo Verde,46845,55942,CPV,513415,0.09124197773730802,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2019,100,Lower middle income,Cabo Verde,40009,46912,CPV,514104,0.07782277515833372,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2020,100,Lower middle income,Cabo Verde,51941,60117,CPV,514679,0.10091921372350533,1,true,false,false,false,1,true,false,false,false
+Cabo Verde,2021,100,Lower middle income,Cabo Verde,193054,216009,CPV,516649,0.37366568018132235,1,true,false,false,false,1,true,false,false,false
+Djibouti,2001,1100,Lower middle income,Djibouti,248704,408219,DJI,771313,0.32244238071963005,2,false,true,false,false,1,true,false,false,false
+Djibouti,2002,1200,Lower middle income,Djibouti,139294,225091,DJI,795574,0.17508616420345563,2,false,true,false,false,1,true,false,false,false
+Djibouti,2003,1200,Lower middle income,Djibouti,103008,163322,DJI,813519,0.1266202756174103,2,false,true,false,false,1,true,false,false,false
+Djibouti,2004,1200,Lower middle income,Djibouti,2474485,3829851,DJI,826124,2.9952948951973313,3,false,false,true,false,3,false,false,true,false
+Djibouti,2005,1300,Lower middle income,Djibouti,5256291,7895109,DJI,839167,6.263700788996707,4,false,false,false,true,4,false,false,false,true
+Djibouti,2006,1400,Lower middle income,Djibouti,8514749,12387030,DJI,855764,9.949879873423047,4,false,false,false,true,4,false,false,false,true
+Djibouti,2007,1400,Lower middle income,Djibouti,9539852,13506496,DJI,874528,10.908572395623697,4,false,false,false,true,4,false,false,false,true
+Djibouti,2008,1300,Lower middle income,Djibouti,6425044,8911533,DJI,892734,7.197041896018299,4,false,false,false,true,4,false,false,false,true
+Djibouti,2009,1300,Lower middle income,Djibouti,4889481,6713059,DJI,911527,5.364055041704744,4,false,false,false,true,4,false,false,false,true
+Djibouti,2010,1300,Lower middle income,Djibouti,5069346,6900252,DJI,930251,5.449438914873513,4,false,false,false,true,4,false,false,false,true
+Djibouti,2011,1300,Lower middle income,Djibouti,3996188,5332470,DJI,948558,4.2129084357519515,4,false,false,false,true,4,false,false,false,true
+Djibouti,2012,1200,Lower middle income,Djibouti,4286249,5617590,DJI,966747,4.433682235372854,4,false,false,false,true,4,false,false,false,true
+Djibouti,2013,1200,Lower middle income,Djibouti,3797798,4888724,DJI,984824,3.8563215356246396,4,false,false,false,true,3,false,false,true,false
+Djibouti,2014,1100,Lower middle income,Djibouti,1821019,2302100,DJI,1002717,1.8160846978758713,3,false,false,true,false,3,false,false,true,false
+Djibouti,2015,1100,Lower middle income,Djibouti,1079713,1350965,DJI,1020313,1.0582174293574618,2,false,true,false,false,2,false,true,false,false
+Djibouti,2016,970,Lower middle income,Djibouti,1728203,2145232,DJI,1037653,1.6654922213880747,2,false,true,false,false,3,false,false,true,false
+Djibouti,2017,900,Lower middle income,Djibouti,5992149,7314610,DJI,1054841,5.6806182163946985,4,false,false,false,true,4,false,false,false,true
+Djibouti,2018,830,Lower middle income,Djibouti,8343328,9963500,DJI,1071882,7.783812024084741,4,false,false,false,true,4,false,false,false,true
+Djibouti,2019,810,Lower middle income,Djibouti,14783523,17333811,DJI,1088709,13.578948093567703,4,false,false,false,true,4,false,false,false,true
+Djibouti,2020,810,Lower middle income,Djibouti,19295400,22332318,DJI,1105188,17.458930064387236,4,false,false,false,true,4,false,false,false,true
+Djibouti,2021,790,Lower middle income,Djibouti,14159370,15842648,DJI,1121248,12.628223194155085,4,false,false,false,true,4,false,false,false,true
+Egypt,2001,1000,Lower middle income,Egypt,826414407,1356466405,EGY,74652029,11.070220301714773,4,false,false,false,true,4,false,false,false,true
+Egypt,2002,1100,Lower middle income,Egypt,1026380500,1658595012,EGY,76239137,13.462645832415443,4,false,false,false,true,4,false,false,false,true
+Egypt,2003,1100,Lower middle income,Egypt,655641752,1039540051,EGY,77853548,8.421475563323074,4,false,false,false,true,4,false,false,false,true
+Egypt,2004,1200,Lower middle income,Egypt,804865582,1245720058,EGY,79477443,10.126968755147294,4,false,false,false,true,4,false,false,false,true
+Egypt,2005,1200,Lower middle income,Egypt,608015471,913257636,EGY,81101004,7.497015339045618,4,false,false,false,true,4,false,false,false,true
+Egypt,2006,1300,Lower middle income,Egypt,371611527,540610427,EGY,82700403,4.493466942355771,4,false,false,false,true,4,false,false,false,true
+Egypt,2007,1300,Lower middle income,Egypt,673133926,953020830,EGY,84276225,7.987233955958517,4,false,false,false,true,4,false,false,false,true
+Egypt,2008,1300,Lower middle income,Egypt,444668003,616755161,EGY,85864789,5.178700235319975,4,false,false,false,true,4,false,false,false,true
+Egypt,2009,1400,Lower middle income,Egypt,694693375,953787167,EGY,87501636,7.939204416703706,4,false,false,false,true,4,false,false,false,true
+Egypt,2010,1400,Lower middle income,Egypt,266857197,363238818,EGY,89196072,2.991804358828716,3,false,false,true,false,3,false,false,true,false
+Egypt,2011,1400,Lower middle income,Egypt,142322618,189913882,EGY,91093059,1.562387074958148,2,false,true,false,false,2,false,true,false,false
+Egypt,2012,1500,Lower middle income,Egypt,161591501,211783055,EGY,93161001,1.7345401967074183,3,false,false,true,false,3,false,false,true,false
+Egypt,2013,1600,Lower middle income,Egypt,327882828,422067440,EGY,95333553,3.439322438764031,3,false,false,true,false,3,false,false,true,false
+Egypt,2014,1600,Lower middle income,Egypt,97709025,123522587,EGY,97528654,1.0018494154548672,2,false,true,false,false,2,false,true,false,false
+Egypt,2015,1600,Lower middle income,Egypt,87865975,109940529,EGY,99597342,0.8822120473857625,2,false,true,false,false,2,false,true,false,false
+Egypt,2016,1600,Lower middle income,Egypt,162095093,201209539,EGY,101644589,1.5947242700740323,2,false,true,false,false,2,false,true,false,false
+Egypt,2017,1600,Lower middle income,Egypt,90030871,109900680,EGY,103696057,0.8682188465468846,2,false,true,false,false,2,false,true,false,false
+Egypt,2018,1500,Lower middle income,Egypt,142529884,170207591,EGY,105682094,1.3486663502333707,2,false,true,false,false,2,false,true,false,false
+Egypt,2019,1500,Lower middle income,Egypt,202342042,237248044,EGY,107553158,1.881321253254135,2,false,true,false,false,3,false,false,true,false
+Egypt,2020,1500,Lower middle income,Egypt,140915634,163094441,EGY,109315124,1.2890772003332311,2,false,true,false,false,2,false,true,false,false
+Egypt,2021,1500,Lower middle income,Egypt,200143644,223937062,EGY,110957008,1.8037945291387092,2,false,true,false,false,3,false,false,true,false
+Eritrea,2001,2100,Low income,Eritrea,14031531,23031179,ERI,2312079,6.068793929619187,4,false,false,false,true,4,false,false,false,true
+Eritrea,2002,2300,Low income,Eritrea,21132411,34149236,ERI,2392978,8.831009311410302,4,false,false,false,true,4,false,false,false,true
+Eritrea,2003,2300,Low income,Eritrea,17061647,27051768,ERI,2493903,6.841343468450858,4,false,false,false,true,4,false,false,false,true
+Eritrea,2004,2400,Low income,Eritrea,20800280,32193355,ERI,2598284,8.005391250533044,4,false,false,false,true,4,false,false,false,true
+Eritrea,2005,2300,Low income,Eritrea,14099261,21177518,ERI,2661215,5.298054084318629,4,false,false,false,true,4,false,false,false,true
+Eritrea,2006,2000,Low income,Eritrea,7088078,10311544,ERI,2703502,2.6218134848799814,3,false,false,true,false,3,false,false,true,false
+Eritrea,2007,1600,Low income,Eritrea,1422141,2013462,ERI,2743222,0.5184199455968201,2,false,true,false,false,2,false,true,false,false
+Eritrea,2008,1400,Low income,Eritrea,2580979,3579823,ERI,2816327,0.9164344197246982,2,false,true,false,false,2,false,true,false,false
+Eritrea,2009,1200,Low income,Eritrea,3082909,4232714,ERI,2887885,1.0675317749841147,2,false,true,false,false,2,false,true,false,false
+Eritrea,2010,1000,Low income,Eritrea,752454,1024222,ERI,2945186,0.2554860711683405,1,true,false,false,false,1,true,false,false,false
+Eritrea,2011,920,Low income,Eritrea,75885,101263,ERI,2998485,0.025307780429116702,1,true,false,false,false,1,true,false,false,false
+Eritrea,2012,800,Low income,Eritrea,65562,85929,ERI,3036988,0.021587836369455528,1,true,false,false,false,1,true,false,false,false
+Eritrea,2013,670,Low income,Eritrea,6708,8635,ERI,3074360,0.002181917537308578,1,true,false,false,false,1,true,false,false,false
+Eritrea,2014,570,Low income,Eritrea,69590,87973,ERI,3095173,0.022483395920034194,1,true,false,false,false,1,true,false,false,false
+Eritrea,2020,500,Low income,Eritrea,100000,115739,ERI,3291271,0.030383398996922467,1,true,false,false,false,1,true,false,false,false
+Ethiopia,2001,76000,Low income,Ethiopia,43823322,71931066,ETH,69487762,0.6306624467197548,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2002,76000,Low income,Ethiopia,53522916,86491166,ETH,71635517,0.7471561348541674,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2003,75000,Low income,Ethiopia,64174151,101750070,ETH,73832663,0.8691837513703116,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2004,73000,Low income,Ethiopia,104735595,162103130,ETH,76077206,1.3767013867465112,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2005,68000,Low income,Ethiopia,96103314,144350075,ETH,78367470,1.2263164039875218,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2006,60000,Low income,Ethiopia,113970478,165801180,ETH,80703490,1.4122125077862184,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2007,49000,Low income,Ethiopia,108014641,152926770,ETH,83103217,1.2997648574783813,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2008,39000,Low income,Ethiopia,93459789,129628851,ETH,85543668,1.09253894747651,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2009,32000,Low income,Ethiopia,109853558,150824673,ETH,88007636,1.2482275742527615,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2010,27000,Low income,Ethiopia,96585291,131469263,ETH,90538514,1.0667867930768116,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2011,22000,Low income,Ethiopia,107366400,143268613,ETH,93149970,1.152618728701684,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2012,19000,Low income,Ethiopia,123801354,162254999,ETH,95798767,1.292306340435467,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2013,17000,Low income,Ethiopia,132639612,170740447,ETH,98438751,1.3474329027193772,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2014,17000,Low income,Ethiopia,133978663,169374219,ETH,101115610,1.3250047445691124,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2015,16000,Low income,Ethiopia,148293082,185548725,ETH,103867135,1.4277189988921906,2,false,true,false,false,2,false,true,false,false
+Ethiopia,2016,16000,Low income,Ethiopia,174183898,216215473,ETH,106718162,1.632186075318651,2,false,true,false,false,3,false,false,true,false
+Ethiopia,2017,15000,Low income,Ethiopia,228362453,278762044,ETH,109666481,2.0823359235899983,2,false,true,false,false,3,false,false,true,false
+Ethiopia,2018,15000,Low income,Ethiopia,268247863,320338632,ETH,112664152,2.38095133401439,2,false,true,false,false,3,false,false,true,false
+Ethiopia,2019,14000,Low income,Ethiopia,309329810,362692262,ETH,115737383,2.6726870954046023,3,false,false,true,false,3,false,false,true,false
+Ethiopia,2020,13000,Low income,Ethiopia,323606619,374539295,ETH,118917671,2.72126603454923,3,false,false,true,false,3,false,false,true,false
+Ethiopia,2021,12000,Low income,Ethiopia,432368891,483769631,ETH,122138588,3.5399859952531956,3,false,false,true,false,3,false,false,true,false
+Ghana,2001,22000,Lower middle income,Ghana,31844886,52269793,GHA,20167069,1.5790537534234648,3,false,false,true,false,2,false,true,false,false
+Ghana,2002,23000,Lower middle income,Ghana,44596841,72066933,GHA,20729388,2.1513824238322905,3,false,false,true,false,3,false,false,true,false
+Ghana,2003,24000,Lower middle income,Ghana,48151867,76346258,GHA,21296705,2.2610007980107723,3,false,false,true,false,3,false,false,true,false
+Ghana,2004,25000,Lower middle income,Ghana,48152900,74528027,GHA,21868298,2.20195005573822,3,false,false,true,false,3,false,false,true,false
+Ghana,2005,25000,Lower middle income,Ghana,41422978,62218592,GHA,22449438,1.8451677053118212,3,false,false,true,false,3,false,false,true,false
+Ghana,2006,24000,Lower middle income,Ghana,39996532,58185860,GHA,23040702,1.7359076993400635,3,false,false,true,false,3,false,false,true,false
+Ghana,2007,23000,Lower middle income,Ghana,36844455,52164257,GHA,23642279,1.5584138483434697,3,false,false,true,false,2,false,true,false,false
+Ghana,2008,22000,Lower middle income,Ghana,37247588,51662447,GHA,24249946,1.535986430650196,3,false,false,true,false,2,false,true,false,false
+Ghana,2009,21000,Lower middle income,Ghana,31500466,43248920,GHA,24862664,1.2669787115330844,3,false,false,true,false,2,false,true,false,false
+Ghana,2010,20000,Lower middle income,Ghana,35333691,48095271,GHA,25474995,1.386995012167814,3,false,false,true,false,2,false,true,false,false
+Ghana,2011,18000,Lower middle income,Ghana,46726419,62351254,GHA,26095088,1.790621246420016,3,false,false,true,false,3,false,false,true,false
+Ghana,2012,16000,Lower middle income,Ghana,57627483,75527007,GHA,26734268,2.1555661445452703,3,false,false,true,false,3,false,false,true,false
+Ghana,2013,16000,Lower middle income,Ghana,74732739,96199781,GHA,27386193,2.728847306378072,3,false,false,true,false,3,false,false,true,false
+Ghana,2014,16000,Lower middle income,Ghana,59886243,75707483,GHA,28041592,2.1356220788035145,3,false,false,true,false,3,false,false,true,false
+Ghana,2015,16000,Lower middle income,Ghana,114206359,142898438,GHA,28696068,3.9798608994096334,3,false,false,true,false,3,false,false,true,false
+Ghana,2016,16000,Lower middle income,Ghana,119197273,147960255,GHA,29356742,4.060303183507216,3,false,false,true,false,3,false,false,true,false
+Ghana,2017,16000,Lower middle income,Ghana,121540335,148364283,GHA,30008354,4.050216649670288,3,false,false,true,false,3,false,false,true,false
+Ghana,2018,16000,Lower middle income,Ghana,104830717,125187665,GHA,30637585,3.421637736786369,3,false,false,true,false,3,false,false,true,false
+Ghana,2019,16000,Lower middle income,Ghana,86187299,101055469,GHA,31258945,2.75720434582805,3,false,false,true,false,3,false,false,true,false
+Ghana,2020,15000,Lower middle income,Ghana,48489896,56121758,GHA,31887809,1.5206405683124857,2,false,true,false,false,2,false,true,false,false
+Ghana,2021,14000,Lower middle income,Ghana,44330908,49601035,GHA,32518665,1.3632450163621415,2,false,true,false,false,2,false,true,false,false
+Guinea,2001,4500,Lower middle income,Guinea,25259663,41460902,GIN,8539960,2.9578198258539854,4,false,false,false,true,3,false,false,true,false
+Guinea,2002,4800,Lower middle income,Guinea,17003199,27476581,GIN,8674066,1.9602339894577698,3,false,false,true,false,3,false,false,true,false
+Guinea,2003,5300,Lower middle income,Guinea,27264895,43229321,GIN,8870781,3.073561955818772,3,false,false,true,false,3,false,false,true,false
+Guinea,2004,5700,Lower middle income,Guinea,30513770,47227284,GIN,9062726,3.3669527248203246,3,false,false,true,false,3,false,false,true,false
+Guinea,2005,5900,Lower middle income,Guinea,24782197,37223605,GIN,9245844,2.6803607112557817,3,false,false,true,false,3,false,false,true,false
+Guinea,2006,5600,Lower middle income,Guinea,23464025,34134835,GIN,9441171,2.4852875771448266,3,false,false,true,false,3,false,false,true,false
+Guinea,2007,5500,Lower middle income,Guinea,14716197,20835124,GIN,9662281,1.523056201739527,3,false,false,true,false,2,false,true,false,false
+Guinea,2008,5400,Lower middle income,Guinea,13467810,18679880,GIN,9898870,1.360540142460705,2,false,true,false,false,2,false,true,false,false
+Guinea,2009,4800,Lower middle income,Guinea,21609725,29669314,GIN,10143534,2.13039410130631,3,false,false,true,false,3,false,false,true,false
+Guinea,2010,4400,Lower middle income,Guinea,8404115,11439453,GIN,10396086,0.8083922160705481,2,false,true,false,false,2,false,true,false,false
+Guinea,2011,4400,Lower middle income,Guinea,10684520,14257305,GIN,10656810,1.002600215261415,2,false,true,false,false,2,false,true,false,false
+Guinea,2012,4400,Lower middle income,Guinea,10113368,13254658,GIN,10921581,0.9259985344612652,2,false,true,false,false,2,false,true,false,false
+Guinea,2013,4400,Lower middle income,Guinea,12716491,16369305,GIN,11191873,1.136225455739178,2,false,true,false,false,2,false,true,false,false
+Guinea,2014,5000,Lower middle income,Guinea,12270367,15512054,GIN,11472924,1.0695065181291186,2,false,true,false,false,2,false,true,false,false
+Guinea,2015,5200,Lower middle income,Guinea,50108534,62697308,GIN,11767070,4.25836967061469,3,false,false,true,false,4,false,false,false,true
+Guinea,2016,5500,Lower middle income,Guinea,83191612,103266218,GIN,12073030,6.890698689558462,4,false,false,false,true,4,false,false,false,true
+Guinea,2017,5600,Lower middle income,Guinea,46742184,57058186,GIN,12385659,3.7738955997416044,3,false,false,true,false,3,false,false,true,false
+Guinea,2018,5700,Lower middle income,Guinea,28083945,33537538,GIN,12704774,2.2105033115898007,2,false,true,false,false,3,false,false,true,false
+Guinea,2019,5400,Lower middle income,Guinea,12343650,14473028,GIN,13034346,0.9470095392588167,2,false,true,false,false,2,false,true,false,false
+Guinea,2020,4900,Lower middle income,Guinea,16109658,18645163,GIN,13371183,1.2048042420779075,2,false,true,false,false,2,false,true,false,false
+Guinea,2021,4400,Lower middle income,Guinea,10305139,11530225,GIN,13710513,0.7516231522482054,1,true,false,false,false,2,false,true,false,false
+Gambia,2001,830,Low income,Gambia,254018,416942,GMB,1495011,0.16991045550835412,2,false,true,false,false,1,true,false,false,false
+Gambia,2002,950,Low income,Gambia,75752,122413,GMB,1535691,0.04932763166548479,1,true,false,false,false,1,true,false,false,false
+Gambia,2003,1100,Low income,Gambia,67697,107337,GMB,1577611,0.04291108517879249,1,true,false,false,false,1,true,false,false,false
+Gambia,2004,1200,Low income,Gambia,655588,1014674,GMB,1621312,0.4043564717956815,2,false,true,false,false,1,true,false,false,false
+Gambia,2005,1300,Low income,Gambia,254024,381552,GMB,1667037,0.15238054104378007,1,true,false,false,false,1,true,false,false,false
+Gambia,2006,1300,Low income,Gambia,98033,142611,GMB,1715275,0.057152934660622934,1,true,false,false,false,1,true,false,false,false
+Gambia,2007,1400,Low income,Gambia,179026,253466,GMB,1765774,0.101386700676304,1,true,false,false,false,1,true,false,false,false
+Gambia,2008,1500,Low income,Gambia,58645,81341,GMB,1817852,0.03226060207321608,1,true,false,false,false,1,true,false,false,false
+Gambia,2009,1500,Low income,Gambia,46057,63234,GMB,1871422,0.024610697106264647,1,true,false,false,false,1,true,false,false,false
+Gambia,2010,1500,Low income,Gambia,83891,114195,GMB,1926630,0.04354287019303135,1,true,false,false,false,1,true,false,false,false
+Gambia,2011,1300,Low income,Gambia,77664,103635,GMB,1983784,0.03914942352594839,1,true,false,false,false,1,true,false,false,false
+Gambia,2012,1300,Low income,Gambia,138095,180985,GMB,2043094,0.06759111426101785,1,true,false,false,false,1,true,false,false,false
+Gambia,2013,1300,Low income,Gambia,1070856,1378459,GMB,2103820,0.5090055232862127,1,true,false,false,false,2,false,true,false,false
+Gambia,2014,1400,Low income,Gambia,53799,68011,GMB,2164528,0.024854841332613856,1,true,false,false,false,1,true,false,false,false
+Gambia,2015,1500,Low income,Gambia,14532,18182,GMB,2224529,0.006532618815039049,1,true,false,false,false,1,true,false,false,false
+Gambia,2016,1500,Low income,Gambia,13201,16385,GMB,2283769,0.005780356945032532,1,true,false,false,false,1,true,false,false,false
+Gambia,2017,1400,Low income,Gambia,4143783,5058316,GMB,2342189,1.7691924093230733,2,false,true,false,false,3,false,false,true,false
+Gambia,2018,1400,Low income,Gambia,10856217,12964375,GMB,2399632,4.5241174480086945,3,false,false,true,false,4,false,false,false,true
+Gambia,2019,1400,Low income,Gambia,1722837,2020043,GMB,2456844,0.7012398833625578,1,true,false,false,false,2,false,true,false,false
+Gambia,2020,1400,Low income,Gambia,888182,1027976,GMB,2515733,0.3530509795753365,1,true,false,false,false,1,true,false,false,false
+Gambia,2021,1400,Low income,Gambia,337706,377853,GMB,2576010,0.13109654077429825,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2001,1500,Low income,Guinea-Bissau,137929,226396,GNB,1261273,0.10935697505615359,2,false,true,false,false,1,true,false,false,false
+Guinea-Bissau,2002,1700,Low income,Guinea-Bissau,1199885,1938972,GNB,1289307,0.9306433611234562,2,false,true,false,false,2,false,true,false,false
+Guinea-Bissau,2003,1900,Low income,Guinea-Bissau,899924,1426857,GNB,1318806,0.6823778478411533,2,false,true,false,false,2,false,true,false,false
+Guinea-Bissau,2004,2200,Low income,Guinea-Bissau,14602,22601,GNB,1349563,0.010819798705210501,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2005,2400,Low income,Guinea-Bissau,26705,40112,GNB,1381585,0.019329248652815427,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2006,2500,Low income,Guinea-Bissau,497848,724257,GNB,1415303,0.35176071837620637,2,false,true,false,false,1,true,false,false,false
+Guinea-Bissau,2007,2600,Low income,Guinea-Bissau,132581,187709,GNB,1450986,0.09137303874744485,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2009,2400,Low income,Guinea-Bissau,41813,57408,GNB,1526377,0.02739362555908534,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2010,2400,Low income,Guinea-Bissau,344815,469353,GNB,1566347,0.2201395986968405,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2012,2200,Low income,Guinea-Bissau,5410,7090,GNB,1651417,0.003275974511586111,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2013,2100,Low income,Guinea-Bissau,133086,171316,GNB,1695973,0.07847176812366706,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2014,2000,Low income,Guinea-Bissau,3591,4540,GNB,1741122,0.0020624631703005302,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2015,1900,Low income,Guinea-Bissau,3715,4648,GNB,1786457,0.0020795350797696223,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2016,1800,Low income,Guinea-Bissau,411662,510999,GNB,1831893,0.2247194568678411,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2019,1500,Low income,Guinea-Bissau,132125,154918,GNB,1967696,0.06714705930184338,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2020,1400,Low income,Guinea-Bissau,106756,123557,GNB,2013255,0.05302656643097869,1,true,false,false,false,1,true,false,false,false
+Guinea-Bissau,2021,1300,Low income,Guinea-Bissau,41636,46583,GNB,2058841,0.020223028393159065,1,true,false,false,false,1,true,false,false,false
+Honduras,2001,2400,Lower middle income,Honduras,29915524,49102960,HND,6757993,4.426687627524918,4,false,false,false,true,4,false,false,false,true
+Honduras,2002,2500,Lower middle income,Honduras,105563783,170587377,HND,6938859,15.213420967337713,4,false,false,false,true,4,false,false,false,true
+Honduras,2003,2300,Lower middle income,Honduras,46145770,73165536,HND,7119213,6.481863936364876,4,false,false,false,true,4,false,false,false,true
+Honduras,2004,2000,Lower middle income,Honduras,55651398,86133718,HND,7298994,7.624529900969915,4,false,false,false,true,4,false,false,false,true
+Honduras,2005,1800,Lower middle income,Honduras,47573465,71456778,HND,7478355,6.3614879208061135,4,false,false,false,true,4,false,false,false,true
+Honduras,2006,1700,Lower middle income,Honduras,43518226,63309112,HND,7656832,5.683581146876411,4,false,false,false,true,4,false,false,false,true
+Honduras,2007,1500,Lower middle income,Honduras,36499603,51676021,HND,7834798,4.658652718295992,4,false,false,false,true,4,false,false,false,true
+Honduras,2008,1400,Lower middle income,Honduras,35113048,48701844,HND,8012587,4.3822360992773,4,false,false,false,true,4,false,false,false,true
+Honduras,2009,1200,Lower middle income,Honduras,34290587,47079644,HND,8189899,4.186936493356023,4,false,false,false,true,4,false,false,false,true
+Honduras,2010,1200,Lower middle income,Honduras,22358770,30434154,HND,8365878,2.6726148767648774,3,false,false,true,false,3,false,false,true,false
+Honduras,2011,1100,Lower middle income,Honduras,22200092,29623586,HND,8540583,2.5993649379673496,3,false,false,true,false,3,false,false,true,false
+Honduras,2012,1000,Lower middle income,Honduras,34581160,45322315,HND,8715076,3.96796998672186,4,false,false,false,true,3,false,false,true,false
+Honduras,2013,910,Lower middle income,Honduras,53917397,69405197,HND,8889278,6.065441647791868,4,false,false,false,true,4,false,false,false,true
+Honduras,2014,830,Lower middle income,Honduras,65083299,82277544,HND,9063122,7.181112534952084,4,false,false,false,true,4,false,false,false,true
+Honduras,2015,780,Lower middle income,Honduras,63836812,79874514,HND,9237305,6.91076152622437,4,false,false,false,true,4,false,false,false,true
+Honduras,2016,730,Lower middle income,Honduras,83092070,103142667,HND,9412380,8.827955309921613,4,false,false,false,true,4,false,false,false,true
+Honduras,2017,650,Lower middle income,Honduras,95073154,116055794,HND,9588137,9.915706669606411,4,false,false,false,true,4,false,false,false,true
+Honduras,2018,560,Lower middle income,Honduras,113407485,135429969,HND,9765210,11.613419987895806,4,false,false,false,true,4,false,false,false,true
+Honduras,2019,530,Lower middle income,Honduras,125137937,146725470,HND,9943633,12.584730047860777,4,false,false,false,true,4,false,false,false,true
+Honduras,2020,520,Lower middle income,Honduras,62915010,72817244,HND,10119640,6.2171193836934915,4,false,false,false,true,4,false,false,false,true
+Honduras,2021,500,Lower middle income,Honduras,108933007,121883145,HND,10289877,10.586424599633212,4,false,false,false,true,4,false,false,false,true
+Haiti,2001,11000,Lower middle income,Haiti,57000195,93559416,HTI,8455918,6.7408642089481,4,false,false,false,true,4,false,false,false,true
+Haiti,2002,11000,Lower middle income,Haiti,47909085,77419408,HTI,8607641,5.565878618776039,4,false,false,false,true,4,false,false,false,true
+Haiti,2003,11000,Lower middle income,Haiti,59429529,94227331,HTI,8759912,6.784260960612389,4,false,false,false,true,4,false,false,false,true
+Haiti,2004,11000,Lower middle income,Haiti,53601780,82961440,HTI,8910263,6.015734889082399,4,false,false,false,true,4,false,false,false,true
+Haiti,2005,10000,Lower middle income,Haiti,97397811,146294458,HTI,9061273,10.748799975455988,4,false,false,false,true,4,false,false,false,true
+Haiti,2006,9400,Lower middle income,Haiti,108051008,157189665,HTI,9216562,11.723569808351531,4,false,false,false,true,4,false,false,false,true
+Haiti,2007,8400,Lower middle income,Haiti,113000897,159986302,HTI,9373296,12.055620242868677,4,false,false,false,true,4,false,false,false,true
+Haiti,2008,7600,Lower middle income,Haiti,94540881,131128312,HTI,9530774,9.91953864397582,4,false,false,false,true,4,false,false,false,true
+Haiti,2009,6800,Lower middle income,Haiti,138331643,189923974,HTI,9689581,14.276328666843282,4,false,false,false,true,4,false,false,false,true
+Haiti,2010,6800,Lower middle income,Haiti,369419962,502844483,HTI,9803294,37.68324830409044,4,false,false,false,true,4,false,false,false,true
+Haiti,2011,6900,Lower middle income,Haiti,425771270,568144964,HTI,9914904,42.94255093140589,4,false,false,false,true,4,false,false,false,true
+Haiti,2012,6300,Lower middle income,Haiti,233442598,305951630,HTI,10069771,23.182513087934176,4,false,false,false,true,4,false,false,false,true
+Haiti,2013,5600,Lower middle income,Haiti,232694053,299535572,HTI,10222362,22.763237400514676,4,false,false,false,true,4,false,false,false,true
+Haiti,2014,5200,Lower middle income,Haiti,167703920,212009281,HTI,10373235,16.166983588051366,4,false,false,false,true,4,false,false,false,true
+Haiti,2015,5000,Lower middle income,Haiti,189886295,237591418,HTI,10523242,18.04446718986411,4,false,false,false,true,4,false,false,false,true
+Haiti,2016,5200,Lower middle income,Haiti,227238020,282071823,HTI,10671457,21.29400137207131,4,false,false,false,true,4,false,false,false,true
+Haiti,2017,4200,Lower middle income,Haiti,243277320,296968602,HTI,10817754,22.488708839191574,4,false,false,false,true,4,false,false,false,true
+Haiti,2018,2900,Lower middle income,Haiti,184096979,219846614,HTI,10962362,16.793550422801218,4,false,false,false,true,4,false,false,false,true
+Haiti,2019,2400,Lower middle income,Haiti,147207198,172601894,HTI,11105163,13.255744017444858,4,false,false,false,true,4,false,false,false,true
+Haiti,2020,1800,Lower middle income,Haiti,126615490,146543592,HTI,11243848,11.260868165418103,4,false,false,false,true,4,false,false,false,true
+Haiti,2021,1400,Lower middle income,Haiti,123306814,137965729,HTI,11374586,10.84055402104305,4,false,false,false,true,4,false,false,false,true
+Kenya,2001,130000,Lower middle income,Kenya,31707513,52044316,KEN,31619170,1.002793969607678,3,false,false,true,false,2,false,true,false,false
+Kenya,2002,140000,Lower middle income,Kenya,43594467,70447138,KEN,32629808,1.3360319803291518,2,false,true,false,false,2,false,true,false,false
+Kenya,2003,140000,Lower middle income,Kenya,57877338,91766281,KEN,33652223,1.7198667083598014,3,false,false,true,false,3,false,false,true,false
+Kenya,2004,130000,Lower middle income,Kenya,56807189,87922587,KEN,34713455,1.6364602428654826,2,false,true,false,false,3,false,false,true,false
+Kenya,2005,120000,Lower middle income,Kenya,52428990,78749936,KEN,35796484,1.4646407730993916,2,false,true,false,false,2,false,true,false,false
+Kenya,2006,110000,Lower middle income,Kenya,50137799,72939104,KEN,36904008,1.3586003720788267,2,false,true,false,false,2,false,true,false,false
+Kenya,2007,95000,Lower middle income,Kenya,44122906,62469062,KEN,38036349,1.1600194855715515,2,false,true,false,false,2,false,true,false,false
+Kenya,2008,81000,Lower middle income,Kenya,53025143,73545962,KEN,39206351,1.3524630996646436,2,false,true,false,false,2,false,true,false,false
+Kenya,2009,68000,Lower middle income,Kenya,72482755,99515999,KEN,40408891,1.7937328445861085,3,false,false,true,false,3,false,false,true,false
+Kenya,2010,58000,Lower middle income,Kenya,76039813,103503352,KEN,41598567,1.8279430875587614,3,false,false,true,false,3,false,false,true,false
+Kenya,2011,51000,Lower middle income,Kenya,110841316,147905537,KEN,42758461,2.592266265149253,3,false,false,true,false,3,false,false,true,false
+Kenya,2012,46000,Lower middle income,Kenya,169420907,222044325,KEN,43888303,3.860274729692784,3,false,false,true,false,3,false,false,true,false
+Kenya,2013,43000,Lower middle income,Kenya,160631730,206773325,KEN,44986791,3.5706421024784807,3,false,false,true,false,3,false,false,true,false
+Kenya,2014,41000,Lower middle income,Kenya,129502831,163715908,KEN,46051440,2.812134235107523,3,false,false,true,false,3,false,false,true,false
+Kenya,2015,36000,Lower middle income,Kenya,152845977,191245453,KEN,47088526,3.245928254369228,3,false,false,true,false,3,false,false,true,false
+Kenya,2016,31000,Lower middle income,Kenya,152154247,188869926,KEN,48139687,3.1606820999895575,3,false,false,true,false,3,false,false,true,false
+Kenya,2017,28000,Lower middle income,Kenya,168299604,205443323,KEN,49197766,3.4208789886922912,3,false,false,true,false,3,false,false,true,false
+Kenya,2018,25000,Lower middle income,Kenya,205707557,245653715,KEN,50207107,4.097180046641604,3,false,false,true,false,4,false,false,false,true
+Kenya,2019,24000,Lower middle income,Kenya,165853462,194464796,KEN,51202827,3.2391465807151625,3,false,false,true,false,3,false,false,true,false
+Kenya,2020,25000,Lower middle income,Kenya,178843153,206991392,KEN,52217334,3.4249767136713642,3,false,false,true,false,3,false,false,true,false
+Kenya,2021,25000,Lower middle income,Kenya,169980478,190188039,KEN,53219166,3.1939710968037343,3,false,false,true,false,3,false,false,true,false
+Kyrgyzstan,2001,100,Lower middle income,Kyrgyzstan,27315683,44835631,KGZ,4945072,5.523819066739574,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2002,100,Lower middle income,Kyrgyzstan,31153996,50343765,KGZ,4990704,6.24240507952385,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2003,100,Lower middle income,Kyrgyzstan,33604645,53281191,KGZ,5043308,6.663214897840861,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2004,100,Lower middle income,Kyrgyzstan,33726249,52199350,KGZ,5104712,6.606885755748806,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2005,100,Lower middle income,Kyrgyzstan,31715967,47638346,KGZ,5162639,6.143363307021855,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2006,100,Lower middle income,Kyrgyzstan,40935462,59551798,KGZ,5218373,7.844487544297811,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2007,100,Lower middle income,Kyrgyzstan,22846633,32346174,KGZ,5268384,4.336554245096789,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2008,100,Lower middle income,Kyrgyzstan,32582629,45192131,KGZ,5318729,6.126017888860289,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2009,200,Lower middle income,Kyrgyzstan,30921122,42453467,KGZ,5389643,5.737137320598043,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2010,200,Lower middle income,Kyrgyzstan,24877915,33863123,KGZ,5467059,4.550511527312948,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2011,200,Lower middle income,Kyrgyzstan,57522897,76757988,KGZ,5546586,10.370865429653485,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2012,200,Lower middle income,Kyrgyzstan,38323988,50227710,KGZ,5652076,6.780515336311826,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2013,200,Lower middle income,Kyrgyzstan,50950521,65586100,KGZ,5777150,8.81931765663,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2014,200,Lower middle income,Kyrgyzstan,43115164,54505663,KGZ,5905847,7.300420075223757,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2015,200,Lower middle income,Kyrgyzstan,36115535,45188836,KGZ,6040035,5.979358563319583,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2016,200,Lower middle income,Kyrgyzstan,33002721,40966463,KGZ,6175337,5.344278538968805,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2017,500,Lower middle income,Kyrgyzstan,36654286,44743875,KGZ,6306695,5.8119642697165474,4,false,false,false,true,4,false,false,false,true
+Kyrgyzstan,2018,500,Lower middle income,Kyrgyzstan,34785676,41540679,KGZ,6444078,5.398084256584107,3,false,false,true,false,4,false,false,false,true
+Kyrgyzstan,2019,500,Lower middle income,Kyrgyzstan,29143584,34171152,KGZ,6590211,4.422253551517546,3,false,false,true,false,4,false,false,false,true
+Kyrgyzstan,2020,500,Lower middle income,Kyrgyzstan,33914142,39251933,KGZ,6726595,5.041799305592205,3,false,false,true,false,4,false,false,false,true
+Kyrgyzstan,2021,500,Lower middle income,Kyrgyzstan,33110034,37046207,KGZ,6851224,4.832718066144094,3,false,false,true,false,4,false,false,false,true
+Cambodia,2001,3900,Lower middle income,Cambodia,28268451,46399485,KHM,12658484,2.23316243872489,3,false,false,true,false,3,false,false,true,false
+Cambodia,2002,4400,Lower middle income,Cambodia,25089895,40544396,KHM,12855241,1.9517249812741744,3,false,false,true,false,3,false,false,true,false
+Cambodia,2003,4700,Lower middle income,Cambodia,41529276,65845945,KHM,13050968,3.182083964959534,3,false,false,true,false,3,false,false,true,false
+Cambodia,2004,4500,Lower middle income,Cambodia,38337681,59336625,KHM,13244731,2.894560938987738,3,false,false,true,false,3,false,false,true,false
+Cambodia,2005,4100,Lower middle income,Cambodia,51017663,76630077,KHM,13439202,3.7961824667863464,3,false,false,true,false,3,false,false,true,false
+Cambodia,2006,3400,Lower middle income,Cambodia,62319451,90660650,KHM,13639028,4.569200312514939,4,false,false,false,true,4,false,false,false,true
+Cambodia,2007,2700,Lower middle income,Cambodia,60672759,85900279,KHM,13841770,4.383309287757274,4,false,false,false,true,4,false,false,false,true
+Cambodia,2008,2100,Lower middle income,Cambodia,57309483,79488347,KHM,14053479,4.077956995559605,4,false,false,false,true,4,false,false,false,true
+Cambodia,2009,1700,Lower middle income,Cambodia,44459058,61040568,KHM,14276810,3.1140750629867595,4,false,false,false,true,3,false,false,true,false
+Cambodia,2010,1400,Lower middle income,Cambodia,39986492,54428508,KHM,14500726,2.757551035720556,3,false,false,true,false,3,false,false,true,false
+Cambodia,2011,1300,Lower middle income,Cambodia,30831298,41140964,KHM,14722584,2.094149912814218,3,false,false,true,false,3,false,false,true,false
+Cambodia,2012,1400,Lower middle income,Cambodia,38428433,50364596,KHM,14945085,2.571309095933546,3,false,false,true,false,3,false,false,true,false
+Cambodia,2013,1600,Lower middle income,Cambodia,39757729,51178151,KHM,15170208,2.6207767882945308,3,false,false,true,false,3,false,false,true,false
+Cambodia,2014,1700,Lower middle income,Cambodia,38109922,48178089,KHM,15396772,2.4751890850887444,3,false,false,true,false,3,false,false,true,false
+Cambodia,2015,1800,Lower middle income,Cambodia,40593981,50792384,KHM,15623251,2.598305627938769,3,false,false,true,false,3,false,false,true,false
+Cambodia,2016,1700,Lower middle income,Cambodia,33339842,41384929,KHM,15852803,2.103088141573449,3,false,false,true,false,3,false,false,true,false
+Cambodia,2017,1600,Lower middle income,Cambodia,37990191,46374620,KHM,16073372,2.363548295902067,3,false,false,true,false,3,false,false,true,false
+Cambodia,2018,1500,Lower middle income,Cambodia,39589315,47277088,KHM,16274522,2.4325946408748593,2,false,true,false,false,3,false,false,true,false
+Cambodia,2019,1400,Lower middle income,Cambodia,39416986,46216764,KHM,16481304,2.391618163223007,3,false,false,true,false,3,false,false,true,false
+Cambodia,2020,1300,Lower middle income,Cambodia,53185188,61556026,KHM,16725474,3.179891224607446,3,false,false,true,false,3,false,false,true,false
+Cambodia,2021,1200,Lower middle income,Cambodia,61047537,68304949,KHM,16974305,3.5964675431483055,3,false,false,true,false,3,false,false,true,false
+Lao People's Democratic Republic,2001,100,Lower middle income,Laos,718132,1178733,LAO,5521482,0.13006145813750727,2,false,true,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2002,200,Lower middle income,Laos,1262124,2039549,LAO,5610889,0.22494189423458563,2,false,true,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2003,200,Lower middle income,Laos,2304680,3654141,LAO,5697945,0.40447564867684754,2,false,true,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2004,200,Lower middle income,Laos,2495031,3861652,LAO,5781626,0.4315448629849112,2,false,true,false,false,2,false,true,false,false
+Lao People's Democratic Republic,2005,200,Lower middle income,Laos,1869654,2808277,LAO,5869523,0.3185359355436549,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2006,200,Lower middle income,Laos,1101754,1602802,LAO,5963200,0.18475885430641267,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2007,500,Lower middle income,Laos,574689,813644,LAO,6056236,0.09489210790332477,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2008,500,Lower middle income,Laos,1432860,1987374,LAO,6148969,0.23302443059966638,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2009,500,Lower middle income,Laos,1166894,1602104,LAO,6241642,0.18695304857279543,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2010,500,Lower middle income,Laos,1710092,2327728,LAO,6334194,0.2699778377485754,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2011,500,Lower middle income,Laos,1394614,1860958,LAO,6426590,0.21700684188659927,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2012,500,Lower middle income,Laos,1838484,2409530,LAO,6518978,0.28202027986595446,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2013,500,Lower middle income,Laos,1910350,2459095,LAO,6611385,0.28894853347672234,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2014,500,Lower middle income,Laos,1417817,1792388,LAO,6703172,0.2115143397782423,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2015,500,Lower middle income,Laos,2973176,3720127,LAO,6801645,0.4371260187792806,1,true,false,false,false,2,false,true,false,false
+Lao People's Democratic Republic,2016,500,Lower middle income,Laos,3456611,4290713,LAO,6908802,0.5003198817971625,2,false,true,false,false,2,false,true,false,false
+Lao People's Democratic Republic,2017,500,Lower middle income,Laos,2304932,2813628,LAO,7018147,0.328424582728176,1,true,false,false,false,1,true,false,false,false
+Lao People's Democratic Republic,2018,500,Lower middle income,Laos,4285252,5117405,LAO,7128045,0.6011819510118132,1,true,false,false,false,2,false,true,false,false
+Lao People's Democratic Republic,2019,500,Lower middle income,Laos,10886352,12764352,LAO,7237636,1.50413090683201,2,false,true,false,false,2,false,true,false,false
+Lao People's Democratic Republic,2020,500,Lower middle income,Laos,15411712,17837383,LAO,7346533,2.0978211082697102,3,false,false,true,false,3,false,false,true,false
+Lao People's Democratic Republic,2021,500,Lower middle income,Laos,20346425,22765233,LAO,7453194,2.729893385305682,3,false,false,true,false,3,false,false,true,false
+Liberia,2001,4100,Low income,Liberia,8439079,13851805,LBR,3015338,2.7987174240499737,4,false,false,false,true,3,false,false,true,false
+Liberia,2002,4200,Low income,Liberia,6112531,9877634,LBR,3094782,1.9751087475628333,3,false,false,true,false,3,false,false,true,false
+Liberia,2003,4300,Low income,Liberia,9898495,15694367,LBR,3119532,3.17307051185883,3,false,false,true,false,3,false,false,true,false
+Liberia,2004,4200,Low income,Liberia,26624334,41207452,LBR,3156892,8.433717086298802,4,false,false,false,true,4,false,false,false,true
+Liberia,2005,4200,Low income,Liberia,55433519,83262805,LBR,3301015,16.792870980592333,4,false,false,false,true,4,false,false,false,true
+Liberia,2006,4100,Low income,Liberia,58543591,85167629,LBR,3490787,16.77088604947824,4,false,false,false,true,4,false,false,false,true
+Liberia,2007,4000,Low income,Liberia,72977140,103320807,LBR,3669050,19.889927910494542,4,false,false,false,true,4,false,false,false,true
+Liberia,2008,3900,Low income,Liberia,84850448,117687695,LBR,3821003,22.206328547766123,4,false,false,false,true,4,false,false,false,true
+Liberia,2009,3700,Low income,Liberia,76266757,104711274,LBR,3943028,19.34217991858034,4,false,false,false,true,4,false,false,false,true
+Liberia,2010,3400,Low income,Liberia,82668255,112525785,LBR,4058890,20.367207537035988,4,false,false,false,true,4,false,false,false,true
+Liberia,2011,3100,Low income,Liberia,78448815,104681333,LBR,4221178,18.584578759768007,4,false,false,false,true,4,false,false,false,true
+Liberia,2012,3200,Low income,Liberia,91976166,120544664,LBR,4373043,21.0325318090858,4,false,false,false,true,4,false,false,false,true
+Liberia,2013,3100,Low income,Liberia,101906087,131178716,LBR,4470239,22.79656344996319,4,false,false,false,true,4,false,false,false,true
+Liberia,2014,3000,Low income,Liberia,125919559,159185996,LBR,4564293,27.587965759428677,4,false,false,false,true,4,false,false,false,true
+Liberia,2015,2900,Low income,Liberia,417534122,522431217,LBR,4659431,89.61053871170107,4,false,false,false,true,4,false,false,false,true
+Liberia,2016,2800,Low income,Liberia,288891506,358602651,LBR,4755608,60.74754395231903,4,false,false,false,true,4,false,false,false,true
+Liberia,2017,2400,Low income,Liberia,163538958,199631970,LBR,4848925,33.72684832205076,4,false,false,false,true,4,false,false,false,true
+Liberia,2018,2000,Low income,Liberia,134067568,160102006,LBR,4944726,27.11324510195307,4,false,false,false,true,4,false,false,false,true
+Liberia,2019,1700,Low income,Liberia,101201994,118660338,LBR,5043721,20.06494689139229,4,false,false,false,true,4,false,false,false,true
+Liberia,2020,1600,Low income,Liberia,86850011,100519388,LBR,5149463,16.865838437910906,4,false,false,false,true,4,false,false,false,true
+Liberia,2021,1300,Low income,Liberia,67582998,75617371,LBR,5259323,12.850132612125172,4,false,false,false,true,4,false,false,false,true
+Sri Lanka,2001,200,Lower middle income,Sri Lanka,6309882,10356966,LKA,19600362,0.3219268093109709,2,false,true,false,false,1,true,false,false,false
+Sri Lanka,2002,200,Lower middle income,Sri Lanka,5465353,8831822,LKA,19805752,0.2759477650734999,2,false,true,false,false,1,true,false,false,false
+Sri Lanka,2003,200,Lower middle income,Sri Lanka,9296708,14740214,LKA,19951521,0.46596487556011396,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2004,500,Lower middle income,Sri Lanka,12955436,20051602,LKA,20087605,0.6449467719023746,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2005,500,Lower middle income,Sri Lanka,31153530,46793543,LKA,20216524,1.540993397282342,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2006,500,Lower middle income,Sri Lanka,44257193,64384172,LKA,20352411,2.1745430062315467,3,false,false,true,false,3,false,false,true,false
+Sri Lanka,2007,500,Lower middle income,Sri Lanka,50707704,71791816,LKA,20492545,2.4744463901384623,3,false,false,true,false,3,false,false,true,false
+Sri Lanka,2008,500,Lower middle income,Sri Lanka,57401650,79616147,LKA,20629378,2.782519666855685,3,false,false,true,false,3,false,false,true,false
+Sri Lanka,2009,500,Lower middle income,Sri Lanka,32066613,44026218,LKA,20756435,1.5448998346777758,3,false,false,true,false,2,false,true,false,false
+Sri Lanka,2010,500,Lower middle income,Sri Lanka,25126291,34201226,LKA,20879089,1.2034189326938547,3,false,false,true,false,2,false,true,false,false
+Sri Lanka,2011,500,Lower middle income,Sri Lanka,39709266,52987649,LKA,21009048,1.8901030641654968,3,false,false,true,false,3,false,false,true,false
+Sri Lanka,2012,500,Lower middle income,Sri Lanka,34849245,45673694,LKA,21169458,1.6462039320987811,3,false,false,true,false,3,false,false,true,false
+Sri Lanka,2013,500,Lower middle income,Sri Lanka,30436677,39179652,LKA,20585000,1.478585231965023,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2014,500,Lower middle income,Sri Lanka,32595534,41206864,LKA,20778000,1.568752237943979,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2015,500,Lower middle income,Sri Lanka,26764695,33488778,LKA,20970000,1.276332618025751,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2016,500,Lower middle income,Sri Lanka,22516813,27950242,LKA,21209000,1.061663114715451,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2017,500,Lower middle income,Sri Lanka,24423306,29813519,LKA,21444000,1.1389342473419137,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2018,200,Lower middle income,Sri Lanka,21854957,26098953,LKA,21670000,1.0085351638209505,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2019,200,Lower middle income,Sri Lanka,28129408,32981987,LKA,21803000,1.2901622712470762,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2020,200,Lower middle income,Sri Lanka,29438879,34072280,LKA,21919000,1.343075824627036,2,false,true,false,false,2,false,true,false,false
+Sri Lanka,2021,200,Lower middle income,Sri Lanka,46730033,52285378,LKA,22156000,2.109136712402961,2,false,true,false,false,3,false,false,true,false
+Lesotho,2001,15000,Lower middle income,Lesotho,98268,161294,LSO,2000853,0.0491130532827749,1,true,false,false,false,1,true,false,false,false
+Lesotho,2002,16000,Lower middle income,Lesotho,145929,235816,LSO,1994679,0.07315913989168182,1,true,false,false,false,1,true,false,false,false
+Lesotho,2003,18000,Lower middle income,Lesotho,159618,253079,LSO,1985059,0.08040970066884662,1,true,false,false,false,1,true,false,false,false
+Lesotho,2004,19000,Lower middle income,Lesotho,403435,624410,LSO,1971129,0.2046720432807797,2,false,true,false,false,1,true,false,false,false
+Lesotho,2005,18000,Lower middle income,Lesotho,269640,405007,LSO,1953076,0.13805914362779534,1,true,false,false,false,1,true,false,false,false
+Lesotho,2006,17000,Lower middle income,Lesotho,139792,203368,LSO,1945063,0.07187016564502025,1,true,false,false,false,1,true,false,false,false
+Lesotho,2007,14000,Lower middle income,Lesotho,52861,74838,LSO,1953268,0.027062850566332935,1,true,false,false,false,1,true,false,false,false
+Lesotho,2008,11000,Lower middle income,Lesotho,1924659,2669503,LSO,1966541,0.9787027069356805,2,false,true,false,false,2,false,true,false,false
+Lesotho,2009,9400,Lower middle income,Lesotho,1963967,2696449,LSO,1980883,0.9914603739847331,2,false,true,false,false,2,false,true,false,false
+Lesotho,2010,8200,Lower middle income,Lesotho,1349360,1836713,LSO,1996251,0.6759470627691608,2,false,true,false,false,2,false,true,false,false
+Lesotho,2011,7600,Lower middle income,Lesotho,1231729,1643607,LSO,2014009,0.6115806831051896,2,false,true,false,false,2,false,true,false,false
+Lesotho,2012,7700,Lower middle income,Lesotho,1840286,2411896,LSO,2034354,0.9046046066712087,2,false,true,false,false,2,false,true,false,false
+Lesotho,2013,7800,Lower middle income,Lesotho,2508908,3229596,LSO,2056504,1.2199869292741468,2,false,true,false,false,2,false,true,false,false
+Lesotho,2014,7800,Lower middle income,Lesotho,2690340,3401098,LSO,2080089,1.293377350680668,2,false,true,false,false,2,false,true,false,false
+Lesotho,2015,7600,Lower middle income,Lesotho,728196,911140,LSO,2104611,0.3460002822374301,1,true,false,false,false,1,true,false,false,false
+Lesotho,2016,7000,Lower middle income,Lesotho,116069,144076,LSO,2130422,0.0544816942371042,1,true,false,false,false,1,true,false,false,false
+Lesotho,2017,6300,Lower middle income,Lesotho,2444827,2984398,LSO,2157110,1.1333807733495278,2,false,true,false,false,2,false,true,false,false
+Lesotho,2018,5600,Lower middle income,Lesotho,2815686,3362462,LSO,2183603,1.2894679115205465,2,false,true,false,false,2,false,true,false,false
+Lesotho,2019,5400,Lower middle income,Lesotho,606366,710970,LSO,2209405,0.27444764540679506,1,true,false,false,false,1,true,false,false,false
+Lesotho,2020,5000,Lower middle income,Lesotho,38935,45064,LSO,2235727,0.01741491693753307,1,true,false,false,false,1,true,false,false,false
+Lesotho,2021,4600,Lower middle income,Lesotho,2464624,2757624,LSO,2261542,1.0897980227649984,2,false,true,false,false,2,false,true,false,false
+Morocco,2001,700,Lower middle income,Morocco,14855540,24383694,MAR,28814643,0.51555523349708,2,false,true,false,false,2,false,true,false,false
+Morocco,2002,780,Lower middle income,Morocco,17975027,29047016,MAR,29198142,0.6156222885689097,2,false,true,false,false,2,false,true,false,false
+Morocco,2003,780,Lower middle income,Morocco,15731718,24943120,MAR,29571415,0.5319907079184408,2,false,true,false,false,2,false,true,false,false
+Morocco,2004,740,Lower middle income,Morocco,18089135,27997210,MAR,29953018,0.6039169408571784,2,false,true,false,false,2,false,true,false,false
+Morocco,2005,780,Lower middle income,Morocco,13939346,20937313,MAR,30358144,0.4591633138046911,2,false,true,false,false,2,false,true,false,false
+Morocco,2006,840,Lower middle income,Morocco,20412399,29695412,MAR,30771178,0.6633609866999567,2,false,true,false,false,2,false,true,false,false
+Morocco,2007,890,Lower middle income,Morocco,29742328,42109111,MAR,31186468,0.9536933775251497,2,false,true,false,false,2,false,true,false,false
+Morocco,2008,900,Lower middle income,Morocco,27471409,38102883,MAR,31606767,0.86916225882894,2,false,true,false,false,2,false,true,false,false
+Morocco,2009,900,Lower middle income,Morocco,26062563,35782889,MAR,32030778,0.8136724933749658,2,false,true,false,false,2,false,true,false,false
+Morocco,2010,920,Lower middle income,Morocco,16127500,21952323,MAR,32467016,0.4967349016614277,2,false,true,false,false,2,false,true,false,false
+Morocco,2011,930,Lower middle income,Morocco,21825315,29123484,MAR,32912588,0.6631297119509411,2,false,true,false,false,2,false,true,false,false
+Morocco,2012,870,Lower middle income,Morocco,23999943,31454506,MAR,33355241,0.7195253963237741,2,false,true,false,false,2,false,true,false,false
+Morocco,2013,800,Lower middle income,Morocco,27729202,35694444,MAR,33787571,0.8206923782712879,2,false,true,false,false,2,false,true,false,false
+Morocco,2014,750,Lower middle income,Morocco,17952900,22695836,MAR,34204780,0.5248652381333837,2,false,true,false,false,2,false,true,false,false
+Morocco,2015,750,Lower middle income,Morocco,17902407,22400029,MAR,34607588,0.5172971603799722,1,true,false,false,false,2,false,true,false,false
+Morocco,2016,750,Lower middle income,Morocco,31019547,38504753,MAR,35023457,0.8856791892359455,2,false,true,false,false,2,false,true,false,false
+Morocco,2017,760,Lower middle income,Morocco,33998954,41502516,MAR,35446392,0.9591654349475117,2,false,true,false,false,2,false,true,false,false
+Morocco,2018,740,Lower middle income,Morocco,31930681,38131270,MAR,35839760,0.8909289850155246,1,true,false,false,false,2,false,true,false,false
+Morocco,2019,720,Lower middle income,Morocco,32995262,38687252,MAR,36210898,0.9111970103585942,2,false,true,false,false,2,false,true,false,false
+Morocco,2020,700,Lower middle income,Morocco,28167863,32601222,MAR,36584208,0.7699459559162795,2,false,true,false,false,2,false,true,false,false
+Morocco,2021,610,Lower middle income,Morocco,25013581,27987223,MAR,36954442,0.676876165522943,1,true,false,false,false,2,false,true,false,false
+Madagascar,2001,500,Low income,Madagascar,27600066,45302404,MDG,17032939,1.6203936384672075,3,false,false,true,false,3,false,false,true,false
+Madagascar,2002,500,Low income,Madagascar,31649771,51144936,MDG,17549913,1.8034146949902259,3,false,false,true,false,3,false,false,true,false
+Madagascar,2003,500,Low income,Madagascar,31302815,49631572,MDG,18071854,1.7321308040669208,3,false,false,true,false,3,false,false,true,false
+Madagascar,2004,500,Low income,Madagascar,23078049,35718743,MDG,18606608,1.2403146774522256,2,false,true,false,false,2,false,true,false,false
+Madagascar,2005,570,Low income,Madagascar,21182744,31817130,MDG,19159707,1.105588096936973,2,false,true,false,false,2,false,true,false,false
+Madagascar,2006,690,Low income,Madagascar,24944217,36288169,MDG,19730909,1.264220366127075,2,false,true,false,false,2,false,true,false,false
+Madagascar,2007,820,Low income,Madagascar,26957423,38166230,MDG,20318583,1.3267373517139458,2,false,true,false,false,2,false,true,false,false
+Madagascar,2008,980,Low income,Madagascar,29425565,40813286,MDG,20923840,1.406317626210103,3,false,false,true,false,2,false,true,false,false
+Madagascar,2009,1200,Low income,Madagascar,19012801,26103820,MDG,21547280,0.8823759193735822,2,false,true,false,false,2,false,true,false,false
+Madagascar,2010,1300,Low income,Madagascar,10070889,13708205,MDG,22183340,0.4539843414021513,2,false,true,false,false,2,false,true,false,false
+Madagascar,2011,1500,Low income,Madagascar,10825867,14445926,MDG,22822300,0.47435477581137747,2,false,true,false,false,2,false,true,false,false
+Madagascar,2012,1700,Low income,Madagascar,8881213,11639789,MDG,23462438,0.3785289917441657,1,true,false,false,false,1,true,false,false,false
+Madagascar,2013,1900,Low income,Madagascar,4765288,6134116,MDG,24109290,0.19765360157847867,1,true,false,false,false,1,true,false,false,false
+Madagascar,2014,2100,Low income,Madagascar,6121717,7739003,MDG,24764348,0.2471987956234503,1,true,false,false,false,1,true,false,false,false
+Madagascar,2015,2300,Low income,Madagascar,5597867,7004218,MDG,25426702,0.22015702233030457,1,true,false,false,false,1,true,false,false,false
+Madagascar,2016,2500,Low income,Madagascar,12422633,15420294,MDG,26099952,0.47596382552734195,1,true,false,false,false,2,false,true,false,false
+Madagascar,2017,2700,Low income,Madagascar,17059528,20824548,MDG,26788375,0.6368257873051277,1,true,false,false,false,2,false,true,false,false
+Madagascar,2018,2800,Low income,Madagascar,20346549,24297614,MDG,27494926,0.7400110478566118,1,true,false,false,false,2,false,true,false,false
+Madagascar,2019,2900,Low income,Madagascar,30472505,35729319,MDG,28219554,1.0798365204496145,2,false,true,false,false,2,false,true,false,false
+Madagascar,2020,3000,Low income,Madagascar,27544363,31879591,MDG,28953556,0.9513291907909343,2,false,true,false,false,2,false,true,false,false
+Madagascar,2021,3100,Low income,Madagascar,33519254,37504066,MDG,29691083,1.1289333568600377,2,false,true,false,false,2,false,true,false,false
+Mali,2001,7900,Low income,Mali,27740621,45533111,MLI,11912158,2.3287653672827373,3,false,false,true,false,3,false,false,true,false
+Mali,2002,8200,Low income,Mali,50695038,81921419,MLI,12288050,4.125555966976046,4,false,false,false,true,4,false,false,false,true
+Mali,2003,8300,Low income,Mali,40219322,63768959,MLI,12684955,3.170631823289874,3,false,false,true,false,3,false,false,true,false
+Mali,2004,8100,Low income,Mali,45578287,70543191,MLI,13102409,3.4786188555097004,3,false,false,true,false,3,false,false,true,false
+Mali,2005,8100,Low income,Mali,55152962,82841417,MLI,13538647,4.07374252390213,3,false,false,true,false,3,false,false,true,false
+Mali,2006,7600,Low income,Mali,48025385,69866036,MLI,13990139,3.4328025618616085,3,false,false,true,false,3,false,false,true,false
+Mali,2007,6600,Low income,Mali,37442142,53010456,MLI,14457775,2.5897582442664935,3,false,false,true,false,3,false,false,true,false
+Mali,2008,6100,Low income,Mali,41655345,57776006,MLI,14940782,2.7880297697938436,3,false,false,true,false,3,false,false,true,false
+Mali,2009,5800,Low income,Mali,33429357,45897204,MLI,15435539,2.1657395313503467,3,false,false,true,false,3,false,false,true,false
+Mali,2010,5500,Low income,Mali,49334707,67153029,MLI,15945198,3.094016581042142,4,false,false,false,true,3,false,false,true,false
+Mali,2011,5200,Low income,Mali,50901988,67923108,MLI,16469049,3.090766686042406,4,false,false,false,true,3,false,false,true,false
+Mali,2012,5200,Low income,Mali,65105539,85327804,MLI,16957033,3.839441664116594,3,false,false,true,false,3,false,false,true,false
+Mali,2013,5600,Low income,Mali,65103712,83804814,MLI,17459615,3.7288171589121526,3,false,false,true,false,3,false,false,true,false
+Mali,2014,5800,Low income,Mali,85837956,108515304,MLI,18020267,4.763411996059769,4,false,false,false,true,4,false,false,false,true
+Mali,2015,5600,Low income,Mali,99510854,124510979,MLI,18593022,5.352053797386998,4,false,false,false,true,4,false,false,false,true
+Mali,2016,5400,Low income,Mali,95499776,118544440,MLI,19191289,4.976204360217805,3,false,false,true,false,4,false,false,false,true
+Mali,2017,5300,Low income,Mali,107150077,130798099,MLI,19813011,5.408066295425768,4,false,false,false,true,4,false,false,false,true
+Mali,2018,5100,Low income,Mali,118977352,142081462,MLI,20442030,5.820231748021111,4,false,false,false,true,4,false,false,false,true
+Mali,2019,5100,Low income,Mali,127094335,149019346,MLI,21068405,6.032461166376857,3,false,false,true,false,4,false,false,false,true
+Mali,2020,4900,Low income,Mali,108229112,125263370,MLI,21713836,4.984338649329396,3,false,false,true,false,4,false,false,false,true
+Mali,2021,4500,Low income,Mali,124920956,139771750,MLI,22388630,5.579660568779778,4,false,false,false,true,4,false,false,false,true
+Myanmar,2001,7800,Lower middle income,Burma (Myanmar),1575382,2585813,MMR,45771139,0.034418675925892955,1,true,false,false,false,1,true,false,false,false
+Myanmar,2002,8900,Lower middle income,Burma (Myanmar),4007104,6475339,MMR,46232653,0.08667259480004316,1,true,false,false,false,1,true,false,false,false
+Myanmar,2003,10000,Lower middle income,Burma (Myanmar),5047557,8003057,MMR,46667192,0.10816071813363015,1,true,false,false,false,1,true,false,false,false
+Myanmar,2004,11000,Lower middle income,Burma (Myanmar),4688363,7256355,MMR,47068772,0.09960665640480275,1,true,false,false,false,1,true,false,false,false
+Myanmar,2005,12000,Lower middle income,Burma (Myanmar),2653250,3985263,MMR,47438365,0.05593046893584971,1,true,false,false,false,1,true,false,false,false
+Myanmar,2006,12000,Lower middle income,Burma (Myanmar),10514724,15296538,MMR,47785135,0.22004173473612662,1,true,false,false,false,1,true,false,false,false
+Myanmar,2007,12000,Lower middle income,Burma (Myanmar),11547768,16349295,MMR,48125043,0.23995340637929405,2,false,true,false,false,1,true,false,false,false
+Myanmar,2008,12000,Lower middle income,Burma (Myanmar),17160631,23801823,MMR,48390793,0.35462595126308427,1,true,false,false,false,1,true,false,false,false
+Myanmar,2009,12000,Lower middle income,Burma (Myanmar),32797480,45029666,MMR,48660459,0.6740067947160137,2,false,true,false,false,2,false,true,false,false
+Myanmar,2010,12000,Lower middle income,Burma (Myanmar),22409208,30502804,MMR,49024382,0.4571033246273252,2,false,true,false,false,2,false,true,false,false
+Myanmar,2011,12000,Lower middle income,Burma (Myanmar),22272785,29720580,MMR,49419820,0.45068527161774363,2,false,true,false,false,2,false,true,false,false
+Myanmar,2012,11000,Lower middle income,Burma (Myanmar),23211540,30421223,MMR,49837446,0.46574497417062666,2,false,true,false,false,2,false,true,false,false
+Myanmar,2013,11000,Lower middle income,Burma (Myanmar),51339855,66087282,MMR,50262658,1.0214313576492513,2,false,true,false,false,2,false,true,false,false
+Myanmar,2014,10000,Lower middle income,Burma (Myanmar),57515820,72710815,MMR,50681634,1.1348454155996628,2,false,true,false,false,2,false,true,false,false
+Myanmar,2015,9400,Lower middle income,Burma (Myanmar),87087581,108966583,MMR,51089056,1.7046230214157803,2,false,true,false,false,3,false,false,true,false
+Myanmar,2016,8700,Lower middle income,Burma (Myanmar),111860072,138852527,MMR,51495696,2.172221771699134,3,false,false,true,false,3,false,false,true,false
+Myanmar,2017,8100,Lower middle income,Burma (Myanmar),107867662,131674028,MMR,51894938,2.0785777217808796,2,false,true,false,false,3,false,false,true,false
+Myanmar,2018,7700,Lower middle income,Burma (Myanmar),103317226,123380303,MMR,52272247,1.9765216138498887,2,false,true,false,false,3,false,false,true,false
+Myanmar,2019,7300,Lower middle income,Burma (Myanmar),97158289,113919051,MMR,52640713,1.8456871775274017,2,false,true,false,false,3,false,false,true,false
+Myanmar,2020,6800,Lower middle income,Burma (Myanmar),128697188,148952923,MMR,53016522,2.4274920938797155,3,false,false,true,false,3,false,false,true,false
+Myanmar,2021,6300,Lower middle income,Burma (Myanmar),130091332,145556813,MMR,53387102,2.436755829151393,2,false,true,false,false,3,false,false,true,false
+Mozambique,2001,58000,Low income,Mozambique,87927958,144323868,MOZ,18537729,4.743189308679613,4,false,false,false,true,4,false,false,false,true
+Mozambique,2002,65000,Low income,Mozambique,87830617,141931201,MOZ,18958338,4.632822613459049,4,false,false,false,true,4,false,false,false,true
+Mozambique,2003,71000,Low income,Mozambique,102971059,163263761,MOZ,19392475,5.309846164556097,4,false,false,false,true,4,false,false,false,true
+Mozambique,2004,77000,Low income,Mozambique,81282812,125804401,MOZ,19840313,4.096851294634313,4,false,false,false,true,4,false,false,false,true
+Mozambique,2005,82000,Low income,Mozambique,51601028,77506313,MOZ,20304569,2.5413505699135994,3,false,false,true,false,3,false,false,true,false
+Mozambique,2006,82000,Low income,Mozambique,40236530,58535019,MOZ,20787087,1.9356502428647169,3,false,false,true,false,3,false,false,true,false
+Mozambique,2007,77000,Low income,Mozambique,43733773,61918116,MOZ,21287635,2.054421404726265,3,false,false,true,false,3,false,false,true,false
+Mozambique,2008,73000,Low income,Mozambique,55959509,77615905,MOZ,21819036,2.5647104207536944,3,false,false,true,false,3,false,false,true,false
+Mozambique,2009,71000,Low income,Mozambique,36179697,49673341,MOZ,22391745,1.6157604956648086,3,false,false,true,false,3,false,false,true,false
+Mozambique,2010,73000,Low income,Mozambique,36969100,50321339,MOZ,22999235,1.607405637622295,3,false,false,true,false,2,false,true,false,false
+Mozambique,2011,72000,Low income,Mozambique,37239328,49691793,MOZ,23649039,1.574665592119832,3,false,false,true,false,2,false,true,false,false
+Mozambique,2012,74000,Low income,Mozambique,38191564,50054139,MOZ,24337846,1.569225312708446,2,false,true,false,false,2,false,true,false,false
+Mozambique,2013,72000,Low income,Mozambique,52401748,67454223,MOZ,25051611,2.091751624276778,3,false,false,true,false,3,false,false,true,false
+Mozambique,2014,63000,Low income,Mozambique,48344561,61116599,MOZ,25788475,1.8746576135269728,3,false,false,true,false,3,false,false,true,false
+Mozambique,2015,55000,Low income,Mozambique,49811218,62325274,MOZ,26547572,1.8763003260712505,2,false,true,false,false,3,false,false,true,false
+Mozambique,2016,51000,Low income,Mozambique,60327234,74884517,MOZ,27337105,2.206789416801816,3,false,false,true,false,3,false,false,true,false
+Mozambique,2017,49000,Low income,Mozambique,69861051,85279369,MOZ,28166393,2.4802980985176197,3,false,false,true,false,3,false,false,true,false
+Mozambique,2018,47000,Low income,Mozambique,83454505,99660445,MOZ,29018644,2.8758926502561595,3,false,false,true,false,3,false,false,true,false
+Mozambique,2019,49000,Low income,Mozambique,111236852,130426291,MOZ,29884380,3.7222405818691904,3,false,false,true,false,3,false,false,true,false
+Mozambique,2020,50000,Low income,Mozambique,158680472,183655302,MOZ,30783688,5.1546933557798535,3,false,false,true,false,4,false,false,false,true
+Mozambique,2021,50000,Low income,Mozambique,141369041,158175237,MOZ,31707800,4.458494156012085,3,false,false,true,false,4,false,false,false,true
+Mauritania,2001,660,Lower middle income,Mauritania,48267,79223,MRT,2678760,0.018018411503830132,1,true,false,false,false,1,true,false,false,false
+Mauritania,2002,710,Lower middle income,Mauritania,171179,276619,MRT,2738655,0.06250476967708601,1,true,false,false,false,1,true,false,false,false
+Mauritania,2003,760,Lower middle income,Mauritania,562270,891496,MRT,2802046,0.2006640861713191,2,false,true,false,false,1,true,false,false,false
+Mauritania,2004,800,Lower middle income,Mauritania,186027,287921,MRT,2868664,0.06484795709779884,1,true,false,false,false,1,true,false,false,false
+Mauritania,2005,790,Lower middle income,Mauritania,1570435,2358837,MRT,2939059,0.5343325874029748,2,false,true,false,false,2,false,true,false,false
+Mauritania,2006,750,Lower middle income,Mauritania,232540,338294,MRT,3013660,0.07716198907640544,1,true,false,false,false,1,true,false,false,false
+Mauritania,2007,700,Lower middle income,Mauritania,279559,395800,MRT,3093059,0.09038269234437493,1,true,false,false,false,1,true,false,false,false
+Mauritania,2008,670,Lower middle income,Mauritania,492420,682987,MRT,3183269,0.15469003719132754,1,true,false,false,false,1,true,false,false,false
+Mauritania,2009,640,Lower middle income,Mauritania,793698,1089718,MRT,3284448,0.2416533919855026,1,true,false,false,false,1,true,false,false,false
+Mauritania,2010,630,Lower middle income,Mauritania,1325302,1803966,MRT,3390965,0.3908332878693823,2,false,true,false,false,1,true,false,false,false
+Mauritania,2011,630,Lower middle income,Mauritania,2324947,3102388,MRT,3502811,0.663737495400123,2,false,true,false,false,2,false,true,false,false
+Mauritania,2012,630,Lower middle income,Mauritania,4984677,6532955,MRT,3619034,1.377350143712383,2,false,true,false,false,2,false,true,false,false
+Mauritania,2013,620,Lower middle income,Mauritania,11052560,14227422,MRT,3734318,2.9597265149888146,3,false,false,true,false,3,false,false,true,false
+Mauritania,2014,570,Lower middle income,Mauritania,4710105,5954450,MRT,3848514,1.2238762805591976,2,false,true,false,false,2,false,true,false,false
+Mauritania,2015,530,Lower middle income,Mauritania,10567267,13222082,MRT,3965959,2.66449224512911,3,false,false,true,false,3,false,false,true,false
+Mauritania,2016,500,Lower middle income,Mauritania,8902719,11050993,MRT,4086657,2.178484516806769,3,false,false,true,false,3,false,false,true,false
+Mauritania,2017,500,Lower middle income,Mauritania,3808969,4649616,MRT,4210600,0.9046143067496318,2,false,true,false,false,2,false,true,false,false
+Mauritania,2018,500,Lower middle income,Mauritania,6898489,8238101,MRT,4337685,1.5903619096361308,2,false,true,false,false,2,false,true,false,false
+Mauritania,2019,500,Lower middle income,Mauritania,10550355,12370400,MRT,4467708,2.3614692365749956,3,false,false,true,false,3,false,false,true,false
+Mauritania,2020,500,Lower middle income,Mauritania,10712003,12397968,MRT,4600131,2.32862998901553,3,false,false,true,false,3,false,false,true,false
+Mauritania,2021,500,Lower middle income,Mauritania,5434364,6080411,MRT,4734874,1.1477314919045365,2,false,true,false,false,2,false,true,false,false
+Malawi,2001,77000,Low income,Malawi,27383457,44946861,MWI,11593058,2.362056413415684,3,false,false,true,false,3,false,false,true,false
+Malawi,2002,79000,Low income,Malawi,47448379,76674922,MWI,11880440,3.9938233769119664,4,false,false,false,true,3,false,false,true,false
+Malawi,2003,80000,Low income,Malawi,38170148,60519928,MWI,12181574,3.1334331671752764,3,false,false,true,false,3,false,false,true,false
+Malawi,2004,79000,Low income,Malawi,52442057,81166500,MWI,12500737,4.195117215888951,4,false,false,false,true,4,false,false,false,true
+Malawi,2005,75000,Low income,Malawi,42106428,63245129,MWI,12840031,3.2793089050953226,3,false,false,true,false,3,false,false,true,false
+Malawi,2006,69000,Low income,Malawi,40974562,59608680,MWI,13198701,3.1044389898672606,3,false,false,true,false,3,false,false,true,false
+Malawi,2007,60000,Low income,Malawi,33999588,48136481,MWI,13576343,2.5043259440336767,3,false,false,true,false,3,false,false,true,false
+Malawi,2008,51000,Low income,Malawi,52832735,73279084,MWI,13976417,3.780134422148395,3,false,false,true,false,3,false,false,true,false
+Malawi,2009,43000,Low income,Malawi,30471355,41835972,MWI,14395788,2.1166854499385517,3,false,false,true,false,3,false,false,true,false
+Malawi,2010,38000,Low income,Malawi,25979270,35362274,MWI,14826463,1.7522230352579709,3,false,false,true,false,3,false,false,true,false
+Malawi,2011,34000,Low income,Malawi,32010562,42714579,MWI,15265022,2.0969876099752756,3,false,false,true,false,3,false,false,true,false
+Malawi,2012,29000,Low income,Malawi,40860024,53551459,MWI,15709577,2.600962712108671,3,false,false,true,false,3,false,false,true,false
+Malawi,2013,26000,Low income,Malawi,56078357,72186909,MWI,16161816,3.469805435230793,3,false,false,true,false,3,false,false,true,false
+Malawi,2014,24000,Low income,Malawi,51207860,64736377,MWI,16621538,3.0808135805483223,3,false,false,true,false,3,false,false,true,false
+Malawi,2015,22000,Low income,Malawi,69438156,86883100,MWI,17085587,4.064136397537878,3,false,false,true,false,3,false,false,true,false
+Malawi,2016,22000,Low income,Malawi,98796985,122637260,MWI,17557739,5.626976514458952,4,false,false,false,true,4,false,false,false,true
+Malawi,2017,20000,Low income,Malawi,137822521,168239946,MWI,18039715,7.639950021383376,4,false,false,false,true,4,false,false,false,true
+Malawi,2018,19000,Low income,Malawi,116712040,139376214,MWI,18528081,6.299197418232358,4,false,false,false,true,4,false,false,false,true
+Malawi,2019,17000,Low income,Malawi,97134768,113891479,MWI,19025752,5.105436463168447,3,false,false,true,false,4,false,false,false,true
+Malawi,2020,16000,Low income,Malawi,103423826,119701775,MWI,19533888,5.294584774930623,3,false,false,true,false,4,false,false,false,true
+Malawi,2021,16000,Low income,Malawi,85748719,95942681,MWI,20047258,4.27732904918967,3,false,false,true,false,4,false,false,false,true
+Niger,2001,3700,Low income,Niger,1108833,1820025,NER,11920647,0.0930178538128006,1,true,false,false,false,1,true,false,false,false
+Niger,2002,3900,Low income,Niger,213461,344948,NER,12349144,0.01728548958535102,1,true,false,false,false,1,true,false,false,false
+Niger,2003,4000,Low income,Niger,322182,510827,NER,12796984,0.025176400939471363,1,true,false,false,false,1,true,false,false,false
+Niger,2004,4100,Low income,Niger,140780,217891,NER,13265836,0.010612222252709894,1,true,false,false,false,1,true,false,false,false
+Niger,2005,4000,Low income,Niger,821582,1234041,NER,13756192,0.05972452260044059,1,true,false,false,false,1,true,false,false,false
+Niger,2006,3700,Low income,Niger,2771503,4031905,NER,14268581,0.19423816565922009,1,true,false,false,false,1,true,false,false,false
+Niger,2007,3500,Low income,Niger,3379614,4784848,NER,14803610,0.2282966114346433,2,false,true,false,false,1,true,false,false,false
+Niger,2008,3400,Low income,Niger,1624436,2253094,NER,15361915,0.10574436845927086,1,true,false,false,false,1,true,false,false,false
+Niger,2009,2800,Low income,Niger,2455253,3370971,NER,15943675,0.15399542451787307,1,true,false,false,false,1,true,false,false,false
+Niger,2010,2200,Low income,Niger,5594264,7614762,NER,16548835,0.3380457899302277,1,true,false,false,false,1,true,false,false,false
+Niger,2011,2000,Low income,Niger,42097899,56175026,NER,17176283,2.450931845964578,3,false,false,true,false,3,false,false,true,false
+Niger,2012,1800,Low income,Niger,31348883,41086089,NER,17836769,1.75754269172853,3,false,false,true,false,3,false,false,true,false
+Niger,2013,1800,Low income,Niger,53970949,69474142,NER,18519898,2.9142141603587666,3,false,false,true,false,3,false,false,true,false
+Niger,2014,1800,Low income,Niger,36956366,46719791,NER,19215909,1.9232171634451434,3,false,false,true,false,3,false,false,true,false
+Niger,2015,1900,Low income,Niger,47475000,59402148,NER,19939498,2.3809526197700666,3,false,false,true,false,3,false,false,true,false
+Niger,2016,1700,Low income,Niger,38882159,48264644,NER,20685753,1.8796588647268484,2,false,true,false,false,3,false,false,true,false
+Niger,2017,1500,Low income,Niger,43100854,52613195,NER,21435446,2.0107281182766155,2,false,true,false,false,3,false,false,true,false
+Niger,2018,1400,Low income,Niger,54513355,65099261,NER,22188069,2.456876936879906,3,false,false,true,false,3,false,false,true,false
+Niger,2019,1200,Low income,Niger,46717258,54776445,NER,22947757,2.0358093385771863,2,false,true,false,false,3,false,false,true,false
+Niger,2020,1200,Low income,Niger,83652478,96818598,NER,23717613,3.5270192662305435,3,false,false,true,false,3,false,false,true,false
+Niger,2021,1200,Low income,Niger,92654825,103669805,NER,24502140,3.7814992894498194,3,false,false,true,false,3,false,false,true,false
+Nigeria,2001,120000,Lower middle income,Nigeria,27636186,45361697,NGA,129862595,0.21281097917379518,2,false,true,false,false,1,true,false,false,false
+Nigeria,2002,130000,Lower middle income,Nigeria,42425018,68557351,NGA,133471989,0.3178570898497662,2,false,true,false,false,1,true,false,false,false
+Nigeria,2003,130000,Lower middle income,Nigeria,80716819,127978985,NGA,137202644,0.588303670007992,2,false,true,false,false,2,false,true,false,false
+Nigeria,2004,140000,Lower middle income,Nigeria,85979451,133073556,NGA,141057045,0.6095367374242102,2,false,true,false,false,2,false,true,false,false
+Nigeria,2005,130000,Lower middle income,Nigeria,56742076,85228313,NGA,145017253,0.3912781053713657,2,false,true,false,false,1,true,false,false,false
+Nigeria,2006,130000,Lower middle income,Nigeria,78534393,114249726,NGA,149077334,0.5268030417018325,2,false,true,false,false,2,false,true,false,false
+Nigeria,2007,120000,Lower middle income,Nigeria,65145927,92233387,NGA,153267261,0.4250478972153094,2,false,true,false,false,2,false,true,false,false
+Nigeria,2008,110000,Lower middle income,Nigeria,64084331,88885049,NGA,157595014,0.4066393306072488,2,false,true,false,false,2,false,true,false,false
+Nigeria,2009,100000,Lower middle income,Nigeria,53503045,73457597,NGA,162049464,0.3301648995272209,2,false,true,false,false,1,true,false,false,false
+Nigeria,2010,100000,Lower middle income,Nigeria,55831523,75996350,NGA,166642886,0.335036942411091,1,true,false,false,false,1,true,false,false,false
+Nigeria,2011,100000,Lower middle income,Nigeria,76410277,101961100,NGA,171379598,0.4458539866571516,1,true,false,false,false,2,false,true,false,false
+Nigeria,2012,97000,Lower middle income,Nigeria,64788010,84911666,NGA,176200625,0.3676945527293107,1,true,false,false,false,1,true,false,false,false
+Nigeria,2013,87000,Lower middle income,Nigeria,75784362,97553475,NGA,181049443,0.4185837898435291,1,true,false,false,false,2,false,true,false,false
+Nigeria,2014,80000,Lower middle income,Nigeria,74270284,93891609,NGA,185896915,0.39952402652835844,1,true,false,false,false,1,true,false,false,false
+Nigeria,2015,77000,Lower middle income,Nigeria,99417628,124394290,NGA,190671878,0.5214068746939179,1,true,false,false,false,2,false,true,false,false
+Nigeria,2016,74000,Lower middle income,Nigeria,122674745,152276858,NGA,195443700,0.627673058788797,2,false,true,false,false,2,false,true,false,false
+Nigeria,2017,71000,Lower middle income,Nigeria,235319819,287254887,NGA,200254579,1.1751033118698375,2,false,true,false,false,2,false,true,false,false
+Nigeria,2018,73000,Lower middle income,Nigeria,440468071,526002122,NGA,204938755,2.1492668431600457,2,false,true,false,false,3,false,false,true,false
+Nigeria,2019,72000,Lower middle income,Nigeria,377958388,443159915,NGA,209485641,1.8042209776086753,2,false,true,false,false,3,false,false,true,false
+Nigeria,2020,64000,Lower middle income,Nigeria,383074110,443366392,NGA,213996181,1.7900978802981535,2,false,true,false,false,3,false,false,true,false
+Nigeria,2021,57000,Lower middle income,Nigeria,412745191,461813060,NGA,218529286,1.88874085736957,2,false,true,false,false,3,false,false,true,false
+Nepal,2001,850,Lower middle income,Nepal,17350735,28479285,NPL,24946748,0.6955108938447608,3,false,false,true,false,2,false,true,false,false
+Nepal,2002,1100,Lower middle income,Nepal,18933815,30596371,NPL,25328981,0.7475158594023187,2,false,true,false,false,2,false,true,false,false
+Nepal,2003,1500,Lower middle income,Nepal,28631208,45395665,NPL,25688758,1.114542322365293,2,false,true,false,false,2,false,true,false,false
+Nepal,2004,1800,Lower middle income,Nepal,35312442,54654360,NPL,26016656,1.3573013380351417,2,false,true,false,false,2,false,true,false,false
+Nepal,2005,2100,Lower middle income,Nepal,43037782,64644049,NPL,26309458,1.635829289983853,3,false,false,true,false,3,false,false,true,false
+Nepal,2006,2300,Lower middle income,Nepal,55245187,80369205,NPL,26565425,2.0795898051696895,3,false,false,true,false,3,false,false,true,false
+Nepal,2007,2400,Lower middle income,Nepal,52786295,74734650,NPL,26788492,1.9704840048480519,3,false,false,true,false,3,false,false,true,false
+Nepal,2008,2400,Lower middle income,Nepal,55245627,76625747,NPL,26990037,2.046889635608873,3,false,false,true,false,3,false,false,true,false
+Nepal,2009,2300,Lower middle income,Nepal,49256580,67627392,NPL,27173035,1.8127007159855348,3,false,false,true,false,3,false,false,true,false
+Nepal,2010,2400,Lower middle income,Nepal,33962415,46228720,NPL,27341952,1.2421357114517646,3,false,false,true,false,2,false,true,false,false
+Nepal,2011,2300,Lower middle income,Nepal,34037035,45418702,NPL,27464494,1.239310471185087,2,false,true,false,false,2,false,true,false,false
+Nepal,2012,2300,Lower middle income,Nepal,37283644,48864235,NPL,27534915,1.354049721962098,2,false,true,false,false,2,false,true,false,false
+Nepal,2013,2200,Lower middle income,Nepal,41168478,52994151,NPL,27589996,1.4921523729108188,2,false,true,false,false,2,false,true,false,false
+Nepal,2014,2200,Lower middle income,Nepal,44710884,56522936,NPL,27672370,1.6157229756612823,3,false,false,true,false,3,false,false,true,false
+Nepal,2015,2000,Lower middle income,Nepal,67910109,84971175,NPL,27823629,2.440735139186912,3,false,false,true,false,3,false,false,true,false
+Nepal,2016,1900,Lower middle income,Nepal,107883045,133915835,NPL,27955462,3.859104349625844,3,false,false,true,false,3,false,false,true,false
+Nepal,2017,1800,Lower middle income,Nepal,114902643,140261664,NPL,28011258,4.102016517787241,3,false,false,true,false,4,false,false,false,true
+Nepal,2018,1600,Lower middle income,Nepal,102916740,122902042,NPL,28079689,3.6651666619242116,3,false,false,true,false,3,false,false,true,false
+Nepal,2019,1400,Lower middle income,Nepal,90179701,105736570,NPL,28414064,3.173769897892818,3,false,false,true,false,3,false,false,true,false
+Nepal,2020,1300,Lower middle income,Nepal,80296731,92934684,NPL,28966574,2.77204791288055,3,false,false,true,false,3,false,false,true,false
+Nepal,2021,1100,Lower middle income,Nepal,95624288,106992263,NPL,29475010,3.244249552417455,3,false,false,true,false,3,false,false,true,false
+Pakistan,2001,100,Lower middle income,Pakistan,3484972,5720190,PAK,159270907,0.021880782031334825,1,true,false,false,false,1,true,false,false,false
+Pakistan,2002,100,Lower middle income,Pakistan,602664491,973884757,PAK,163222549,3.692286970717508,4,false,false,false,true,3,false,false,true,false
+Pakistan,2003,100,Lower middle income,Pakistan,193964151,307536091,PAK,167110248,1.1606957282476178,2,false,true,false,false,2,false,true,false,false
+Pakistan,2004,100,Lower middle income,Pakistan,221604479,342985395,PAK,171286000,1.2937687785341476,2,false,true,false,false,2,false,true,false,false
+Pakistan,2005,500,Lower middle income,Pakistan,258502310,388278290,PAK,175453212,1.4733404253665074,2,false,true,false,false,2,false,true,false,false
+Pakistan,2006,500,Lower middle income,Pakistan,335044522,487413716,PAK,179682690,1.8646455148239376,3,false,false,true,false,3,false,false,true,false
+Pakistan,2007,730,Lower middle income,Pakistan,332640660,470951542,PAK,184493231,1.8029965554671217,3,false,false,true,false,3,false,false,true,false
+Pakistan,2008,1100,Lower middle income,Pakistan,149386828,207199730,PAK,189499113,0.7883246820263481,2,false,true,false,false,2,false,true,false,false
+Pakistan,2009,1600,Lower middle income,Pakistan,335979960,461287490,PAK,194376534,1.7285006224053774,3,false,false,true,false,3,false,false,true,false
+Pakistan,2010,2200,Lower middle income,Pakistan,848792809,1155353917,PAK,199239047,4.260173002132459,4,false,false,false,true,4,false,false,false,true
+Pakistan,2011,3000,Lower middle income,Pakistan,1047503999,1397778876,PAK,203746065,5.141223213317028,4,false,false,false,true,4,false,false,false,true
+Pakistan,2012,3900,Lower middle income,Pakistan,490328436,642628185,PAK,207667125,2.361126904414938,3,false,false,true,false,3,false,false,true,false
+Pakistan,2013,4700,Lower middle income,Pakistan,574639417,739705093,PAK,211073978,2.722455048438041,3,false,false,true,false,3,false,false,true,false
+Pakistan,2014,5700,Lower middle income,Pakistan,560624607,708734926,PAK,214264647,2.6165054051123984,3,false,false,true,false,3,false,false,true,false
+Pakistan,2015,6600,Lower middle income,Pakistan,660834460,826855899,PAK,217290883,3.041243382493871,3,false,false,true,false,3,false,false,true,false
+Pakistan,2016,7500,Lower middle income,Pakistan,651334302,808504974,PAK,220138869,2.9587428379129177,3,false,false,true,false,3,false,false,true,false
+Pakistan,2017,8300,Lower middle income,Pakistan,474417704,579121671,PAK,223273967,2.1248231953526404,2,false,true,false,false,3,false,false,true,false
+Pakistan,2018,9000,Lower middle income,Pakistan,417002571,497979903,PAK,226928892,1.8375913587944543,2,false,true,false,false,3,false,false,true,false
+Pakistan,2019,9700,Lower middle income,Pakistan,337797029,396070321,PAK,230800899,1.4635862791851604,2,false,true,false,false,2,false,true,false,false
+Pakistan,2020,11000,Lower middle income,Pakistan,268855099,311170392,PAK,235001746,1.1440557509730163,2,false,true,false,false,2,false,true,false,false
+Pakistan,2021,12000,Lower middle income,Pakistan,231079529,258550668,PAK,239477801,0.9649308956198408,1,true,false,false,false,2,false,true,false,false
+Philippines,2001,100,Lower middle income,Philippines,57089775,93706456,PHL,81401488,0.701335766736844,3,false,false,true,false,2,false,true,false,false
+Philippines,2002,100,Lower middle income,Philippines,38083555,61541692,PHL,83068889,0.45845749784856277,2,false,true,false,false,2,false,true,false,false
+Philippines,2003,100,Lower middle income,Philippines,63108519,100060486,PHL,84731835,0.7448029303271905,2,false,true,false,false,2,false,true,false,false
+Philippines,2004,200,Lower middle income,Philippines,71126529,110085155,PHL,86394504,0.8232760847842822,2,false,true,false,false,2,false,true,false,false
+Philippines,2005,200,Lower middle income,Philippines,86692019,130214036,PHL,88015962,0.984957921609719,2,false,true,false,false,2,false,true,false,false
+Philippines,2006,200,Lower middle income,Philippines,98119502,142741599,PHL,89508986,1.0961972242652822,2,false,true,false,false,2,false,true,false,false
+Philippines,2007,200,Lower middle income,Philippines,95048619,134569496,PHL,91075184,1.0436280754590626,2,false,true,false,false,2,false,true,false,false
+Philippines,2008,500,Lower middle income,Philippines,83231480,115442195,PHL,92699095,0.8978672337631776,2,false,true,false,false,2,false,true,false,false
+Philippines,2009,500,Lower middle income,Philippines,86491404,118749355,PHL,94384250,0.9163753910212774,2,false,true,false,false,2,false,true,false,false
+Philippines,2010,500,Lower middle income,Philippines,82980764,112951172,PHL,96337125,0.8613581109048043,2,false,true,false,false,2,false,true,false,false
+Philippines,2011,500,Lower middle income,Philippines,83553428,111492877,PHL,98248614,0.8504285668599865,2,false,true,false,false,2,false,true,false,false
+Philippines,2012,500,Lower middle income,Philippines,71364815,93531273,PHL,100175512,0.7123978063620977,2,false,true,false,false,2,false,true,false,false
+Philippines,2013,560,Lower middle income,Philippines,68532378,88218343,PHL,102076336,0.6713836006025922,2,false,true,false,false,2,false,true,false,false
+Philippines,2014,570,Lower middle income,Philippines,110492223,139682943,PHL,103767130,1.0648094729034137,2,false,true,false,false,2,false,true,false,false
+Philippines,2015,600,Lower middle income,Philippines,140993505,176415288,PHL,105312992,1.3388044753300714,2,false,true,false,false,2,false,true,false,false
+Philippines,2016,650,Lower middle income,Philippines,122227345,151721485,PHL,106735719,1.1451400350804777,2,false,true,false,false,2,false,true,false,false
+Philippines,2017,740,Lower middle income,Philippines,108230208,132116601,PHL,108119693,1.0010221542156987,2,false,true,false,false,2,false,true,false,false
+Philippines,2018,830,Lower middle income,Philippines,84109861,100443081,PHL,109465287,0.7683701683438696,1,true,false,false,false,2,false,true,false,false
+Philippines,2019,940,Lower middle income,Philippines,74586722,87453649,PHL,110804683,0.6731369106484425,1,true,false,false,false,2,false,true,false,false
+Philippines,2020,1100,Lower middle income,Philippines,86113259,99666671,PHL,112081264,0.7683109194771394,1,true,false,false,false,2,false,true,false,false
+Philippines,2021,1300,Lower middle income,Philippines,117854353,131865080,PHL,113100950,1.0420279670506747,2,false,true,false,false,2,false,true,false,false
+Papua New Guinea,2003,2200,Lower middle income,Papua New Guinea,173999,275881,PNG,6123997,0.028412652716844896,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2004,2500,Lower middle income,Papua New Guinea,117418,181732,PNG,6328041,0.018555189512836596,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2008,2300,Lower middle income,Papua New Guinea,1262753,1751441,PNG,7183002,0.175797389448033,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2009,2400,Lower middle income,Papua New Guinea,557969,766070,PNG,7406438,0.0753356741796799,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2012,2800,Lower middle income,Papua New Guinea,329704,432110,PNG,8081390,0.04079793203891905,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2013,2800,Lower middle income,Papua New Guinea,1364080,1755917,PNG,8302698,0.16429358264024538,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2014,2700,Lower middle income,Papua New Guinea,1488870,1882208,PNG,8523441,0.17467945164400153,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2015,2700,Lower middle income,Papua New Guinea,2739343,3427551,PNG,8743246,0.3133096106411738,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2016,2800,Lower middle income,Papua New Guinea,3052319,3788860,PNG,8961718,0.3405952965714833,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2017,3000,Lower middle income,Papua New Guinea,3547987,4331030,PNG,9178714,0.38654510860671765,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2018,3200,Lower middle income,Papua New Guinea,3865550,4616197,PNG,9394513,0.41146890743564885,1,true,false,false,false,2,false,true,false,false
+Papua New Guinea,2019,3300,Lower middle income,Papua New Guinea,2561433,3003304,PNG,9609010,0.2665657544325586,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2020,3400,Lower middle income,Papua New Guinea,1968278,2278064,PNG,9815746,0.20052250740799527,1,true,false,false,false,1,true,false,false,false
+Papua New Guinea,2021,3600,Lower middle income,Papua New Guinea,5475104,6125989,PNG,10012896,0.5468052399625443,1,true,false,false,false,2,false,true,false,false
+Rwanda,2001,18000,Low income,Rwanda,25251401,41447340,RWA,8287094,3.047075488705691,4,false,false,false,true,3,false,false,true,false
+Rwanda,2002,19000,Low income,Rwanda,27031955,43682699,RWA,8400180,3.218020923361166,3,false,false,true,false,3,false,false,true,false
+Rwanda,2003,19000,Low income,Rwanda,30253295,47967518,RWA,8586875,3.5232019797656307,4,false,false,false,true,3,false,false,true,false
+Rwanda,2004,19000,Low income,Rwanda,28022613,43371625,RWA,8816844,3.1783042775850405,3,false,false,true,false,3,false,false,true,false
+Rwanda,2005,16000,Low income,Rwanda,30707887,46124167,RWA,9054528,3.3914398409282076,3,false,false,true,false,3,false,false,true,false
+Rwanda,2006,13000,Low income,Rwanda,19860739,28892867,RWA,9299246,2.135736488743281,3,false,false,true,false,3,false,false,true,false
+Rwanda,2007,11000,Low income,Rwanda,19781773,28006985,RWA,9549933,2.0714043752977114,3,false,false,true,false,3,false,false,true,false
+Rwanda,2008,9600,Low income,Rwanda,32310964,44815344,RWA,9804269,3.29560153847268,3,false,false,true,false,3,false,false,true,false
+Rwanda,2009,8500,Low income,Rwanda,18275924,25092133,RWA,10060432,1.8166142368439049,3,false,false,true,false,3,false,false,true,false
+Rwanda,2010,7600,Low income,Rwanda,14548702,19803297,RWA,10317553,1.4100922961093585,3,false,false,true,false,2,false,true,false,false
+Rwanda,2011,6700,Low income,Rwanda,22783960,30402678,RWA,10573733,2.154769748772737,3,false,false,true,false,3,false,false,true,false
+Rwanda,2012,6000,Low income,Rwanda,32076373,42039508,RWA,10829901,2.9618343694923897,3,false,false,true,false,3,false,false,true,false
+Rwanda,2013,5400,Low income,Rwanda,48521423,62459259,RWA,11093340,4.373923723603531,4,false,false,false,true,4,false,false,false,true
+Rwanda,2014,4900,Low income,Rwanda,52039975,65788316,RWA,11364757,4.579066230804583,4,false,false,false,true,4,false,false,false,true
+Rwanda,2015,4500,Low income,Rwanda,105102375,131507230,RWA,11640022,9.029396593923963,4,false,false,false,true,4,false,false,false,true
+Rwanda,2016,4200,Low income,Rwanda,58932866,73153698,RWA,11919183,4.944371271084604,3,false,false,true,false,4,false,false,false,true
+Rwanda,2017,3800,Low income,Rwanda,56363993,68803531,RWA,12202060,4.619219459665008,3,false,false,true,false,4,false,false,false,true
+Rwanda,2018,3600,Low income,Rwanda,65085876,77724832,RWA,12487996,5.211875147942072,3,false,false,true,false,4,false,false,false,true
+Rwanda,2019,3500,Low income,Rwanda,106295320,124632281,RWA,12776103,8.31985465364517,4,false,false,false,true,4,false,false,false,true
+Rwanda,2020,3300,Low income,Rwanda,72327866,83711603,RWA,13065837,5.535647352710737,4,false,false,false,true,4,false,false,false,true
+Rwanda,2021,3200,Low income,Rwanda,59209928,66248891,RWA,13355260,4.4334537852501565,3,false,false,true,false,4,false,false,false,true
+Sudan,2001,1300,Low income,Sudan (former),3081349,5057688,SDN,28516770,0.10805392756613039,2,false,true,false,false,1,true,false,false,false
+Sudan,2002,1400,Low income,Sudan (former),29920791,48350948,SDN,29228727,1.0236775279333923,2,false,true,false,false,2,false,true,false,false
+Sudan,2003,1400,Low income,Sudan (former),44820544,71064349,SDN,29896035,1.4992136582660542,3,false,false,true,false,2,false,true,false,false
+Sudan,2004,1500,Low income,Sudan (former),73644253,113981924,SDN,30556637,2.4100902530602437,3,false,false,true,false,3,false,false,true,false
+Sudan,2005,1500,Low income,Sudan (former),189734440,284986885,SDN,31262444,6.069085321672228,4,false,false,false,true,4,false,false,false,true
+Sudan,2006,1500,Low income,Sudan (former),323839958,471113598,SDN,31992435,10.122391684159084,4,false,false,false,true,4,false,false,false,true
+Sudan,2007,1500,Low income,Sudan (former),278239979,393931265,SDN,32764135,8.49221195676309,4,false,false,false,true,4,false,false,false,true
+Sudan,2008,1600,Low income,Sudan (former),300876720,417316401,SDN,33623980,8.94827798493813,4,false,false,false,true,4,false,false,false,true
+Sudan,2009,1500,Low income,Sudan (former),393139888,539765874,SDN,34569113,11.372576669815045,4,false,false,false,true,4,false,false,false,true
+Sudan,2010,1500,Low income,Sudan (former),352029039,479172396,SDN,35414399,9.940279912698786,4,false,false,false,true,4,false,false,false,true
+Sudan,2011,1600,Low income,Sudan (former),431030942,575163415,SDN,36140806,11.926434125459183,4,false,false,false,true,4,false,false,false,true
+Sudan,2012,1700,Low income,Sudan (former),279310594,366066599,SDN,36923178,7.564641212628014,4,false,false,false,true,4,false,false,false,true
+Sudan,2013,1800,Low income,Sudan (former),70920356,91292284,SDN,37785849,1.8769025409485969,3,false,false,true,false,3,false,false,true,false
+Sudan,2014,1800,Low income,Sudan (former),19557712,24724628,SDN,38823318,0.503761991697876,2,false,true,false,false,2,false,true,false,false
+Sudan,2015,1900,Low income,Sudan (former),12010933,15028451,SDN,40024431,0.3000900375073415,1,true,false,false,false,1,true,false,false,false
+Sudan,2016,1900,Low income,Sudan (former),3147222,3906677,SDN,41259892,0.07627799898264397,1,true,false,false,false,1,true,false,false,false
+Sudan,2017,1800,Low income,Sudan (former),1430235,1745892,SDN,42714306,0.03348374663982601,1,true,false,false,false,1,true,false,false,false
+Sudan,2018,1800,Low income,Sudan (former),752534,898666,SDN,44230596,0.017013878809139266,1,true,false,false,false,1,true,false,false,false
+Sudan,2019,1800,Low income,Sudan (former),2606490,3056140,SDN,45548175,0.057224905278861336,1,true,false,false,false,1,true,false,false,false
+Sudan,2020,1800,Low income,Sudan (former),6512364,7537347,SDN,46789231,0.13918510436728485,1,true,false,false,false,1,true,false,false,false
+Sudan,2021,1900,Low income,Sudan (former),10893111,12188106,SDN,48066924,0.2266238422080015,1,true,false,false,false,1,true,false,false,false
+Senegal,2001,2400,Lower middle income,Senegal,30408605,49912302,SEN,10212942,2.9774579156525123,4,false,false,false,true,3,false,false,true,false
+Senegal,2002,2700,Lower middle income,Senegal,33756316,54549023,SEN,10466214,3.2252652200690717,3,false,false,true,false,3,false,false,true,false
+Senegal,2003,3000,Lower middle income,Senegal,41718112,66145345,SEN,10721176,3.891188056235622,4,false,false,false,true,3,false,false,true,false
+Senegal,2004,3200,Lower middle income,Senegal,41803206,64700352,SEN,10975704,3.8087038425963384,3,false,false,true,false,3,false,false,true,false
+Senegal,2005,3400,Lower middle income,Senegal,41676122,62598799,SEN,11235472,3.7093343297015027,3,false,false,true,false,3,false,false,true,false
+Senegal,2006,3500,Lower middle income,Senegal,33470604,48692113,SEN,11500094,2.9104635144721427,3,false,false,true,false,3,false,false,true,false
+Senegal,2007,2600,Lower middle income,Senegal,33404901,47294513,SEN,11770344,2.8380564748150094,4,false,false,false,true,3,false,false,true,false
+Senegal,2008,1900,Lower middle income,Senegal,52608567,72968135,SEN,12048959,4.3662333816556265,4,false,false,false,true,4,false,false,false,true
+Senegal,2009,1700,Lower middle income,Senegal,37419737,51375871,SEN,12337389,3.0330353529421825,3,false,false,true,false,3,false,false,true,false
+Senegal,2010,1700,Lower middle income,Senegal,63667095,86661921,SEN,12635413,5.038782270116537,4,false,false,false,true,4,false,false,false,true
+Senegal,2011,1800,Lower middle income,Senegal,76195350,101674289,SEN,12958897,5.879771249049977,4,false,false,false,true,4,false,false,false,true
+Senegal,2012,1900,Lower middle income,Senegal,70225877,92038541,SEN,13310495,5.275977865586516,4,false,false,false,true,4,false,false,false,true
+Senegal,2013,1900,Lower middle income,Senegal,68795643,88557223,SEN,13710849,5.017606349541155,4,false,false,false,true,4,false,false,false,true
+Senegal,2014,1900,Lower middle income,Senegal,58771037,74297633,SEN,14152102,4.152813271131031,4,false,false,false,true,4,false,false,false,true
+Senegal,2015,1700,Lower middle income,Senegal,61852154,77391293,SEN,14593331,4.238384917055606,3,false,false,true,false,4,false,false,false,true
+Senegal,2016,1600,Lower middle income,Senegal,62703786,77834573,SEN,15034521,4.170654056753786,3,false,false,true,false,4,false,false,false,true
+Senegal,2017,1500,Lower middle income,Senegal,72803040,88870680,SEN,15475002,4.704557711850376,3,false,false,true,false,4,false,false,false,true
+Senegal,2018,1300,Lower middle income,Senegal,80307507,95902321,SEN,15914498,5.0461853713513305,3,false,false,true,false,4,false,false,false,true
+Senegal,2019,1200,Lower middle income,Senegal,85122973,99807501,SEN,16352922,5.205367762409678,3,false,false,true,false,4,false,false,false,true
+Senegal,2020,1100,Lower middle income,Senegal,82414192,95385414,SEN,16789219,4.908756744432245,3,false,false,true,false,4,false,false,false,true
+Senegal,2021,1000,Lower middle income,Senegal,78805093,88173561,SEN,17220867,4.576139691456882,3,false,false,true,false,4,false,false,false,true
+Solomon Islands,2003,100,Lower middle income,Solomon Islands,46000,72934,SLB,466154,0.09867983541919623,1,true,false,false,false,1,true,false,false,false
+Solomon Islands,2007,100,Lower middle income,Solomon Islands,100000,141580,SLB,500156,0.19993761946272762,1,true,false,false,false,1,true,false,false,false
+Solomon Islands,2008,100,Lower middle income,Solomon Islands,150000,208050,SLB,508790,0.2948171151162562,1,true,false,false,false,1,true,false,false,false
+Solomon Islands,2009,100,Lower middle income,Solomon Islands,50000,68648,SLB,518141,0.09649882946919854,1,true,false,false,false,1,true,false,false,false
+Solomon Islands,2010,100,Lower middle income,Solomon Islands,75000,102088,SLB,532968,0.14072139415499618,1,true,false,false,false,1,true,false,false,false
+Solomon Islands,2012,100,Lower middle income,Solomon Islands,30140,39502,SLB,573606,0.05254477812296245,1,true,false,false,false,1,true,false,false,false
+Solomon Islands,2013,100,Lower middle income,Solomon Islands,427255,549986,SLB,594945,0.7181420131272639,2,false,true,false,false,2,false,true,false,false
+Solomon Islands,2014,100,Lower middle income,Solomon Islands,1020434,1290019,SLB,616908,1.6541104994585902,3,false,false,true,false,3,false,false,true,false
+Solomon Islands,2015,100,Lower middle income,Solomon Islands,563631,705233,SLB,639415,0.8814791645488455,2,false,true,false,false,2,false,true,false,false
+Solomon Islands,2016,100,Lower middle income,Solomon Islands,21622177,26839730,SLB,662379,32.64321030709005,4,false,false,false,true,4,false,false,false,true
+Solomon Islands,2017,100,Lower middle income,Solomon Islands,588528,718416,SLB,685672,0.8583229299140114,1,true,false,false,false,2,false,true,false,false
+Solomon Islands,2018,100,Lower middle income,Solomon Islands,739229,882780,SLB,709101,1.0424876004969672,2,false,true,false,false,2,false,true,false,false
+Solomon Islands,2019,100,Lower middle income,Solomon Islands,21516527,25228341,SLB,728147,29.54970218925574,4,false,false,false,true,4,false,false,false,true
+Solomon Islands,2020,100,Lower middle income,Solomon Islands,215780,249742,SLB,744498,0.2898328806793302,1,true,false,false,false,1,true,false,false,false
+Solomon Islands,2021,100,Lower middle income,Solomon Islands,1129525,1263808,SLB,762591,1.4811674934532404,2,false,true,false,false,2,false,true,false,false
+Sierra Leone,2001,3300,Low income,Sierra Leone,2966996,4869995,SLE,4692716,0.6322556063482214,3,false,false,true,false,2,false,true,false,false
+Sierra Leone,2002,3700,Low income,Sierra Leone,20191901,32629410,SLE,4971435,4.061584029560882,4,false,false,false,true,3,false,false,true,false
+Sierra Leone,2003,4000,Low income,Sierra Leone,20879856,33105648,SLE,5177687,4.0326609159649855,4,false,false,false,true,3,false,false,true,false
+Sierra Leone,2004,4200,Low income,Sierra Leone,15305956,23689585,SLE,5355717,2.8578724379947635,3,false,false,true,false,3,false,false,true,false
+Sierra Leone,2005,4400,Low income,Sierra Leone,6552627,9842242,SLE,5501712,1.191015996475279,2,false,true,false,false,2,false,true,false,false
+Sierra Leone,2006,4500,Low income,Sierra Leone,6029158,8771053,SLE,5624466,1.0719520750947735,2,false,true,false,false,2,false,true,false,false
+Sierra Leone,2007,4500,Low income,Sierra Leone,8107969,11479234,SLE,5749352,1.4102404931894934,3,false,false,true,false,2,false,true,false,false
+Sierra Leone,2008,4400,Low income,Sierra Leone,7681984,10654924,SLE,5894722,1.3031969955495781,2,false,true,false,false,2,false,true,false,false
+Sierra Leone,2009,4100,Low income,Sierra Leone,15611808,21434402,SLE,6055646,2.578058228634897,3,false,false,true,false,3,false,false,true,false
+Sierra Leone,2010,3900,Low income,Sierra Leone,12621587,17180156,SLE,6222714,2.028309030432702,3,false,false,true,false,3,false,false,true,false
+Sierra Leone,2011,3700,Low income,Sierra Leone,10183402,13588633,SLE,6387251,1.594332522708126,3,false,false,true,false,2,false,true,false,false
+Sierra Leone,2012,3700,Low income,Sierra Leone,8227635,10783206,SLE,6551080,1.255920397858063,2,false,true,false,false,2,false,true,false,false
+Sierra Leone,2013,3800,Low income,Sierra Leone,3984091,5128513,SLE,6714051,0.5933959989282178,1,true,false,false,false,2,false,true,false,false
+Sierra Leone,2014,3900,Low income,Sierra Leone,944787,1194379,SLE,6876385,0.13739588461088204,1,true,false,false,false,1,true,false,false,false
+Sierra Leone,2015,3800,Low income,Sierra Leone,54724108,68472446,SLE,7037655,7.775900921542759,4,false,false,false,true,4,false,false,false,true
+Sierra Leone,2016,3500,Low income,Sierra Leone,109189038,135536977,SLE,7205328,15.153930258275542,4,false,false,false,true,4,false,false,false,true
+Sierra Leone,2017,3200,Low income,Sierra Leone,28547751,34848228,SLE,7379299,3.8686264101779857,3,false,false,true,false,3,false,false,true,false
+Sierra Leone,2018,3000,Low income,Sierra Leone,30278624,36158396,SLE,7554563,4.0079914615842105,3,false,false,true,false,3,false,false,true,false
+Sierra Leone,2019,2900,Low income,Sierra Leone,4603325,5397432,SLE,7731991,0.595360884408686,1,true,false,false,false,2,false,true,false,false
+Sierra Leone,2020,2800,Low income,Sierra Leone,5280407,6111496,SLE,7912558,0.6673451240420607,1,true,false,false,false,2,false,true,false,false
+Sierra Leone,2021,2600,Low income,Sierra Leone,7849993,8783214,SLE,8094602,0.9697812196325403,1,true,false,false,false,2,false,true,false,false
+El Salvador,2001,810,Lower middle income,El Salvador,47342633,77707623,SLV,5968060,7.9326670643391655,4,false,false,false,true,4,false,false,false,true
+El Salvador,2002,870,Lower middle income,El Salvador,62779642,101449711,SLV,5986631,10.486639647574737,4,false,false,false,true,4,false,false,false,true
+El Salvador,2003,900,Lower middle income,El Salvador,73935932,117227669,SLV,5998599,12.325533345369477,4,false,false,false,true,4,false,false,false,true
+El Salvador,2004,840,Lower middle income,El Salvador,106595688,164982081,SLV,6004671,17.75212796837662,4,false,false,false,true,4,false,false,false,true
+El Salvador,2005,710,Lower middle income,El Salvador,61695653,92668726,SLV,6005578,10.273058313454591,4,false,false,false,true,4,false,false,false,true
+El Salvador,2006,610,Lower middle income,El Salvador,25755513,37468413,SLV,6002319,4.290927056692588,4,false,false,false,true,4,false,false,false,true
+El Salvador,2007,570,Lower middle income,El Salvador,32311529,45746556,SLV,6009824,5.3764517896031565,4,false,false,false,true,4,false,false,false,true
+El Salvador,2008,530,Lower middle income,El Salvador,40204422,55763572,SLV,6029297,6.668177401113264,4,false,false,false,true,4,false,false,false,true
+El Salvador,2009,500,Lower middle income,El Salvador,38447029,52786292,SLV,6048279,6.3566890680803585,4,false,false,false,true,4,false,false,false,true
+El Salvador,2010,500,Lower middle income,El Salvador,28503304,38797880,SLV,6068249,4.697121690293197,4,false,false,false,true,4,false,false,false,true
+El Salvador,2011,500,Lower middle income,El Salvador,31449842,41966354,SLV,6090127,5.164069977522637,4,false,false,false,true,4,false,false,false,true
+El Salvador,2012,500,Lower middle income,El Salvador,46068264,60377413,SLV,6113975,7.534912066208972,4,false,false,false,true,4,false,false,false,true
+El Salvador,2013,500,Lower middle income,El Salvador,49672792,63941344,SLV,6138839,8.091561287077248,4,false,false,false,true,4,false,false,false,true
+El Salvador,2014,500,Lower middle income,El Salvador,52314136,66134895,SLV,6162955,8.488482554229261,4,false,false,false,true,4,false,false,false,true
+El Salvador,2015,500,Lower middle income,El Salvador,53164318,66520806,SLV,6183676,8.597526455137688,4,false,false,false,true,4,false,false,false,true
+El Salvador,2016,500,Lower middle income,El Salvador,60250318,74789061,SLV,6200800,9.716539478776932,4,false,false,false,true,4,false,false,false,true
+El Salvador,2017,500,Lower middle income,El Salvador,61807296,75448133,SLV,6213533,9.9472065248547,4,false,false,false,true,4,false,false,false,true
+El Salvador,2018,500,Lower middle income,El Salvador,83275173,99446286,SLV,6219807,13.38870691646863,4,false,false,false,true,4,false,false,false,true
+El Salvador,2019,500,Lower middle income,El Salvador,91755487,107584186,SLV,6222318,14.74619056756662,4,false,false,false,true,4,false,false,false,true
+El Salvador,2020,500,Lower middle income,El Salvador,65506377,75816471,SLV,6234673,10.50678632223374,4,false,false,false,true,4,false,false,false,true
+El Salvador,2021,500,Lower middle income,El Salvador,57901942,64785436,SLV,6255782,9.255748042371042,4,false,false,false,true,4,false,false,false,true
+Somalia,2001,1200,Low income,Somalia,2048715,3362734,SOM,9198493,0.22272289602220713,2,false,true,false,false,1,true,false,false,false
+Somalia,2002,1200,Low income,Somalia,6697474,10822882,SOM,9550063,0.701301551623272,2,false,true,false,false,2,false,true,false,false
+Somalia,2003,1200,Low income,Somalia,9479041,15029306,SOM,9909157,0.9565940876706263,2,false,true,false,false,2,false,true,false,false
+Somalia,2004,1200,Low income,Somalia,8915914,13799489,SOM,10280998,0.8672226178820382,2,false,true,false,false,2,false,true,false,false
+Somalia,2005,1200,Low income,Somalia,7277625,10931208,SOM,10644228,0.6837156250317074,2,false,true,false,false,2,false,true,false,false
+Somalia,2006,1200,Low income,Somalia,7606041,11065062,SOM,10975502,0.69300165040287,2,false,true,false,false,2,false,true,false,false
+Somalia,2007,1100,Low income,Somalia,12938392,18318129,SOM,11322582,1.142706849020833,2,false,true,false,false,2,false,true,false,false
+Somalia,2008,1100,Low income,Somalia,28937999,40137047,SOM,11663084,2.481161843642728,3,false,false,true,false,3,false,false,true,false
+Somalia,2009,990,Low income,Somalia,71372200,97991273,SOM,11961201,5.966976058675044,4,false,false,false,true,4,false,false,false,true
+Somalia,2010,910,Low income,Somalia,36773308,50054823,SOM,12261756,2.999024609525748,4,false,false,false,true,3,false,false,true,false
+Somalia,2011,830,Low income,Somalia,48430771,64625524,SOM,12348830,3.9218914666409694,4,false,false,false,true,3,false,false,true,false
+Somalia,2012,740,Low income,Somalia,132144028,173188976,SOM,12461160,10.604472456817824,4,false,false,false,true,4,false,false,false,true
+Somalia,2013,680,Low income,Somalia,139329536,179352064,SOM,12869594,10.826257300735362,4,false,false,false,true,4,false,false,false,true
+Somalia,2014,660,Low income,Somalia,125747272,158968209,SOM,13339491,9.426691918004968,4,false,false,false,true,4,false,false,false,true
+Somalia,2015,610,Low income,Somalia,139323821,174326141,SOM,13806963,10.090837572317678,4,false,false,false,true,4,false,false,false,true
+Somalia,2016,550,Low income,Somalia,153200354,190168452,SOM,14348740,10.676920342831496,4,false,false,false,true,4,false,false,false,true
+Somalia,2017,520,Low income,Somalia,207384068,253153730,SOM,14916629,13.902877654193853,4,false,false,false,true,4,false,false,false,true
+Somalia,2018,500,Low income,Somalia,294897702,352163569,SOM,15452487,19.084157909338476,4,false,false,false,true,4,false,false,false,true
+Somalia,2019,500,Low income,Somalia,304595472,357141181,SOM,16030971,19.00043808949564,4,false,false,false,true,4,false,false,false,true
+Somalia,2020,500,Low income,Somalia,383667374,444053049,SOM,16651191,23.041437336224178,4,false,false,false,true,4,false,false,false,true
+Somalia,2021,500,Low income,Somalia,397952258,445261510,SOM,17271431,23.041070424332528,4,false,false,false,true,4,false,false,false,true
+South Sudan,2011,13000,Low income,South Sudan,732046,976833,SSD,10288109,0.07115457272079835,1,true,false,false,false,1,true,false,false,false
+South Sudan,2012,13000,Low income,South Sudan,138140305,181047738,SSD,10756240,12.842806129279376,4,false,false,false,true,4,false,false,false,true
+South Sudan,2013,13000,Low income,South Sudan,226589844,291677986,SSD,11166275,20.29233956713407,4,false,false,false,true,4,false,false,false,true
+South Sudan,2014,13000,Low income,South Sudan,257318569,325299054,SSD,11235073,22.903150607032103,4,false,false,false,true,4,false,false,false,true
+South Sudan,2015,11000,Low income,South Sudan,287439336,359652722,SSD,11107561,25.877808458580603,4,false,false,false,true,4,false,false,false,true
+South Sudan,2016,11000,Low income,South Sudan,289706491,359614301,SSD,10830102,26.750116573232642,4,false,false,false,true,4,false,false,false,true
+South Sudan,2017,9600,Low income,South Sudan,374843199,457571093,SSD,10259154,36.53743758988314,4,false,false,false,true,4,false,false,false,true
+South Sudan,2018,8100,Low income,South Sudan,397982187,475265950,SSD,10122977,39.3147378483622,4,false,false,false,true,4,false,false,false,true
+South Sudan,2019,7800,Low income,South Sudan,470920328,552158710,SSD,10423384,45.179217037384404,4,false,false,false,true,4,false,false,false,true
+South Sudan,2020,7500,Low income,South Sudan,438922367,508004662,SSD,10698467,41.026659894356825,4,false,false,false,true,4,false,false,false,true
+South Sudan,2021,7200,Low income,South Sudan,558829725,625264358,SSD,10865780,51.43024476843816,4,false,false,false,true,4,false,false,false,true
+Eswatini,2001,8500,Lower middle income,Eswatini,80682,132430,SWZ,1051064,0.07676221428951996,1,true,false,false,false,1,true,false,false,false
+Eswatini,2002,9400,Lower middle income,Eswatini,231389,373916,SWZ,1059441,0.21840668805530464,2,false,true,false,false,1,true,false,false,false
+Eswatini,2003,10000,Lower middle income,Eswatini,37943,60159,SWZ,1066700,0.035570450923408645,1,true,false,false,false,1,true,false,false,false
+Eswatini,2004,11000,Lower middle income,Eswatini,166716,258033,SWZ,1073159,0.15535069826558787,1,true,false,false,false,1,true,false,false,false
+Eswatini,2005,11000,Lower middle income,Eswatini,62952,94556,SWZ,1079022,0.05834172055806091,1,true,false,false,false,1,true,false,false,false
+Eswatini,2006,9700,Lower middle income,Eswatini,90850,132167,SWZ,1084436,0.08377626711027668,1,true,false,false,false,1,true,false,false,false
+Eswatini,2007,8800,Lower middle income,Eswatini,39873,56453,SWZ,1090705,0.03655708922210864,1,true,false,false,false,1,true,false,false,false
+Eswatini,2008,8200,Lower middle income,Eswatini,928273,1287516,SWZ,1098091,0.8453516147568826,2,false,true,false,false,2,false,true,false,false
+Eswatini,2009,7500,Lower middle income,Eswatini,2496203,3427189,SWZ,1105153,2.2586944975039653,3,false,false,true,false,3,false,false,true,false
+Eswatini,2010,6500,Lower middle income,Eswatini,1127732,1535042,SWZ,1111650,1.0144667836099492,2,false,true,false,false,2,false,true,false,false
+Eswatini,2011,5400,Lower middle income,Eswatini,1775116,2368696,SWZ,1117833,1.5879974915752173,3,false,false,true,false,2,false,true,false,false
+Eswatini,2012,5100,Lower middle income,Eswatini,2057240,2696233,SWZ,1123863,1.830507811005434,3,false,false,true,false,3,false,false,true,false
+Eswatini,2013,4900,Lower middle income,Eswatini,1469833,1892041,SWZ,1129990,1.3007486791918512,2,false,true,false,false,2,false,true,false,false
+Eswatini,2014,4700,Lower middle income,Eswatini,1660781,2099537,SWZ,1136299,1.4615704141251555,2,false,true,false,false,2,false,true,false,false
+Eswatini,2015,4400,Lower middle income,Eswatini,1553642,1943963,SWZ,1142813,1.359489260272678,2,false,true,false,false,2,false,true,false,false
+Eswatini,2016,4000,Lower middle income,Eswatini,518639,643790,SWZ,1149507,0.4511838553397239,1,true,false,false,false,2,false,true,false,false
+Eswatini,2017,3300,Lower middle income,Eswatini,2640707,3223510,SWZ,1158195,2.280019340439218,3,false,false,true,false,3,false,false,true,false
+Eswatini,2018,3000,Lower middle income,Eswatini,4200701,5016430,SWZ,1168929,3.5936322907550418,3,false,false,true,false,3,false,false,true,false
+Eswatini,2019,3300,Lower middle income,Eswatini,181793,213154,SWZ,1179874,0.1540783168372216,1,true,false,false,false,1,true,false,false,false
+Eswatini,2021,2900,Lower middle income,Eswatini,2034214,2276044,SWZ,1206593,1.6859156318659234,2,false,true,false,false,3,false,false,true,false
+Syrian Arab Republic,2003,100,Low income,Syria,50000,79276,SYR,17889296,0.0027949674486911057,1,true,false,false,false,1,true,false,false,false
+Syrian Arab Republic,2007,100,Low income,Syria,162050,229430,SYR,20884125,0.007759482381952799,1,true,false,false,false,1,true,false,false,false
+Syrian Arab Republic,2008,100,Low income,Syria,291,404,SYR,21636564,0.000013449455283195612,1,true,false,false,false,1,true,false,false,false
+Syrian Arab Republic,2011,100,Low income,Syria,2932,3913,SYR,22878098,0.00012815750679973483,1,true,false,false,false,1,true,false,false,false
+Syrian Arab Republic,2012,100,Low income,Syria,9980241,13080180,SYR,22759763,0.4385037313437754,1,true,false,false,false,2,false,true,false,false
+Syrian Arab Republic,2013,100,Low income,Syria,200130551,257618227,SYR,21666917,9.236687942267006,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2014,100,Low income,Syria,472154370,596891907,SYR,20273659,23.28905551780268,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2015,100,Low income,Syria,673502247,842706228,SYR,19424618,34.6726121975732,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2016,100,Low income,Syria,568501057,705683558,SYR,19193834,29.618942051911045,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2017,100,Low income,Syria,581329801,709629296,SYR,19224668,30.238743316659615,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2018,100,Low income,Syria,664942075,794066540,SYR,19577845,33.96400752994009,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2019,100,Low income,Syria,564372287,661732052,SYR,20353534,27.72846656506924,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2020,100,Low income,Syria,704252062,815094822,SYR,21049429,33.45706251699274,4,false,false,false,true,4,false,false,false,true
+Syrian Arab Republic,2021,100,Low income,Syria,774332724,866386773,SYR,21628839,35.80093799764287,4,false,false,false,true,4,false,false,false,true
+Chad,2001,8700,Low income,Chad,137994,226501,TCD,8804124,0.01567379105519186,1,true,false,false,false,1,true,false,false,false
+Chad,2002,9100,Low income,Chad,185775,300206,TCD,9116192,0.02037857473822403,1,true,false,false,false,1,true,false,false,false
+Chad,2003,9500,Low income,Chad,134615,213436,TCD,9487833,0.014188171313723586,1,true,false,false,false,1,true,false,false,false
+Chad,2004,9900,Low income,Chad,7567,11712,TCD,9920036,0.0007627996511302983,1,true,false,false,false,1,true,false,false,false
+Chad,2005,10000,Low income,Chad,338446,508356,TCD,10328092,0.032769460225567315,1,true,false,false,false,1,true,false,false,false
+Chad,2006,9500,Low income,Chad,2248327,3270808,TCD,10706424,0.20999794142283176,1,true,false,false,false,1,true,false,false,false
+Chad,2007,8700,Low income,Chad,4359186,6171724,TCD,11081660,0.39336940494474654,2,false,true,false,false,1,true,false,false,false
+Chad,2008,8100,Low income,Chad,8680185,12039428,TCD,11476296,0.7563577133249264,2,false,true,false,false,2,false,true,false,false
+Chad,2009,7700,Low income,Chad,9241817,12688648,TCD,11893754,0.7770311207041948,2,false,true,false,false,2,false,true,false,false
+Chad,2010,7300,Low income,Chad,12371335,16839530,TCD,12312575,1.004772356716609,2,false,true,false,false,2,false,true,false,false
+Chad,2011,7100,Low income,Chad,14485715,19329592,TCD,12754997,1.135689408629418,2,false,true,false,false,2,false,true,false,false
+Chad,2012,6900,Low income,Chad,16710072,21900355,TCD,13210998,1.2648606865279974,2,false,true,false,false,2,false,true,false,false
+Chad,2013,6500,Low income,Chad,22599608,29091367,TCD,13691079,1.6506812940017364,3,false,false,true,false,3,false,false,true,false
+Chad,2014,6300,Low income,Chad,16511715,20873916,TCD,14188678,1.1637246965503059,2,false,true,false,false,2,false,true,false,false
+Chad,2015,6200,Low income,Chad,14282309,17870455,TCD,14647621,0.975059977316453,2,false,true,false,false,2,false,true,false,false
+Chad,2016,5900,Low income,Chad,13556977,16828355,TCD,15114655,0.8969425368954832,2,false,true,false,false,2,false,true,false,false
+Chad,2017,5600,Low income,Chad,9523433,11625259,TCD,15622759,0.6095871414261719,1,true,false,false,false,2,false,true,false,false
+Chad,2018,5300,Low income,Chad,43146760,51525391,TCD,16156531,2.670546047291959,3,false,false,true,false,3,false,false,true,false
+Chad,2019,5100,Low income,Chad,36346046,42616095,TCD,16685223,2.1783374426580933,3,false,false,true,false,3,false,false,true,false
+Chad,2020,4700,Low income,Chad,27043955,31300424,TCD,17224679,1.570070188245598,2,false,true,false,false,2,false,true,false,false
+Chad,2021,4300,Low income,Chad,43608660,48792937,TCD,17828273,2.4460395014144107,2,false,true,false,false,3,false,false,true,false
+Togo,2001,6400,Low income,Togo,165899,272305,TGO,5277382,0.031435852094845514,1,true,false,false,false,1,true,false,false,false
+Togo,2002,7000,Low income,Togo,109695,177266,TGO,5413274,0.020264076786063297,1,true,false,false,false,1,true,false,false,false
+Togo,2003,7300,Low income,Togo,145390,230520,TGO,5552167,0.026186171993745865,1,true,false,false,false,1,true,false,false,false
+Togo,2004,7400,Low income,Togo,217628,336831,TGO,5696508,0.03820375570437187,1,true,false,false,false,1,true,false,false,false
+Togo,2005,7200,Low income,Togo,161102,241981,TGO,5844631,0.027564101138292562,1,true,false,false,false,1,true,false,false,false
+Togo,2006,6900,Low income,Togo,133264,193869,TGO,6010668,0.022171246190939176,1,true,false,false,false,1,true,false,false,false
+Togo,2007,7100,Low income,Togo,164460,232842,TGO,6188344,0.026575768897139525,1,true,false,false,false,1,true,false,false,false
+Togo,2008,7000,Low income,Togo,411892,571293,TGO,6368812,0.06467328600687224,1,true,false,false,false,1,true,false,false,false
+Togo,2009,6400,Low income,Togo,452690,621525,TGO,6551865,0.0690933039676489,1,true,false,false,false,1,true,false,false,false
+Togo,2010,5500,Low income,Togo,84704,115296,TGO,6732590,0.012581190893846203,1,true,false,false,false,1,true,false,false,false
+Togo,2011,4600,Low income,Togo,129518,172825,TGO,6916474,0.01872601559696458,1,true,false,false,false,1,true,false,false,false
+Togo,2012,4300,Low income,Togo,225085,294998,TGO,7100736,0.03169882671317452,1,true,false,false,false,1,true,false,false,false
+Togo,2013,4200,Low income,Togo,259572,334132,TGO,7285442,0.03562886095311719,1,true,false,false,false,1,true,false,false,false
+Togo,2014,4100,Low income,Togo,60456,76429,TGO,7472450,0.008090519173764963,1,true,false,false,false,1,true,false,false,false
+Togo,2015,3800,Low income,Togo,49946,62494,TGO,7663195,0.006517647012766868,1,true,false,false,false,1,true,false,false,false
+Togo,2016,3400,Low income,Togo,47287,58699,TGO,7858289,0.006017467670125138,1,true,false,false,false,1,true,false,false,false
+Togo,2018,2900,Low income,Togo,5953,7109,TGO,8258778,0.0007208088169944754,1,true,false,false,false,1,true,false,false,false
+Togo,2019,2500,Low income,Togo,143947,168782,TGO,8463068,0.01700884360139845,1,true,false,false,false,1,true,false,false,false
+Togo,2020,2200,Low income,Togo,473919,548510,TGO,8669720,0.05466370309537102,1,true,false,false,false,1,true,false,false,false
+Togo,2021,2000,Low income,Togo,344906,385908,TGO,8878379,0.0388478572496173,1,true,false,false,false,1,true,false,false,false
+Tajikistan,2001,200,Lower middle income,Tajikistan,10660868,17498617,TJK,6407377,1.6638427862134537,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2002,200,Lower middle income,Tajikistan,14901452,24080230,TJK,6531669,2.2814156687976688,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2003,200,Lower middle income,Tajikistan,22219108,35229084,TJK,6658575,3.3369163822589667,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2004,500,Lower middle income,Tajikistan,26358644,40796248,TJK,6790547,3.8816672648020845,4,false,false,false,true,3,false,false,true,false
+Tajikistan,2005,500,Lower middle income,Tajikistan,28955651,43492262,TJK,6924720,4.181490515139962,4,false,false,false,true,4,false,false,false,true
+Tajikistan,2006,500,Lower middle income,Tajikistan,24982992,36344556,TJK,7057566,3.539887831017096,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2007,500,Lower middle income,Tajikistan,20287516,28722990,TJK,7194477,2.819873633622013,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2008,500,Lower middle income,Tajikistan,17956018,24905007,TJK,7338403,2.446856352805917,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2009,500,Lower middle income,Tajikistan,22051642,30276065,TJK,7490230,2.9440540544148845,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2010,500,Lower middle income,Tajikistan,18117227,24660661,TJK,7652141,2.3676023481532815,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2011,500,Lower middle income,Tajikistan,23818267,31782844,TJK,7824785,3.0439516229519405,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2012,500,Lower middle income,Tajikistan,31206024,40898852,TJK,8014084,3.893897792935537,4,false,false,false,true,3,false,false,true,false
+Tajikistan,2013,520,Lower middle income,Tajikistan,32630858,42004091,TJK,8216724,3.971273466164861,4,false,false,false,true,3,false,false,true,false
+Tajikistan,2014,500,Lower middle income,Tajikistan,27797489,35141269,TJK,8425552,3.2991890620341553,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2015,500,Lower middle income,Tajikistan,19999868,25024431,TJK,8643840,2.313771194284022,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2016,500,Lower middle income,Tajikistan,18007666,22353004,TJK,8865631,2.0311770250758237,2,false,true,false,false,3,false,false,true,false
+Tajikistan,2017,500,Lower middle income,Tajikistan,19309785,23571450,TJK,9085946,2.125236601670316,2,false,true,false,false,3,false,false,true,false
+Tajikistan,2018,500,Lower middle income,Tajikistan,19029455,22724762,TJK,9307333,2.0445658278262955,2,false,true,false,false,3,false,false,true,false
+Tajikistan,2019,500,Lower middle income,Tajikistan,20741562,24319691,TJK,9529966,2.176457082847935,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2020,500,Lower middle income,Tajikistan,21244225,24587877,TJK,9749310,2.1790490814221726,3,false,false,true,false,3,false,false,true,false
+Tajikistan,2021,500,Lower middle income,Tajikistan,25684781,28738219,TJK,9966908,2.5770059280169937,3,false,false,true,false,3,false,false,true,false
+Timor-Leste,2001,100,Lower middle income,Timor-Leste,2803964,4602389,TLS,812249,3.452099048444504,4,false,false,false,true,3,false,false,true,false
+Timor-Leste,2002,100,Lower middle income,Timor-Leste,13135805,21227000,TLS,879159,14.941330294065123,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2003,100,Lower middle income,Timor-Leste,23811177,37753352,TLS,916878,25.96984222546511,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2004,100,Lower middle income,Timor-Leste,25813409,39952366,TLS,929074,27.784018280567533,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2005,100,Lower middle income,Timor-Leste,18715457,28111184,TLS,948311,19.735568816559123,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2006,100,Lower middle income,Timor-Leste,21816786,31738479,TLS,976597,22.339599650623544,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2007,100,Lower middle income,Timor-Leste,21570118,30538871,TLS,1004889,21.46517476059545,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2008,100,Lower middle income,Timor-Leste,25568161,35463071,TLS,1032429,24.765055030418555,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2009,100,Lower middle income,Timor-Leste,25323114,34767670,TLS,1058782,23.91721241955379,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2010,100,Lower middle income,Timor-Leste,28984426,39452803,TLS,1084679,26.721662353562667,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2011,100,Lower middle income,Timor-Leste,25485536,34007652,TLS,1110207,22.955661421698835,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2012,100,Lower middle income,Timor-Leste,21663573,28392450,TLS,1134885,19.088782563872112,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2013,100,Lower middle income,Timor-Leste,17249823,22204828,TLS,1158695,14.887285264888517,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2014,100,Lower middle income,Timor-Leste,17545810,22181193,TLS,1181903,14.845389173223182,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2015,100,Lower middle income,Timor-Leste,15290415,19131825,TLS,1205131,12.687761745403611,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2016,100,Lower middle income,Timor-Leste,17164836,21306796,TLS,1228312,13.974328997844196,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2017,100,Lower middle income,Timor-Leste,19608914,23936597,TLS,1251703,15.665788130251345,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2018,100,Lower middle income,Timor-Leste,17338588,20705557,TLS,1275959,13.588671736317547,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2019,100,Lower middle income,Timor-Leste,17424119,20429961,TLS,1300945,13.393432466399425,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2020,100,Lower middle income,Timor-Leste,22209099,25704596,TLS,1326053,16.74827401318047,4,false,false,false,true,4,false,false,false,true
+Timor-Leste,2021,100,Lower middle income,Timor-Leste,19176553,21456283,TLS,1350139,14.203391650785585,4,false,false,false,true,4,false,false,false,true
+Tunisia,2001,100,Lower middle income,Tunisia,20000,32828,TUN,9869677,0.002026408766973833,1,true,false,false,false,1,true,false,false,false
+Tunisia,2002,100,Lower middle income,Tunisia,106701,172424,TUN,9971515,0.010700580603850067,1,true,false,false,false,1,true,false,false,false
+Tunisia,2008,200,Lower middle income,Tunisia,3152,4371,TUN,10542635,0.00029897648927426586,1,true,false,false,false,1,true,false,false,false
+Tunisia,2009,200,Lower middle income,Tunisia,1073,1473,TUN,10650681,0.00010074473172184952,1,true,false,false,false,1,true,false,false,false
+Tunisia,2010,200,Lower middle income,Tunisia,1626,2214,TUN,10765980,0.00015103130416367112,1,true,false,false,false,1,true,false,false,false
+Tunisia,2011,500,Lower middle income,Tunisia,2581779,3445101,TUN,10886035,0.23716431189133602,1,true,false,false,false,1,true,false,false,false
+Tunisia,2012,500,Lower middle income,Tunisia,106840282,140025694,TUN,11009647,9.704242288603803,4,false,false,false,true,4,false,false,false,true
+Tunisia,2013,500,Lower middle income,Tunisia,14071625,18113708,TUN,11141361,1.2630077241012116,2,false,true,false,false,2,false,true,false,false
+Tunisia,2014,500,Lower middle income,Tunisia,12159402,15371764,TUN,11274288,1.0785073079559437,2,false,true,false,false,2,false,true,false,false
+Tunisia,2015,500,Lower middle income,Tunisia,13244856,16572360,TUN,11402264,1.1615987842414455,2,false,true,false,false,2,false,true,false,false
+Tunisia,2016,500,Lower middle income,Tunisia,22467004,27888414,TUN,11528674,1.9487934171787666,2,false,true,false,false,3,false,false,true,false
+Tunisia,2017,500,Lower middle income,Tunisia,26100823,31861282,TUN,11650498,2.240318225023514,3,false,false,true,false,3,false,false,true,false
+Tunisia,2018,500,Lower middle income,Tunisia,27484668,32821898,TUN,11765514,2.3360363176653394,2,false,true,false,false,3,false,false,true,false
+Tunisia,2019,500,Lower middle income,Tunisia,103611796,121485842,TUN,11875081,8.725144359015319,4,false,false,false,true,4,false,false,false,true
+Tunisia,2020,500,Lower middle income,Tunisia,85711551,99201757,TUN,11974057,7.158104475367037,4,false,false,false,true,4,false,false,false,true
+Tunisia,2021,500,Lower middle income,Tunisia,87543456,97950779,TUN,12048622,7.2658479948993335,4,false,false,false,true,4,false,false,false,true
+United Republic of Tanzania,2001,100000,Lower middle income,Tanzania,21853288,35869708,TZA,35198299,0.6208620479074856,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2002,100000,Lower middle income,Tanzania,28513693,46077126,TZA,36121304,0.7893871439414258,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2003,100000,Lower middle income,Tanzania,36835007,58403029,TZA,37089555,0.9931369357222,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2004,110000,Lower middle income,Tanzania,48457238,74999045,TZA,38109668,1.271520864469352,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2005,100000,Lower middle income,Tanzania,40568189,60934645,TZA,39182076,1.0353762010976653,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2006,94000,Lower middle income,Tanzania,35814599,52102098,TZA,40294902,0.8888121628884964,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2007,76000,Lower middle income,Tanzania,34960402,49496830,TZA,41435512,0.8437304213834742,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2008,65000,Lower middle income,Tanzania,46481329,64469670,TZA,42570728,1.0918612667370875,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2009,61000,Lower middle income,Tanzania,43733327,60044191,TZA,43633982,1.0022767805147832,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2010,54000,Lower middle income,Tanzania,44451323,60505934,TZA,44758488,0.9931372793468806,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2011,52000,Lower middle income,Tanzania,50687241,67636548,TZA,46029367,1.1011935271671236,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2012,48000,Lower middle income,Tanzania,76739110,100574832,TZA,47374260,1.6198482044891045,3,false,false,true,false,3,false,false,true,false
+United Republic of Tanzania,2013,40000,Lower middle income,Tanzania,91950481,118363335,TZA,48824128,1.8833000151072847,3,false,false,true,false,3,false,false,true,false
+United Republic of Tanzania,2014,38000,Lower middle income,Tanzania,101432851,128230187,TZA,50351512,2.0144946392076566,3,false,false,true,false,3,false,false,true,false
+United Republic of Tanzania,2015,37000,Lower middle income,Tanzania,108672765,135974618,TZA,52020962,2.089018749787826,3,false,false,true,false,3,false,false,true,false
+United Republic of Tanzania,2016,37000,Lower middle income,Tanzania,84408599,104776854,TZA,53824013,1.5682331044324027,2,false,true,false,false,2,false,true,false,false
+United Republic of Tanzania,2017,38000,Lower middle income,Tanzania,120665989,147296956,TZA,55652890,2.168189091348176,2,false,true,false,false,3,false,false,true,false
+United Republic of Tanzania,2018,36000,Lower middle income,Tanzania,139025446,166022667,TZA,57437145,2.420479743552713,2,false,true,false,false,3,false,false,true,false
+United Republic of Tanzania,2019,36000,Lower middle income,Tanzania,122049156,143103815,TZA,59174891,2.062515941094002,2,false,true,false,false,3,false,false,true,false
+United Republic of Tanzania,2020,33000,Lower middle income,Tanzania,112041705,129676027,TZA,60972798,1.8375686974378311,2,false,true,false,false,3,false,false,true,false
+United Republic of Tanzania,2021,30000,Lower middle income,Tanzania,100167442,112075525,TZA,62830412,1.5942509178516926,2,false,true,false,false,2,false,true,false,false
+Uganda,2001,91000,Low income,Uganda,41823401,68648409,UGA,24745676,1.6901296614406494,3,false,false,true,false,3,false,false,true,false
+Uganda,2002,89000,Low income,Uganda,73471975,118728142,UGA,25532870,2.877544710014973,3,false,false,true,false,3,false,false,true,false
+Uganda,2003,87000,Low income,Uganda,74707063,118450337,UGA,26352124,2.8349541388011077,3,false,false,true,false,3,false,false,true,false
+Uganda,2004,82000,Low income,Uganda,87038064,134712012,UGA,27154515,3.2052888442308767,3,false,false,true,false,3,false,false,true,false
+Uganda,2005,73000,Low income,Uganda,86793003,130365720,UGA,27963289,3.1038195471212275,3,false,false,true,false,3,false,false,true,false
+Uganda,2006,70000,Low income,Uganda,64818703,94296498,UGA,28794003,2.2511181581803683,3,false,false,true,false,3,false,false,true,false
+Uganda,2007,71000,Low income,Uganda,64441710,91236378,UGA,29653430,2.1731620928843647,3,false,false,true,false,3,false,false,true,false
+Uganda,2008,65000,Low income,Uganda,72049507,99932758,UGA,30539553,2.3592194358574927,3,false,false,true,false,3,false,false,true,false
+Uganda,2009,60000,Low income,Uganda,62938967,86412759,UGA,31451151,2.0011657760951262,3,false,false,true,false,3,false,false,true,false
+Uganda,2010,56000,Low income,Uganda,64146046,87313857,UGA,32390802,1.980378442003381,3,false,false,true,false,3,false,false,true,false
+Uganda,2011,51000,Low income,Uganda,63670635,84961438,UGA,33354543,1.9089044331982004,3,false,false,true,false,3,false,false,true,false
+Uganda,2012,46000,Low income,Uganda,60593785,79414688,UGA,34337438,1.7646565535844578,3,false,false,true,false,3,false,false,true,false
+Uganda,2013,41000,Low income,Uganda,83471114,107448261,UGA,35337042,2.3621420830866375,3,false,false,true,false,3,false,false,true,false
+Uganda,2014,36000,Low income,Uganda,113198967,143104751,UGA,36395539,3.110242906417734,3,false,false,true,false,3,false,false,true,false
+Uganda,2015,32000,Low income,Uganda,127175791,159126165,UGA,37531446,3.388512955242918,3,false,false,true,false,3,false,false,true,false
+Uganda,2016,30000,Low income,Uganda,150385584,186674476,UGA,38799152,3.8760018260192903,3,false,false,true,false,3,false,false,true,false
+Uganda,2017,28000,Low income,Uganda,138772395,169399473,UGA,40177388,3.4539924546613134,3,false,false,true,false,3,false,false,true,false
+Uganda,2018,25000,Low income,Uganda,148627897,177489763,UGA,41565831,3.575722977846876,3,false,false,true,false,3,false,false,true,false
+Uganda,2019,23000,Low income,Uganda,186783306,219005252,UGA,42999637,4.343834483998086,3,false,false,true,false,4,false,false,false,true
+Uganda,2020,22000,Low income,Uganda,237812949,275242501,UGA,44457152,5.349261891539971,4,false,false,false,true,4,false,false,false,true
+Uganda,2021,22000,Low income,Uganda,191823644,214628001,UGA,45910930,4.178169425014914,3,false,false,true,false,4,false,false,false,true
+Viet Nam,2001,3900,Lower middle income,Vietnam,6788925,11143257,VNM,77969361,0.08707170243449859,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2002,4700,Lower middle income,Vietnam,5452419,8810920,VNM,78772224,0.06921753281969036,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2003,5600,Lower middle income,Vietnam,9724982,15419256,VNM,79563777,0.12222876246812667,2,false,true,false,false,1,true,false,false,false
+Viet Nam,2004,6600,Lower middle income,Vietnam,13480585,20864397,VNM,80338971,0.16779633635088506,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2005,7200,Lower middle income,Vietnam,14067504,21129820,VNM,81088313,0.17348374234891284,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2006,7400,Lower middle income,Vietnam,12692542,18464764,VNM,82167897,0.15447081480009156,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2007,6900,Lower middle income,Vietnam,10971501,15533423,VNM,83633375,0.13118567796648167,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2008,5900,Lower middle income,Vietnam,12495983,17331947,VNM,85175788,0.1467081584264298,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2009,5100,Lower middle income,Vietnam,12233973,16796763,VNM,86460018,0.14149861731465288,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2010,4600,Lower middle income,Vietnam,17256149,23488587,VNM,87455152,0.1973142645730008,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2011,4700,Lower middle income,Vietnam,18339242,24471697,VNM,88468314,0.20729729290421428,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2012,4700,Lower middle income,Vietnam,21020216,27549250,VNM,89510356,0.23483557589693868,1,true,false,false,false,1,true,false,false,false
+Viet Nam,2013,4600,Lower middle income,Vietnam,41052208,52844489,VNM,90573104,0.45324943263510103,1,true,false,false,false,2,false,true,false,false
+Viet Nam,2014,4400,Lower middle income,Vietnam,44367971,56089453,VNM,91679578,0.48394606484772434,1,true,false,false,false,2,false,true,false,false
+Viet Nam,2015,4300,Lower middle income,Vietnam,51686605,64671835,VNM,92823254,0.5568281952278897,2,false,true,false,false,2,false,true,false,false
+Viet Nam,2016,4100,Lower middle income,Vietnam,49972668,62031342,VNM,94000117,0.5316234659580265,2,false,true,false,false,2,false,true,false,false
+Viet Nam,2017,4100,Lower middle income,Vietnam,65551005,80018106,VNM,95176977,0.6887275375430342,1,true,false,false,false,2,false,true,false,false
+Viet Nam,2018,4400,Lower middle income,Vietnam,56951957,68011409,VNM,96237319,0.5917866124263084,1,true,false,false,false,2,false,true,false,false
+Viet Nam,2019,4300,Lower middle income,Vietnam,54513398,63917488,VNM,97173776,0.5609887795242207,1,true,false,false,false,2,false,true,false,false
+Viet Nam,2020,4200,Lower middle income,Vietnam,65674083,76010558,VNM,98079191,0.6696026173380651,1,true,false,false,false,2,false,true,false,false
+Viet Nam,2021,4200,Lower middle income,Vietnam,76609840,85717379,VNM,98935098,0.7743444090993875,1,true,false,false,false,2,false,true,false,false
+Vanuatu,2009,100,Lower middle income,Vanuatu,15000,20594,VUT,232731,0.06445209275945189,1,true,false,false,false,1,true,false,false,false
+Vanuatu,2010,100,Lower middle income,Vanuatu,11000,14973,VUT,238248,0.04617037708606158,1,true,false,false,false,1,true,false,false,false
+Vanuatu,2011,100,Lower middle income,Vanuatu,100000,133439,VUT,243474,0.41072147334006914,1,true,false,false,false,2,false,true,false,false
+Vanuatu,2012,100,Lower middle income,Vanuatu,89665,117516,VUT,248883,0.36026968495236716,1,true,false,false,false,1,true,false,false,false
+Vanuatu,2013,100,Lower middle income,Vanuatu,402645,518305,VUT,254482,1.5822140662207935,2,false,true,false,false,2,false,true,false,false
+Vanuatu,2014,100,Lower middle income,Vanuatu,660237,834663,VUT,260240,2.5370312019674146,3,false,false,true,false,3,false,false,true,false
+Vanuatu,2015,100,Lower middle income,Vanuatu,2104276,2632933,VUT,266101,7.907809440776247,4,false,false,false,true,4,false,false,false,true
+Vanuatu,2016,100,Lower middle income,Vanuatu,1301374,1615401,VUT,272087,4.782933399978683,3,false,false,true,false,4,false,false,false,true
+Vanuatu,2017,100,Lower middle income,Vanuatu,1344104,1640748,VUT,278507,4.826104909391865,3,false,false,true,false,4,false,false,false,true
+Vanuatu,2018,100,Lower middle income,Vanuatu,1042418,1244844,VUT,285259,3.654286104908171,3,false,false,true,false,3,false,false,true,false
+Vanuatu,2019,100,Lower middle income,Vanuatu,377838,443018,VUT,291985,1.294032227682929,2,false,true,false,false,2,false,true,false,false
+Vanuatu,2020,100,Lower middle income,Vanuatu,265763,307591,VUT,298858,0.8892617898801437,2,false,true,false,false,2,false,true,false,false
+Vanuatu,2021,100,Lower middle income,Vanuatu,864189,966923,VUT,305868,2.8253658440896072,3,false,false,true,false,3,false,false,true,false
+Yemen,2001,100,Low income,Yemen,641099,1052294,YEM,20226147,0.03169654605990948,1,true,false,false,false,1,true,false,false,false
+Yemen,2002,200,Low income,Yemen,77411,125093,YEM,20835086,0.0037154154295307444,1,true,false,false,false,1,true,false,false,false
+Yemen,2003,200,Low income,Yemen,620404,983669,YEM,21456379,0.028914664492084147,1,true,false,false,false,1,true,false,false,false
+Yemen,2004,200,Low income,Yemen,3437937,5321028,YEM,22095167,0.15559678729742119,1,true,false,false,false,1,true,false,false,false
+Yemen,2005,200,Low income,Yemen,9174654,13780597,YEM,22790085,0.40257217118760197,2,false,true,false,false,1,true,false,false,false
+Yemen,2006,200,Low income,Yemen,17835972,25947286,YEM,23543083,0.7575886301721826,2,false,true,false,false,2,false,true,false,false
+Yemen,2007,500,Low income,Yemen,18462749,26139514,YEM,24318082,0.7592189630744728,2,false,true,false,false,2,false,true,false,false
+Yemen,2008,500,Low income,Yemen,14355053,19910485,YEM,25111941,0.5716425106287085,2,false,true,false,false,2,false,true,false,false
+Yemen,2009,500,Low income,Yemen,14725544,20217599,YEM,25927724,0.5679458790906599,2,false,true,false,false,2,false,true,false,false
+Yemen,2010,500,Low income,Yemen,23022579,31337728,YEM,26754387,0.8605160342488879,2,false,true,false,false,2,false,true,false,false
+Yemen,2011,500,Low income,Yemen,49562813,66136121,YEM,27582897,1.7968675661588411,3,false,false,true,false,3,false,false,true,false
+Yemen,2012,500,Low income,Yemen,75297323,98685234,YEM,28433647,2.648176753407679,3,false,false,true,false,3,false,false,true,false
+Yemen,2013,500,Low income,Yemen,107778285,138737675,YEM,29312952,3.676814433428609,3,false,false,true,false,3,false,false,true,false
+Yemen,2014,500,Low income,Yemen,112362588,142047436,YEM,30226309,3.717377070419018,4,false,false,false,true,3,false,false,true,false
+Yemen,2015,500,Low income,Yemen,82888771,103712914,YEM,31159379,2.6601547803632415,3,false,false,true,false,3,false,false,true,false
+Yemen,2016,500,Low income,Yemen,83886615,104128928,YEM,32109010,2.6125568804519355,3,false,false,true,false,3,false,false,true,false
+Yemen,2017,500,Low income,Yemen,140579363,171605218,YEM,33090921,4.248275924384214,3,false,false,true,false,4,false,false,false,true
+Yemen,2018,500,Low income,Yemen,284728921,340020150,YEM,34085182,8.353451684664615,4,false,false,false,true,4,false,false,false,true
+Yemen,2019,510,Low income,Yemen,224640014,263392635,YEM,35111408,6.397920983402318,4,false,false,false,true,4,false,false,false,true
+Yemen,2020,540,Low income,Yemen,352366334,407825521,YEM,36134863,9.751422995570787,4,false,false,false,true,4,false,false,false,true
+Yemen,2021,570,Low income,Yemen,253641829,283795205,YEM,37140230,6.829301514826375,4,false,false,false,true,4,false,false,false,true
+Zambia,2001,59000,Lower middle income,Zambia,26012137,42695995,ZMB,10325185,2.519290162839697,3,false,false,true,false,3,false,false,true,false
+Zambia,2002,62000,Lower middle income,Zambia,38050246,61487878,ZMB,10647949,3.5734812403778418,4,false,false,false,true,3,false,false,true,false
+Zambia,2003,61000,Lower middle income,Zambia,45785574,72594447,ZMB,10983595,4.168541720629721,4,false,false,false,true,4,false,false,false,true
+Zambia,2004,58000,Lower middle income,Zambia,48317223,74782332,ZMB,11338198,4.261455215370202,4,false,false,false,true,4,false,false,false,true
+Zambia,2005,55000,Lower middle income,Zambia,56337661,84620876,ZMB,11718819,4.807452099055374,4,false,false,false,true,4,false,false,false,true
+Zambia,2006,50000,Lower middle income,Zambia,41274433,60044925,ZMB,12129553,3.4027991798213835,3,false,false,true,false,3,false,false,true,false
+Zambia,2007,42000,Lower middle income,Zambia,40551937,57413304,ZMB,12565085,3.2273507899071117,4,false,false,false,true,3,false,false,true,false
+Zambia,2008,33000,Lower middle income,Zambia,51931542,72029104,ZMB,13021324,3.9881921377580345,4,false,false,false,true,3,false,false,true,false
+Zambia,2009,27000,Lower middle income,Zambia,35419964,48630224,ZMB,13490389,2.625570248567332,3,false,false,true,false,3,false,false,true,false
+Zambia,2010,26000,Lower middle income,Zambia,27137962,36939458,ZMB,13965594,1.943201413416429,3,false,false,true,false,3,false,false,true,false
+Zambia,2011,25000,Lower middle income,Zambia,27315137,36449048,ZMB,14437796,1.8919187526960486,3,false,false,true,false,3,false,false,true,false
+Zambia,2012,23000,Lower middle income,Zambia,41774284,54749683,ZMB,14913629,2.8010810782539917,3,false,false,true,false,3,false,false,true,false
+Zambia,2013,22000,Lower middle income,Zambia,58297998,75044143,ZMB,15398997,3.785830856386296,3,false,false,true,false,3,false,false,true,false
+Zambia,2014,22000,Lower middle income,Zambia,50055430,63279485,ZMB,15895315,3.1490681373725526,3,false,false,true,false,3,false,false,true,false
+Zambia,2015,22000,Lower middle income,Zambia,75664035,94673099,ZMB,16399089,4.613916968192562,3,false,false,true,false,4,false,false,false,true
+Zambia,2016,20000,Lower middle income,Zambia,52547869,65227987,ZMB,16914423,3.1066900124231256,3,false,false,true,false,3,false,false,true,false
+Zambia,2017,20000,Lower middle income,Zambia,45266045,55256252,ZMB,17441320,2.5953336674059075,3,false,false,true,false,3,false,false,true,false
+Zambia,2018,22000,Lower middle income,Zambia,31874262,38063880,ZMB,17973569,1.7733963688569587,2,false,true,false,false,3,false,false,true,false
+Zambia,2019,23000,Lower middle income,Zambia,37449593,43910014,ZMB,18513839,2.022789168686192,2,false,true,false,false,3,false,false,true,false
+Zambia,2020,22000,Lower middle income,Zambia,39645019,45884792,ZMB,19059395,2.0800775155769635,2,false,true,false,false,3,false,false,true,false
+Zambia,2021,20000,Lower middle income,Zambia,50115381,56073182,ZMB,19603607,2.5564367312607317,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2001,150000,Lower middle income,Zimbabwe,15042275,24690204,ZWE,11971901,1.256465034249782,3,false,false,true,false,2,false,true,false,false
+Zimbabwe,2002,150000,Lower middle income,Zimbabwe,20119168,32511878,ZWE,12087653,1.6644395731743789,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2003,150000,Lower middle income,Zimbabwe,26979719,42777163,ZWE,12232323,2.2056087792972767,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2004,150000,Lower middle income,Zimbabwe,28696089,44413993,ZWE,12365896,2.320583077845714,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2005,140000,Lower middle income,Zimbabwe,38281780,57500398,ZWE,12483432,3.0666070035868342,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2006,120000,Lower middle income,Zimbabwe,18752172,27280158,ZWE,12636445,1.4839752794397474,2,false,true,false,false,2,false,true,false,false
+Zimbabwe,2007,110000,Lower middle income,Zimbabwe,22507408,31865923,ZWE,12804058,1.7578339617018293,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2008,100000,Lower middle income,Zimbabwe,34029708,47199253,ZWE,12959149,2.625921501481309,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2009,90000,Lower middle income,Zimbabwe,43580651,59834558,ZWE,13142790,3.3159360379341067,4,false,false,false,true,3,false,false,true,false
+Zimbabwe,2010,75000,Lower middle income,Zimbabwe,62361087,84884235,ZWE,13356548,4.668952411955544,4,false,false,false,true,4,false,false,false,true
+Zimbabwe,2011,58000,Lower middle income,Zimbabwe,88872330,118590346,ZWE,13595424,6.536929631617227,4,false,false,false,true,4,false,false,false,true
+Zimbabwe,2012,46000,Lower middle income,Zimbabwe,82166556,107688120,ZWE,13817887,5.946390790429825,4,false,false,false,true,4,false,false,false,true
+Zimbabwe,2013,39000,Lower middle income,Zimbabwe,77013351,99135467,ZWE,14013808,5.495533476696698,4,false,false,false,true,4,false,false,false,true
+Zimbabwe,2014,34000,Lower middle income,Zimbabwe,52366787,66201474,ZWE,14207359,3.6858917269564313,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2015,33000,Lower middle income,Zimbabwe,37992021,47536743,ZWE,14399013,2.6385156399261533,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2016,30000,Lower middle income,Zimbabwe,39858914,49477102,ZWE,14600294,2.730007628613506,3,false,false,true,false,3,false,false,true,false
+Zimbabwe,2017,28000,Lower middle income,Zimbabwe,61412642,74966406,ZWE,14812482,4.146006185864057,3,false,false,true,false,4,false,false,false,true
+Zimbabwe,2018,25000,Lower middle income,Zimbabwe,64142624,76598380,ZWE,15034452,4.26637592111771,3,false,false,true,false,4,false,false,false,true
+Zimbabwe,2019,23000,Lower middle income,Zimbabwe,67904361,79618518,ZWE,15271368,4.4465146148007175,3,false,false,true,false,4,false,false,false,true
+Zimbabwe,2020,22000,Lower middle income,Zimbabwe,82782643,95811852,ZWE,15526888,5.33156695662389,3,false,false,true,false,4,false,false,false,true
+Zimbabwe,2021,20000,Lower middle income,Zimbabwe,87065992,97416537,ZWE,15797210,5.511479052313668,4,false,false,false,true,4,false,false,false,true

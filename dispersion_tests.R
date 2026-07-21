@@ -1,18 +1,18 @@
 library(fixest)
 
-df <- read.csv("data/flattened_data/non_high_income_data.csv")
+df <- read.csv("data/flattened_data/all_cause_non_high_income_data.csv")
 
 # 1. Reproduce existing results and print summaries
 models_pois <- list(
-  continuous = feglm(all_cause_deaths ~ per_capita_spend | location_name, offset = ~log(population), family = poisson(), data = df),
-  binned_year = feglm(all_cause_deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name, offset = ~log(population), family = poisson(), data = df),
-  binned_overall = feglm(all_cause_deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name, offset = ~log(population), family = poisson(), data = df)
+  continuous = feglm(deaths ~ per_capita_spend | location_name, offset = ~log(population), family = poisson(), data = df),
+  binned_year = feglm(deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name, offset = ~log(population), family = poisson(), data = df),
+  binned_overall = feglm(deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name, offset = ~log(population), family = poisson(), data = df)
 )
 
 models_nb2 <- list(
-  continuous = fenegbin(all_cause_deaths ~ per_capita_spend | location_name, offset = ~log(population), data = df),
-  binned_year = fenegbin(all_cause_deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name, offset = ~log(population), data = df),
-  binned_overall = fenegbin(all_cause_deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name, offset = ~log(population), data = df)
+  continuous = fenegbin(deaths ~ per_capita_spend | location_name, offset = ~log(population), data = df),
+  binned_year = fenegbin(deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name, offset = ~log(population), data = df),
+  binned_overall = fenegbin(deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name, offset = ~log(population), data = df)
 )
 
 print("--- TASK 1: REPRODUCE BASELINE REGRESSIONS ---")
@@ -28,9 +28,9 @@ for (name in names(models_pois)) {
 
 # 2. Diagnostics Sequence
 models_nb1 <- list(
-  continuous = feglm(all_cause_deaths ~ per_capita_spend | location_name, offset = ~log(population), family = quasipoisson(), data = df),
-  binned_year = feglm(all_cause_deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name, offset = ~log(population), family = quasipoisson(), data = df),
-  binned_overall = feglm(all_cause_deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name, offset = ~log(population), family = quasipoisson(), data = df)
+  continuous = feglm(deaths ~ per_capita_spend | location_name, offset = ~log(population), family = quasipoisson(), data = df),
+  binned_year = feglm(deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name, offset = ~log(population), family = quasipoisson(), data = df),
+  binned_overall = feglm(deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name, offset = ~log(population), family = quasipoisson(), data = df)
 )
 
 results_table <- data.frame(
