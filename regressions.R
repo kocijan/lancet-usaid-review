@@ -1,11 +1,11 @@
 library(fixest)
 
-df <- read.csv("data/flattened_data/non_high_income_data.csv")
+df <- read.csv("data/flattened_data/all_cause_non_high_income_data.csv")
 
 
 continuousAidPoisson <- function(data) {
   model <- feglm(
-    all_cause_deaths ~ per_capita_spend | location_name,
+    deaths ~ per_capita_spend | location_name,
     offset = ~log(population),
     family = poisson(),
     data = data
@@ -15,7 +15,7 @@ continuousAidPoisson <- function(data) {
 
 binnedByYearAidPoisson <- function(data) {
   model <- feglm(
-    all_cause_deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name,
+    deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name,
     offset = ~log(population),
     family = poisson(),
     data = data
@@ -25,7 +25,7 @@ binnedByYearAidPoisson <- function(data) {
 
 binnedOverallAidPoisson <- function(data) {
   model <- feglm(
-    all_cause_deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name,
+    deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name,
     offset = ~log(population),
     family = poisson(),
     data = data
@@ -36,7 +36,7 @@ binnedOverallAidPoisson <- function(data) {
 
 continuousAidNB <- function(data) {
   model <- fenegbin(
-    all_cause_deaths ~ per_capita_spend | location_name,
+    deaths ~ per_capita_spend | location_name,
     offset = ~log(population),
     data = data
   )
@@ -45,7 +45,7 @@ continuousAidNB <- function(data) {
 
 binnedOverallAidNB <- function(data) {
   model <- fenegbin(
-    all_cause_deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name,
+    deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name,
     offset = ~log(population),
     data = data
   )
@@ -55,7 +55,7 @@ binnedOverallAidNB <- function(data) {
 
 binnedByYearAidNB <- function(data) {
   model <- fenegbin(
-    all_cause_deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name,
+    deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name,
     offset = ~log(population),
     data = data
   )

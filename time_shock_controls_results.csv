@@ -1,0 +1,17 @@
+"Disease","Model","Controls","Coef_Name","Rate_Ratio","P_val"
+"all_cause","Poisson","None","per_capita_spend",0.9961,0
+"all_cause","Poisson","Time Shocks","per_capita_spend",0.9958,0
+"all_cause","NB2","None","per_capita_spend",0.9999,0.676300625015859
+"all_cause","NB2","Time Shocks","per_capita_spend",0.9998,0.588795442209199
+"tb","Poisson","None","per_capita_spend",0.9924,0
+"tb","Poisson","Time Shocks","per_capita_spend",0.9959,0
+"tb","NB2","None","per_capita_spend",1.0004,0.64132931209829
+"tb","NB2","Time Shocks","per_capita_spend",1.001,0.170298489600515
+"hiv","Poisson","None","per_capita_spend",0.9608,0
+"hiv","Poisson","Time Shocks","per_capita_spend",0.9794,0
+"hiv","NB2","None","per_capita_spend",0.9967,0.00941494062650988
+"hiv","NB2","Time Shocks","per_capita_spend",0.9975,0.0454711670835405
+"malaria","Poisson","None","per_capita_spend",0.9754,0
+"malaria","Poisson","Time Shocks","per_capita_spend",0.9893,0
+"malaria","NB2","None","per_capita_spend",0.9884,0.000745680507350131
+"malaria","NB2","Time Shocks","per_capita_spend",0.9949,0.135137875493668

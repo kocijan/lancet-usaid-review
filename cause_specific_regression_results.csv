@@ -1,0 +1,52 @@
+"Disease","Specification","Model","Coef_Name","Rate_Ratio","P_val","NB2_Theta"
+"tb","Overall Binned","Poisson","is_q2_overalltrue",0.7945,0,NA
+"tb","Overall Binned","Poisson","is_q3_overalltrue",0.6781,0,NA
+"tb","Overall Binned","Poisson","is_q4_overalltrue",0.6869,0,NA
+"tb","Overall Binned","NB2","is_q2_overalltrue",0.9399,0.0240428871428357,8.4584
+"tb","Overall Binned","NB2","is_q3_overalltrue",0.9394,0.0477425563232829,8.4584
+"tb","Overall Binned","NB2","is_q4_overalltrue",1.025,0.49279769689318,8.4584
+"tb","Overall Binned","NB2",".theta",4714.5565,2.83292828313181e-255,8.4584
+"tb","By-Year Binned","Poisson","is_q2_by_yeartrue",0.9028,0,NA
+"tb","By-Year Binned","Poisson","is_q3_by_yeartrue",0.7431,0,NA
+"tb","By-Year Binned","Poisson","is_q4_by_yeartrue",0.7526,0,NA
+"tb","By-Year Binned","NB2","is_q2_by_yeartrue",1.0507,0.0683005247853404,8.4616
+"tb","By-Year Binned","NB2","is_q3_by_yeartrue",0.9967,0.91629316129018,8.4616
+"tb","By-Year Binned","NB2","is_q4_by_yeartrue",1.0887,0.0186107506442926,8.4616
+"tb","By-Year Binned","NB2",".theta",4729.6373,3.7587672932575e-255,8.4616
+"tb","Continuous","Poisson","per_capita_spend",0.9924,0,NA
+"tb","Continuous","NB2","per_capita_spend",1.0004,0.64132931209829,8.4238
+"tb","Continuous","NB2",".theta",4554.2259,2.85005505777856e-255,8.4238
+"hiv","Overall Binned","Poisson","is_q2_overalltrue",0.6317,0,NA
+"hiv","Overall Binned","Poisson","is_q3_overalltrue",0.5467,0,NA
+"hiv","Overall Binned","Poisson","is_q4_overalltrue",0.3346,0,NA
+"hiv","Overall Binned","NB2","is_q2_overalltrue",0.8422,1.68787287662199e-06,5.3662
+"hiv","Overall Binned","NB2","is_q3_overalltrue",0.8919,0.00560432966196528,5.3662
+"hiv","Overall Binned","NB2","is_q4_overalltrue",0.8063,2.94347277245438e-06,5.3662
+"hiv","Overall Binned","NB2",".theta",214.0451,1.48752441387013e-242,5.3662
+"hiv","By-Year Binned","Poisson","is_q2_by_yeartrue",0.7802,0,NA
+"hiv","By-Year Binned","Poisson","is_q3_by_yeartrue",0.5403,0,NA
+"hiv","By-Year Binned","Poisson","is_q4_by_yeartrue",0.3985,0,NA
+"hiv","By-Year Binned","NB2","is_q2_by_yeartrue",0.8976,0.00252588411674078,5.3294
+"hiv","By-Year Binned","NB2","is_q3_by_yeartrue",0.8981,0.0099950547671095,5.3294
+"hiv","By-Year Binned","NB2","is_q4_by_yeartrue",0.8322,6.88599758914163e-05,5.3294
+"hiv","By-Year Binned","NB2",".theta",206.3224,9.94396335614009e-243,5.3294
+"hiv","Continuous","Poisson","per_capita_spend",0.9608,0,NA
+"hiv","Continuous","NB2","per_capita_spend",0.9967,0.00941494062650988,5.3027
+"hiv","Continuous","NB2",".theta",200.8686,4.26227629816954e-243,5.3027
+"malaria","Overall Binned","Poisson","is_q2_overalltrue",0.6808,0,NA
+"malaria","Overall Binned","Poisson","is_q3_overalltrue",0.6177,0,NA
+"malaria","Overall Binned","Poisson","is_q4_overalltrue",0.5099,0,NA
+"malaria","Overall Binned","NB2","is_q2_overalltrue",0.695,1.38645262077116e-06,1.83
+"malaria","Overall Binned","NB2","is_q3_overalltrue",0.6051,5.32523987641352e-09,1.83
+"malaria","Overall Binned","NB2","is_q4_overalltrue",0.5649,2.27725126277987e-09,1.83
+"malaria","Overall Binned","NB2",".theta",6.2338,2.0890433241738e-141,1.83
+"malaria","By-Year Binned","Poisson","is_q2_by_yeartrue",0.7978,0,NA
+"malaria","By-Year Binned","Poisson","is_q3_by_yeartrue",0.6813,0,NA
+"malaria","By-Year Binned","Poisson","is_q4_by_yeartrue",0.6562,0,NA
+"malaria","By-Year Binned","NB2","is_q2_by_yeartrue",0.8741,0.0680288631006794,1.7916
+"malaria","By-Year Binned","NB2","is_q3_by_yeartrue",0.7373,0.000377775666419814,1.7916
+"malaria","By-Year Binned","NB2","is_q4_by_yeartrue",0.779,0.0100501558451936,1.7916
+"malaria","By-Year Binned","NB2",".theta",5.9992,2.2465389264495e-142,1.7916
+"malaria","Continuous","Poisson","per_capita_spend",0.9754,0,NA
+"malaria","Continuous","NB2","per_capita_spend",0.9884,0.000745680507350131,1.7897
+"malaria","Continuous","NB2",".theta",5.9875,2.15397624975289e-142,1.7897
