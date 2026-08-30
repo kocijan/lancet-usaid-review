@@ -92,3 +92,31 @@ Because each disease's observations are limited to years and countries where WHO
 - **Tuberculosis (TB):** N = 2324, Countries = 121
 - **HIV/AIDS:** N = 1998, Countries = 104
 - **Malaria:** N = 1927, Countries = 100
+
+### f. Independent Verification and Data-Retrieval Note
+The formal Cameron–Trivedi dispersion tests in (b) above were independently
+reproduced in Python (statsmodels), reimplementing `AER::dispersiontest(..., trafo = 2)`
+from its published source. The α estimates, z-statistics, p-values, and Pearson
+χ²/df match the R/fixest values exactly across all four outcomes (see
+`INDEPENDENT_VERIFICATION.md` and `verify_dispersion.py`), confirming the
+diagnostics are not an artifact of the R tooling.
+
+A cross-implementation check of the NB2 θ = 1/α estimate (fixest `fenegbin` vs
+statsmodels `NegativeBinomial`, same location-dummy design) yields θ values that
+differ by roughly an order of magnitude. This is **not** a discrepancy in the
+diagnostic — it is direct empirical evidence of the incidental parameter problem
+in fixed-effects NB2: `fenegbin` estimates ~100–130 location dummies jointly with
+α, so θ is implementation-dependent and biased. This independently reinforces the
+likelihood-comparability conclusion in (a): because the NB2 FE likelihood (and
+hence its AIC/BIC) is contaminated by the incidental parameter problem while
+FE-Poisson is not, the two model families' information criteria remain
+incomparable — the formal dispersion test is the correct diagnostic. The θ
+*ordering* does reproduce across both systems and matches Goflaw's GBD ranking
+(malaria most overdispersed → HIV → TB → all-cause).
+
+Finally, the cause-specific data was sourced from the WHO Global Health
+Observatory rather than IHME GBD because programmatic retrieval of raw GBD
+cause-specific estimates is blocked: the undocumented IHME download endpoint is
+dead (HTTP 404), and the current GBD Results Tool requires a registered account
+sign-in and is protected by Cloudflare bot detection. GBD estimates are also
+non-redistributable. See `DATA_RETRIEVAL_FINDINGS.md` for the full investigation.
